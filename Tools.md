@@ -269,26 +269,26 @@ Every mining and utility tool on the server (**262**), sorted by add-on: pickaxe
 
 | Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
 |---|---|---|---|---|---|---|---|---|
-| **Diamond AIOT** | Paxel / multi-tool | Diamond | 30 | 7805 | 8 | 13 | Crafting Table | Area harvesting |
-| **Golden AIOT** | Paxel / multi-tool | — | 30 | 480 | 5 | 40 | Crafting Table | Area harvesting |
-| **Golden Paxel** | Paxel / multi-tool | — | 30 | 288 | 3 | 30 | Crafting Table | — |
-| **Iron AIOT** | Paxel / multi-tool | Iron | 30 | 1255 | 7 | 17 | Crafting Table | Area harvesting |
-| **Netherite AIOT** | Paxel / multi-tool | Netherite | 30 | 12155 | 9 | 18 | Smithing Table | Area harvesting |
-| **Copper AIOT** | Paxel / multi-tool | Copper | 26 | 955 | 6 | 16 | Crafting Table | Area harvesting |
-| **Netherite Paxel** | Paxel / multi-tool | Netherite | 24 | 6093 | 7 | 16 | Smithing Table | — |
-| **Stone AIOT** | Paxel / multi-tool | Stone | 24 | 655 | 6 | 8 | Crafting Table | Area harvesting |
-| **Wooden AIOT** | Paxel / multi-tool | — | 20 | 300 | 5 | 18 | Crafting Table | Area harvesting |
-| **Diamond Paxel** | Paxel / multi-tool | Diamond | 16 | 4683 | 6 | 11 | Crafting Table | — |
-| **Iron Paxel** | Paxel / multi-tool | Iron | 14 | 753 | 5 | 15 | Crafting Table | — |
-| **Copper Paxel** | Paxel / multi-tool | Copper | 13 | 573 | 4 | 14 | Crafting Table | — |
-| **Stone Paxel** | Paxel / multi-tool | Stone | 12 | 249 | 4 | 6 | Crafting Table | — |
-| **Wooden Paxel** | Paxel / multi-tool | — | 10 | 180 | 3 | 16 | Crafting Table | — |
+| **Diamond AIOT** | Paxel / multi-tool | Diamond | 30 | 7805 | 8 | 13 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Golden AIOT** | Paxel / multi-tool | Gold | 30 | 480 | 5 | 40 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Golden Paxel** | Paxel / multi-tool | Gold | 30 | 288 | 3 | 30 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Iron AIOT** | Paxel / multi-tool | Iron | 30 | 1255 | 7 | 17 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Netherite AIOT** | Paxel / multi-tool | Netherite | 30 | 12155 | 9 | 18 | Smithing Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Copper AIOT** | Paxel / multi-tool | Copper | 26 | 955 | 6 | 16 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Netherite Paxel** | Paxel / multi-tool | Netherite | 24 | 6093 | 7 | 16 | Smithing Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Stone AIOT** | Paxel / multi-tool | Stone | 24 | 655 | 6 | 8 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Wooden AIOT** | Paxel / multi-tool | Wood | 20 | 300 | 5 | 18 | Crafting Table | Area harvesting; Counts as a pickaxe, axe, shovel, hoe and sword on blocks and ores from every add-on |
+| **Diamond Paxel** | Paxel / multi-tool | Diamond | 16 | 4683 | 6 | 11 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Iron Paxel** | Paxel / multi-tool | Iron | 14 | 753 | 5 | 15 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Copper Paxel** | Paxel / multi-tool | Copper | 13 | 573 | 4 | 14 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Stone Paxel** | Paxel / multi-tool | Stone | 12 | 249 | 4 | 6 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
+| **Wooden Paxel** | Paxel / multi-tool | Wood | 10 | 180 | 3 | 16 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on |
 
 ## Project Twilight
 
 | Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
 |---|---|---|---|---|---|---|---|---|
-| **Twilight Paxel** | Paxel / multi-tool | Netherite | 15 | 2031 | 12 | 15 | Crafting Table | Acts as an Axe, a Pickaxe, and a Shovel.; Project Twilight; Vigilante; : Health requirement for Executioner is increased. (10% -> 35%) |
+| **Twilight Paxel** | Paxel / multi-tool | Netherite | 15 | 2031 | 12 | 15 | Crafting Table | Counts as a pickaxe, axe and shovel on blocks and ores from every add-on; Acts as an Axe, a Pickaxe, and a Shovel.; Project Twilight; Vigilante; : Health requirement for Executioner is increased. (10% -> 35%) |
 
 ## System Wyverns
 

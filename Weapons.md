@@ -781,7 +781,7 @@ Every weapon on the server: **669 melee** and **133 ranged**, sorted by add-on.
 
 | Weapon | Type | Damage | Draw / fire rate | Ammo | Abilities |
 |---|---|---|---|---|---|
-| **The Ultimate Bow** | Bow | The Ultimate Bow: arrow-type (scales with draw) | Full draw 1s | The Ultimate Bow | @The-Ultimate's |
+| **The Ultimate Bow** | Bow | The Ultimate Bow: 25–35 | Full draw 1s | The Ultimate Bow | @The-Ultimate's |
 
 ## True Weapons
 

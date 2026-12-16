@@ -7,6 +7,7 @@ There are **23 origins** and **15 classes**.
 **Tips**
 - Your origin's active powers are items in your inventory. Use them to trigger the power.
 - Using your *Abilities* item opens the Heroic abilities menu. Each origin has extra **Heroic abilities** that you unlock one at a time, in order, by spending **XP levels**. Once unlocked, you can toggle them on and off.
+- **Speed abilities** (Godly Speed, Speed Burst, Sugar Rush, Boost Speed and Voidrunner) leave a lightning trail in your origin's colour while you run with your speed turned up.
 - Chat commands (no cheats needed): `/originsplus:menu` opens your abilities menu, and `/originsplus:fixscreen` brings back a stuck HUD.
 
 ## Contents
@@ -231,7 +232,7 @@ No special powers: the plain Minecraft experience.
 | 2 | Dash | Item | 10 levels |
 | 3 | Cat Claws | Item | 30 levels |
 | 4 | Running Attack | Item | 30 levels |
-| 5 | Speed Burst | Speed boost | 60 levels |
+| 5 | Speed Burst | Speed boost (lightning trail) | 60 levels |
 
 [⬆ Back to contents](#contents)
 
@@ -435,7 +436,7 @@ No special powers: the plain Minecraft experience.
 | 1 | Pinch | Item | 10 levels |
 | 2 | Dart | Item | 20 levels |
 | 3 | Super Fast Punches | Item | 30 levels |
-| 4 | Sugar Rush | Speed boost | 45 levels |
+| 4 | Sugar Rush | Speed boost (lightning trail) | 45 levels |
 | 5 | Shrink & Grow | Item | 60 levels |
 | 6 | Size Doesn't Matter | Item | 60 levels |
 
@@ -491,7 +492,7 @@ No special powers: the plain Minecraft experience.
 |---|---|---|---|
 | 1 | Hyper Leap | Origin power | Free (starts unlocked) |
 | 2 | Shooting Star | Origin power | Free (starts unlocked) |
-| 3 | Boost Speed | Speed boost | 10 levels |
+| 3 | Boost Speed | Speed boost (lightning trail) | 10 levels |
 | 4 | Star Destroyers | Item | 10 levels |
 | 5 | Star Protection | Item | 20 levels |
 | 6 | Star Beam | Item | 30 levels |
@@ -578,7 +579,7 @@ No special powers: the plain Minecraft experience.
 | 1 | Void Dash | Item | 10 levels |
 | 2 | Void Tools (Pickaxe, Axe, Shovel, Hoe) | Item | 20 levels |
 | 3 | Void Cloud | Item | 30 levels |
-| 4 | Voidrunner | Speed boost | 60 levels |
+| 4 | Voidrunner | Speed boost (lightning trail) | 60 levels |
 | 5 | Teleport | Item | 60 levels |
 | 6 | Void's Path | Item | 60 levels |
 
@@ -706,7 +707,7 @@ No special powers: the plain Minecraft experience.
 | 5 | Ground Punch | Item | 20 levels |
 | 6 | Godly Rush | Item | 30 levels |
 | 7 | Godly Punches | Item | 30 levels |
-| 8 | Godly Speed | Speed boost | 30 levels |
+| 8 | Godly Speed | Speed boost (lightning trail) | 30 levels |
 | 9 | Throw Earth | Item | 45 levels |
 | 10 | Thunderous Clap | Item | 45 levels |
 | 11 | Thunder Strike | Item | 45 levels |
@@ -954,4 +955,4 @@ No special powers: the plain Minecraft experience.
 
 *Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. See [Credits](Credits.md) for every creator.*
 
-[⬆ Back to the guide](README.md)
+[🏠 Back to the guide](README.md)
