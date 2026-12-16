@@ -539,7 +539,7 @@ No special powers: the plain Minecraft experience.
 | **Lifeweaver** | Elves have great lifespan. When taking damage, immediately restores half of the damage taken. Then, grants Absorption for 12 seconds that scales depending on the amount of damage taken. This ability has a cooldown of 2 seconds. |
 | **Endless Quiver** | When wielding a bow in hand and you don't have any arrows in your inventory, automatically gives one for yourself. |
 | **Imbued Shots** | Whenever your bow's projectile hits a creature, a magical orb arches unto the target. This follow-up attack deals magic damage equivalent to your current health. |
-| **Elegant** | Due to your slender nature being an Elf, you can only wear light armor such as leather. You can also only wield bows as weapons, and nothing else. |
+| **Elegant** | Due to your slender nature being an Elf, you can only wear light armor: leather, any Minecraft Dungeons armor, or Wyvern armor. You can also only wield bows as weapons, and nothing else. |
 | **Swift** | You are nimble and swift, with increased movement speed, you to traverse the terrain effortlessly. |
 | **Permeable** | You take 10% more damage. |
 
