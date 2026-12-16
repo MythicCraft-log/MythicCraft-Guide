@@ -1,0 +1,111 @@
+# 💎 Ores
+
+Every ore the add-ons put in the world (**58** ore types, counting stone and deepslate versions as one), sorted by add-on: where to find each one, what tool you need, what it drops and what it smelts into.
+
+**Columns:** **Found in** is the dimension (and biomes, if it only appears in some). **Y levels** is the height range it generates at. **Tool** is the minimum pickaxe (when the add-on sets one). **Smelts into** is what a furnace turns the drop or the ore into.
+
+The 60 *Frozen Fragment* ores from Lost Fragments are on the [Lost Weapons](Lost-Weapons.md) page.
+
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [More Ores](#more-ores) · [The Ultimate's Remaster](#the-ultimates-remaster)
+
+## Abyssal Ascent (Ender Edition)
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Arkose Iron Ore** | The End | 40 to 180 | Any pickaxe | Raw Iron, Iron Nugget | Iron Powder |
+| **Arkose Sapphire Ore** | The End | 40 to 210 | Any pickaxe | Sapphire | — |
+| **Asendant Ore** | The End | 0 to 20 | Any pickaxe | Ascendant | — |
+| **Blue Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Blue Primevel Crystal | — |
+| **Cloud Gold Ore** | The End | 205 to 238 | Any pickaxe | Raw Gold, Gold Nugget | Gold Powder |
+| **Cloud Lapis Ore** | The End | 205 to 238 | Any pickaxe | Lapis Lazuli | Lapis Lazuli Powder |
+| **Cloud Redstone Ore** | The End | 205 to 238 | Any pickaxe | Redstone | — |
+| **Coal Ore** | The End | 30 to 70 | Any pickaxe | Coal | — |
+| **Cosmonium Ore** | The End | Surface | Any pickaxe | Raw Cosmonium | Cosmonium Ingot |
+| **Cyan Primevel Crystal Ore** | Not generated naturally* | — | Any pickaxe | Cyan Primevel Crystal | — |
+| **Dark Matter Ore** | The End | 1 to 25 | Any pickaxe | Dark Matter | — |
+| **Diamond Ore** | The End | 20 to 50 | Any pickaxe | Diamond | Diamond Powder |
+| **Emerald Ore** | The End | 30 to 50 | Any pickaxe | Emerald | Emerald Powder |
+| **End Quartz Ore** | The End | 40 to 210 | Any pickaxe | End Quartz | — |
+| **Green Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Green Primevel Crystal | — |
+| **Jade Ore** | The End | 30 to 75 | Any pickaxe | Jade | — |
+| **Larimar Ore** | The End | 30 to 75 | Any pickaxe | Larimar | — |
+| **Molybdenum Ore** | The End | 30 to 75 | Any pickaxe | Raw Molybdenum, Molybdenum Nugget | Molybdenum Ingot |
+| **Orange Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Orange Primevel Crystal | — |
+| **Pink Primevel Crystal Ore** | Not generated naturally* | — | Any pickaxe | Pink Primevel Crystal | — |
+| **Purple Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Purple Primevel Crystal | — |
+| **Red Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Red Primevel Crystal | — |
+| **Sapphire Ore** | The End | 205 to 238 | Any pickaxe | Sapphire | — |
+| **Yellow Primeval Crystal Ore** | Not generated naturally* | — | Any pickaxe | Yellow Primevel Crystal | — |
+
+## Better Biomes
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Frozen Coal Ore**<br><sub>Frozen Coal Ore · Frozen Deepslate Coal Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 50 | Any pickaxe | Coal | — |
+| **Frozen Copper Ore**<br><sub>Frozen Copper Ore · Frozen Deepslate Copper Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 50 | Any pickaxe | Raw Copper | — |
+| **Frozen Diamond Ore**<br><sub>Frozen Deepslate Diamond Ore · Frozen Diamond Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 10 | Any pickaxe | Diamond | Diamond Powder |
+| **Frozen Emerald Ore**<br><sub>Frozen Deepslate Emerald Ore · Frozen Emerald Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 20 | Any pickaxe | Emerald | Emerald Powder |
+| **Frozen Gold Ore**<br><sub>Frozen Deepslate Gold Ore · Frozen Gold Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 30 | Any pickaxe | Raw Gold | — |
+| **Frozen Iron Ore**<br><sub>Frozen Deepslate Iron Ore · Frozen Iron Ore</sub> | Overworld<br><sub>cold</sub> | -60 to 50 | Any pickaxe | Raw Iron | — |
+| **Frozen Lapis Ore**<br><sub>Frozen Deepslate Lapis Ore · Frozen Lapis Ore</sub> | Overworld<br><sub>cold</sub> | -64 to 32 | Any pickaxe | Lapis Lazuli | Lapis Lazuli Powder |
+| **Frozen Redstone Ore**<br><sub>Frozen Deepslate Redstone Ore · Frozen Redstone Ore</sub> | Overworld<br><sub>cold</sub> | -64 to 15 | Any pickaxe | Redstone | — |
+| **Prismarine Ore** | Overworld<br><sub>ocean</sub> | -64 to 40 | Any pickaxe | Prismarine Ore, Prismarine Shard | — |
+
+## Better on Bedrock
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Aluminum Ore** | Overworld | 0 to 78 | Gold | Raw Aluminum | Aluminum Ingot |
+| **Corstinite Ore** | Nether | 0 to 150 | Stone | Corstinite Ingot | — |
+| **Enderium Ore** | The End | 0 to 150 | Iron | Enderium | Smelted Enderium |
+| **Stardust Ore**<br><sub>Deepslate Stardust Ore · Stardust Ore</sub> | Overworld | -64 to 78 | Diamond | Stardust Nugget | Stardust |
+| **Tin Ore** | Overworld | 0 to 78 | Gold | Raw Tin | Tin Ingot |
+
+## Biomes Beyond
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Sulfur Ore**<br><sub>Deepslate Sulfur Ore · Sulfur Ore</sub> | Overworld<br><sub>oakroot woods</sub> | -64 to 1 | Iron | Sulfur | — |
+| **Tungsten Ore**<br><sub>Deepslate Tungsten Ore · End Stone Tungsten Ore · Tungsten Ore</sub> | Overworld, The End<br><sub>oakroot woods</sub> | -64 to 384 | Diamond | Raw Tungsten | Tungsten Ingot |
+
+## Fabulous Furniture
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Feldspar Ore**<br><sub>Feldspar Ore · Feldspar Ore Deepslate</sub> | Overworld | -64 to 96 | Any pickaxe | Feldspar | — |
+
+## Forsaken Odyssey
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Diamond Ore** | Nether | 96 to 128 | Iron | Diamond | Diamond Powder, Diamond |
+| **Echo Shard Ore** | Overworld<br><sub>soulsand valley</sub> | 0 to 128 | Stone | Echo Shard | Echo Shard |
+| **Heated Netherrack Olivine Ore** | Nether | 0 to 128 | Stone | Olivine | Olivine Fragment |
+| **Olivine Ore** | Nether | 0 to 128 | Stone | Olivine | Olivine Fragment |
+| **Prismarine Ore**<br><sub>Deepslate Prismarine Ore · Prismarine Ore</sub> | Overworld | -54 to 48 | Stone | Prismarine Shard | Prismarine Shard |
+| **Tin Ore**<br><sub>Deepslate Tin Ore · Tin Ore</sub> | Overworld | -54 to 128 | Stone | Raw Tin | Tin Ingot |
+| **Zinc Ore**<br><sub>Deepslate Zinc Ore · Zinc Ore</sub> | Overworld | -54 to 128 | Stone | Raw Zinc | Zinc Ingot |
+
+## More Ores
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Cobalt Ore**<br><sub>Cobalt Ore · Deepslate Cobalt Ore</sub> | Overworld | -64 to 16 | Stone | Raw Cobalt | Cobalt Ingot |
+| **End Stardust Ore** | The End | 0 to 32 | Diamond | Stardust | Stardust |
+| **Experience-Infused Stone** | Overworld | -20 to 32 | Stone | XP orbs | — |
+| **Jade Ore**<br><sub>Deepslate Jade Ore · Jade Ore</sub> | Overworld | -64 to 40 | Stone | Raw Jade | Jade |
+| **Ruby Ore**<br><sub>Deepslate Ruby Ore · Nether Ruby Ore · Ruby Ore</sub> | Nether, Overworld | -64 to 64 | Iron | Ruby | Ruby |
+| **Sapphire Ore**<br><sub>Deepslate Sapphire Ore · Sapphire Ore</sub> | Overworld | -64 to 16 | Iron | Sapphire | Sapphire |
+| **Titanium Ore**<br><sub>Deepslate Titanium Ore · Titanium Ore</sub> | Overworld | -64 to 8 | Diamond | Raw Titanium | Titanium Ingot |
+| **Topaz Ore**<br><sub>Deepslate Topaz Ore · Topaz Ore</sub> | Overworld | -64 to 32 | Stone | Topaz | Topaz |
+
+## The Ultimate's Remaster
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Titanium Ore**<br><sub>Deepslate Titanium Ore · Titanium Ore</sub> | Overworld | -32 to 10 | Diamond | Titanium Nugget | Titanium Nugget |
+| **Uranium Ore**<br><sub>Deepslate Uranium Ore · Uranium Ore</sub> | Overworld | -32 to 10 | Diamond | Uranium Nugget | Uranium Nugget |
+
+\* *Not generated naturally* means the add-on has no world generation for this ore: it only shows up inside the add-on's own structures, or it comes from elsewhere (loot or trading).
+
+[⬆ Back to the guide](README.md)

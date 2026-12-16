@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.4**): every weapon, armor piece, trinket, mob, boss, structure and crafting recipe from all 88 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.4**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 88 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -8,11 +8,16 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 |---|---|
 | [⚔️ Weapons](Weapons.md) | 669 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
 | [🛡️ Armor](Armor.md) | 845 armor pieces: armor points, durability, abilities and set bonuses |
+| [⛏️ Tools](Tools.md) | 262 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
 | [💍 Trinkets](Trinkets.md) | 187 accessories, charms, rings and Dungeons artefacts |
+| [🎒 Items](Items.md) | 1635 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
+| [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
 | [🧬 Origins](Origins.md) | 23 origins and 14 classes: every power, weakness, perk and Heroic ability with its XP cost |
 | [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
 | [👑 Bosses](Bosses.md) | 149 bosses and mini-bosses |
 | [🏰 Structures](Structures.md) | 911 kinds of structures and where they generate |
+| [💎 Ores](Ores.md) | 58 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
+| [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8152 recipes, one page per add-on |
 | [🙏 Credits](Credits.md) | The creators of all 88 add-ons |
 
