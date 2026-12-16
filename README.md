@@ -9,6 +9,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [⚔️ Weapons](Weapons.md) | 669 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
 | [🛡️ Armor](Armor.md) | 845 armor pieces: armor points, durability, abilities and set bonuses |
 | [💍 Trinkets](Trinkets.md) | 187 accessories, charms, rings and Dungeons artefacts |
+| [🧬 Origins](Origins.md) | 23 origins and 14 classes: every power, weakness, perk and Heroic ability with its XP cost |
 | [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, where they spawn and what they drop |
 | [👑 Bosses](Bosses.md) | 149 bosses and mini-bosses |
 | [🏰 Structures](Structures.md) | 911 kinds of structures and where they generate |
@@ -24,7 +25,7 @@ MythicCraft uses **Sweep 'N Slash**, which brings Java Edition combat to Bedrock
 - **Axes disable shields** and crit harder the stronger they are.
 
 Other things to know:
-- **Origins:** pick an origin when you first join. Each has its own powers and weaknesses (Origins Plus).
+- **Origins:** pick an origin when you first join ([full list](Origins.md)). Each has its own powers and weaknesses (Origins Plus).
 - **Accessory slots:** trinkets go in the accessory slots added by Novelty.
 - **Roll & stamina:** you can dodge roll, and sprinting and rolling use stamina.
 - **Reforge:** weapons and armor can be reforged for random bonus stats.
