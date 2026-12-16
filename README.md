@@ -10,7 +10,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [🛡️ Armor](Armor.md) | 845 armor pieces: armor points, durability, abilities and set bonuses |
 | [💍 Trinkets](Trinkets.md) | 187 accessories, charms, rings and Dungeons artefacts |
 | [🧬 Origins](Origins.md) | 23 origins and 14 classes: every power, weakness, perk and Heroic ability with its XP cost |
-| [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, where they spawn and what they drop |
+| [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
 | [👑 Bosses](Bosses.md) | 149 bosses and mini-bosses |
 | [🏰 Structures](Structures.md) | 911 kinds of structures and where they generate |
 | [🛠️ Crafting recipes](Recipes.md) | 8152 recipes, one page per add-on |
