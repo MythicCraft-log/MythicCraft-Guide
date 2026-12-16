@@ -514,8 +514,8 @@ Every weapon on the server: **669 melee** and **133 ranged**, sorted by add-on.
 
 | Weapon | Type | Damage | Speed | Crit | Abilities |
 |---|---|---|---|---|---|
-| **Skeleton King's Sword** | Sword | 8 | 1.6 | 1.5× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.0s) |
-| **Matriarch Dagger** | Dagger | 4 | No cooldown | 1.5× | Has a right-click ability (cooldown 15.0s) |
+| **Skeleton King's Sword** | Sword | 18 | 1.6 | 1.5× | Right-click: sends out a slash wave that travels 18 blocks and deals 16 damage to everything it passes through (1.5s cooldown); Can also summon two skeletons to protect you; Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.0s) |
+| **Matriarch Dagger** | Dagger | 14 | No cooldown | 1.5× | 50% chance to poison for 4s on hit; Right-click while looking at a target within 10 blocks: dash to it for 35 damage to mobs or 12 to players (ignores armor), then blink back (15s cooldown); Has a right-click ability (cooldown 15.0s) |
 | **Raider's Cleaver** | Axe | 19 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Piglin Mace** | Mace | 24 | 1 | 2.7× | Disables shields on hit |
 
