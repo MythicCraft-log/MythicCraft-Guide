@@ -1,25 +1,25 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.0.2**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 90 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.0.3**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 91 add-ons, in one place.
 
 ## 📚 Pages
 
 | Page | What's inside |
 |---|---|
-| [⚔️ Weapons](Weapons.md) | 669 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
-| [🛡️ Armor](Armor.md) | 845 armor pieces: armor points, durability, abilities and set bonuses |
-| [⛏️ Tools](Tools.md) | 262 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
-| [💍 Trinkets](Trinkets.md) | 187 accessories, charms, rings and Dungeons artefacts |
-| [🎒 Items](Items.md) | 1635 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
+| [⚔️ Weapons](Weapons.md) | 701 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
+| [🛡️ Armor](Armor.md) | 874 armor pieces: armor points, durability, abilities and set bonuses |
+| [⛏️ Tools](Tools.md) | 294 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
+| [💍 Trinkets](Trinkets.md) | 192 accessories, charms, rings and Dungeons artefacts |
+| [🎒 Items](Items.md) | 1729 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
 | [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
 | [🧬 Origins](Origins.md) | 29 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
-| [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
-| [👑 Bosses](Bosses.md) | 149 bosses and mini-bosses |
-| [🏰 Structures](Structures.md) | 911 kinds of structures and where they generate |
-| [💎 Ores](Ores.md) | 58 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
+| [🐺 Mobs](Mobs.md) | 675 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
+| [👑 Bosses](Bosses.md) | 153 bosses and mini-bosses |
+| [🏰 Structures](Structures.md) | 995 kinds of structures and where they generate |
+| [💎 Ores](Ores.md) | 81 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
-| [🛠️ Crafting recipes](Recipes.md) | 8152 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 90 add-ons |
+| [🛠️ Crafting recipes](Recipes.md) | 8966 recipes, one page per add-on |
+| [🙏 Credits](Credits.md) | The creators of all 91 add-ons |
 
 ## ⚔️ How combat works
 
@@ -119,6 +119,7 @@ Other things to know:
 | Swords of Adventure | Skully | Adventure Time swords |
 | System Dynamic Lights | Not listed in the pack | Held and dropped light sources light up the area |
 | System Wyverns | SystemTv (@SystemTv_) | Tameable wyverns with their own gear |
+| Tempered in Flame | Sir Rel | Reworks the Nether with new biomes, mobs, bosses, ores, gear and structures |
 | The Ultimate's Remaster | Athan213 | Ultimate-tier tools and armor |
 | Trek Structures | Unofficial Bedrock port of the Trek datapack | Port of the Trek datapack: 100+ new Overworld structures |
 | True Experience Book | Truecowboy | Store experience in a book |

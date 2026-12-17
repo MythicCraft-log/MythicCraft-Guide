@@ -23,6 +23,6 @@
 | **Netherite Viking Shield** | 1 | Smithing Table | Diamond Viking Shield + Netherite Ingot + Netherite Upgrade Smithing Template (template) |
 | **Red Mushroom Shield** | 1 | Crafting Table | 6× Red Mushroom, 1× Planks |
 | **Viking Shield** | 1 | Crafting Table | 4× Planks, 1× Iron Ingot |
-| **Wooden Shield** | 1 | Crafting Table | 7× Crimson Planks |
-| **Wooden Shield** | 1 | Crafting Table | 7× Warped Planks |
 | **Wooden Shield** | 1 | Crafting Table | 7× Planks |
+| **Wooden Shield** | 1 | Crafting Table | 7× Warped Planks |
+| **Wooden Shield** | 1 | Crafting Table | 7× Crimson Planks |

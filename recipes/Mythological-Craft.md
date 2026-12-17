@@ -34,8 +34,8 @@
 | **Grassy Leshy Door** | 3 | Crafting Table | 6× Grassy Leshy Planks |
 | **Grassy Leshy Fence** | 3 | Crafting Table | 4× Grassy Leshy Planks, 2× Stick |
 | **Grassy Leshy Fence Gate** | 1 | Crafting Table | 4× Stick, 2× Grassy Leshy Planks |
-| **Grassy Leshy Planks** | 4 | Crafting Table | 1× Grassy Leshy Log |
 | **Grassy Leshy Planks** | 4 | Crafting Table | 1× Grassy Leshy Wood |
+| **Grassy Leshy Planks** | 4 | Crafting Table | 1× Grassy Leshy Log |
 | **Grassy Leshy Slab** | 6 | Crafting Table | 3× Grassy Leshy Planks |
 | **Grassy Leshy Trapdoor** | 2 | Crafting Table | 6× Grassy Leshy Planks |
 | **Grassy Leshy Wood** | 3 | Crafting Table | 4× Grassy Leshy Log |
@@ -59,10 +59,10 @@
 | **Leshy Door** | 3 | Crafting Table | 6× Leshy Planks |
 | **Leshy Fence** | 3 | Crafting Table | 4× Leshy Planks, 2× Stick |
 | **Leshy Fence Gate** | 1 | Crafting Table | 4× Stick, 2× Leshy Planks |
-| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Log |
 | **Leshy Planks** | 4 | Crafting Table | 1× Leshy Log |
-| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Wood |
+| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Log |
 | **Leshy Planks** | 4 | Crafting Table | 1× Leshy Wood |
+| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Wood |
 | **Leshy Slab** | 6 | Crafting Table | 3× Leshy Planks |
 | **Leshy Trapdoor** | 2 | Crafting Table | 6× Leshy Planks |
 | **Leshy Wood** | 3 | Crafting Table | 4× Leshy Log |

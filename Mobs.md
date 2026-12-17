@@ -1,8 +1,8 @@
 # 🐺 Mobs
 
-**637** total. Every new creature on the server, sorted by add-on. Health and attack are in damage points (2 = 1 heart). **Type:** *Hostile* attacks you on sight, *Neutral* only fights back when provoked, *Passive* never attacks, *Summoned ally* is a pet that an item or ability summons for you. **Tamable** says what to feed it (or ride it) to tame it; *Baby only* means you have to find a baby, because adults can't be tamed. "Spawns in" lists the biome tags where it spawns naturally; "—" means it comes from structures, spawners, eggs or other mobs.
+**675** total. Every new creature on the server, sorted by add-on. Health and attack are in damage points (2 = 1 heart). **Type:** *Hostile* attacks you on sight, *Neutral* only fights back when provoked, *Passive* never attacks, *Summoned ally* is a pet that an item or ability summons for you. **Tamable** says what to feed it (or ride it) to tame it; *Baby only* means you have to find a baby, because adults can't be tamed. "Spawns in" lists the biome tags where it spawns naturally; "—" means it comes from structures, spawners, eggs or other mobs.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Luminous Beast](#luminous-beast) · [Magic Broomsticks](#magic-broomsticks) · [Magic Carpet](#magic-carpet) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Recurrent Complex](#recurrent-complex) · [Ruins Reforged](#ruins-reforged) · [System Wyverns](#system-wyverns) · [World Animals](#world-animals)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Luminous Beast](#luminous-beast) · [Magic Broomsticks](#magic-broomsticks) · [Magic Carpet](#magic-carpet) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Recurrent Complex](#recurrent-complex) · [Ruins Reforged](#ruins-reforged) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [World Animals](#world-animals)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -725,6 +725,49 @@
 | **Ice Wyvern** | 300 (150 ♥) | 24 | Hostile | Feed Wyvern Meat | — | Ice Wyvern Membrane, Ice Wyvern Heart, Ice Wyvern Eye, Wyvern Flesh +2.5, Wyvern Claws, Ice Wyvern Egg, Ice Wyvern Fang, Ice Wyvern Scale |
 | **Poison Wyvern** | 300 (150 ♥) | 24 | Hostile | Feed Wyvern Meat | — | Poison Wyvern Membrane, Poison Wyvern Heart, Poison Wyvern Eye, Wyvern Flesh +2.5, Wyvern Claws, Poison Wyvern Egg, Poison Wyvern Fang, Poison Wyvern Scale |
 | **Wither Wyvern** | 300 (150 ♥) | 24 | Hostile | Feed Wyvern Meat | — | Wither Wyvern Membrane, Wither Wyvern Heart, Wither Wyvern Eye, Wyvern Flesh +2.5, Wyvern Claws, Wither Wyvern Egg, Wither Wyvern Fang, Wither Wyvern Scale |
+
+## Tempered in Flame
+
+| Mob | Health | Attack | Type | Tamable | Spawns in | Drops |
+|---|---|---|---|---|---|---|
+| **Acidic Cube** | 24 (12 ♥) | 1 | Hostile | No | sulfurous wastes | Slime Ball, Raw Copper |
+| **Arsonist Piglin** | 30 (15 ♥) | 1 | Hostile | No | crimson forest, nether wastes, warped forest | Gold Ingot, Leather, Flamethrower, Air |
+| **Clustered** | 60 (30 ♥) | 9 | Hostile | No | eldritch crystal cove | Infernal Magma Crystal Shard, Iron Ingot |
+| **Creether** | 30 (15 ♥) | 3 | Hostile | No | crimson forest, nether wastes, warped forest | Gunpowder |
+| **Crystalized** | 60 (30 ♥) | 9 | Hostile | No | eldritch crystal cove | Infernal Magma Crystal Shard, Bone |
+| **Cursed Skull** | 20 (10 ♥) | 5 | Hostile | No | cinders of lament | Bone, Hexite, Air |
+| **Despair Slab** | 18 (9 ♥) | 8 | Hostile | No | cinders of lament | Cinderplate, Hexite, Air |
+| **Exorcist** | 60 (30 ♥) | 14 | Hostile | No | holy ground | Gold Ingot, Gold Nugget, Divine Essence, Air, Cross Bracelet |
+| **Fleshy Mess** | 100 (50 ♥) | 4 | Hostile | No | nether wastes | Rotten Flesh, Netherite Piece |
+| **Hellish Ghast Carrier** | 50 (25 ♥) | — | Hostile | No | spawn ghast | Crossbow, Iron Pickaxe, Diamond Shovel, Ancient Debris, Netherite Piece, Golden Carrot, Golden Potato, Golden Cinder Papaya |
+| **Hellish Magma Golem** | 60 (30 ♥) | 6 | Hostile | No | nether | Netherite Piece, Magma, Citrine |
+| **Hellish Skeleton Wolf** | 80 (40 ♥) | 8 | Neutral | Feed Bone | — | — |
+| **Hexapede** | 10 (5 ♥) | 9 | Hostile | No | cinders of lament | Bone |
+| **Hexite Maniac** | 40 (20 ♥) | — | Hostile | No | — | Hexite Crate Key |
+| **Infernal Cyclord** | 15 (7.5 ♥) | — | Hostile | No | nether | Flaming Wind Charge |
+| **Irradiated Skeleton** | 20 (10 ♥) | 3 | Hostile | No | irradiated wastes | Arrow, Bone, Radium Dust |
+| **Irradiated Zombified Piglin** | 20 (10 ♥) | 3 | Hostile | No | irradiated wastes | Rotten Flesh |
+| **Lavatail** | 10 (5 ♥) | 5 | Hostile | No | nether | — |
+| **Mech of Mutation** | 120 (60 ♥) | 18 | Hostile | No | — | Xenolith, Radium Ingot, Tantalum Ingot, Irradiated Mecha Claw, Air |
+| **Nuclear Cultist** | 40 (20 ♥) | — | Hostile | No | irradiated wastes | Irradiated Grimoire |
+| **Piglin Bomb Tosser** | 30 (15 ♥) | 7 | Hostile | No | crimson forest, nether wastes, warped forest | — |
+| **Piglin Miner** | 25 (12.5 ♥) | 4 | Hostile | No | — | — |
+| **Praiser** | 120 (60 ♥) | — | Hostile | No | holy ground | Gold Block, Netherite Scrap, Divine Essence, Cross Bracelet, Air |
+| **Prismider** | 80 (40 ♥) | — | Hostile | No | eldritch crystal cove | Infernal Magma Crystal Shard, Diamond |
+| **Reinforcer Strider** | 18 (9 ♥) | 5 | Hostile | No | nether | String, Raw Strider Flank |
+| **Revenant** | 40 (20 ♥) | 6 | Hostile | No | cinders of lament | Bone, Ruby |
+| **Scorched** | 30 (15 ♥) | 20 | Hostile | No | cinders of lament, nether wastes | Flaming Wind Charge, Bone |
+| **Seared** | 100 (50 ♥) | 15 | Neutral | Feed Warped Fruit / Crimson Fruit | — | — |
+| **Sorrow Ghastling** | 10 (5 ♥) | — | Hostile | No | nether | Ghast Tear, Gunpowder |
+| **Souls of the Damned** | 1 (0.5 ♥) | 2 | Hostile | No | — | — |
+| **Tantalum Drone** | 48 (24 ♥) | 8 | Hostile | No | — | Tantalum Ingot |
+| **Underworldly Eye** | 40 (20 ♥) | 7 | Hostile | No | irradiated wastes, nether wastes | — |
+| **Unholy Assaulter** | 80 (40 ♥) | 4 | Hostile | No | holy ground | Gold Ingot, Netherite Piece, Divine Essence, Air, Cross Bracelet |
+| **Unholy Fae** | 40 (20 ♥) | 15 | Neutral | No | holy ground | — |
+| **Wild Blaze** | 16 (8 ♥) | 4 | Hostile | No | basalt deltas, nether wastes | Gunpowder |
+| **Wisp** | 20 (10 ♥) | 15 | Neutral | No | cinders of lament, holy ground, soulsand valley | Spirit Essence |
+| **Wrathnar** | 400 (200 ♥) | 20 | Neutral | No | nether | — |
+| **Zombified Piglin Bomb Tosser** | 40 (20 ♥) | 5 | Hostile | No | nether | Rotten Flesh, Gold Nugget, Gold Ingot |
 
 ## World Animals
 

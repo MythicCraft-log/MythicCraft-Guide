@@ -1,12 +1,12 @@
 # 💎 Ores
 
-Every ore the add-ons put in the world (**58** ore types, counting stone and deepslate versions as one), sorted by add-on: where to find each one, what tool you need, what it drops and what it smelts into.
+Every ore the add-ons put in the world (**81** ore types, counting stone and deepslate versions as one), sorted by add-on: where to find each one, what tool you need, what it drops and what it smelts into.
 
 **Columns:** **Found in** is the dimension (and biomes, if it only appears in some). **Y levels** is the height range it generates at. **Tool** is the minimum pickaxe (when the add-on sets one). **Smelts into** is what a furnace turns the drop or the ore into.
 
 The 60 *Frozen Fragment* ores from Lost Fragments are on the [Lost Weapons](Lost-Weapons.md) page.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [More Ores](#more-ores) · [The Ultimate's Remaster](#the-ultimates-remaster)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [More Ores](#more-ores) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -98,6 +98,34 @@ The 60 *Frozen Fragment* ores from Lost Fragments are on the [Lost Weapons](Lost
 | **Sapphire Ore**<br><sub>Deepslate Sapphire Ore · Sapphire Ore</sub> | Overworld | -64 to 16 | Iron | Sapphire | Sapphire |
 | **Titanium Ore**<br><sub>Deepslate Titanium Ore · Titanium Ore</sub> | Overworld | -64 to 8 | Diamond | Raw Titanium | Titanium Ingot |
 | **Topaz Ore**<br><sub>Deepslate Topaz Ore · Topaz Ore</sub> | Overworld | -64 to 32 | Stone | Topaz | Topaz |
+
+## Tempered in Flame
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Cinder Quartz Ore** | Overworld<br><sub>cinders of lament</sub> | 10 to 96 | Any pickaxe | Cinder Quartz | — |
+| **Cinder Ruby Ore** | Overworld<br><sub>cinders of lament</sub> | 10 to 96 | Any pickaxe | Ruby | — |
+| **Citrine Ore** | Overworld<br><sub>basalt deltas</sub> | 45 to 70 | Any pickaxe | Citrine | — |
+| **Hellish Ruby Ore** | Nether<br><sub>hell, nether wastes</sub> | 95 to 128 | Any pickaxe | Ruby | — |
+| **Hexite Ore** | Overworld<br><sub>cinders of lament</sub> | 10 to 96 | Any pickaxe | Hexite | — |
+| **Infernal Coal Ore** | Nether<br><sub>hell, nether wastes</sub> | 95 to 128 | Any pickaxe | Coal | — |
+| **Infernal Diamond Ore** | Nether<br><sub>hell, nether wastes</sub> | 95 to 128 | Any pickaxe | Diamond | Diamond Powder |
+| **Infernal Iron Ore** | Nether<br><sub>hell, nether wastes</sub> | 95 to 128 | Any pickaxe | Iron Ingot | Iron Powder |
+| **Infernal Quartz Ore** | Nether<br><sub>hell, soulsand valley</sub> | 95 to 124 | Any pickaxe | Infernal Quartz | — |
+| **Irradiated Emerald Ore** | Overworld<br><sub>irradiated wastes</sub> | 45 to 80 | Any pickaxe | Emerald | Emerald Powder |
+| **Irradiated Quartz Ore** | Overworld<br><sub>irradiated wastes</sub> | 45 to 80 | Any pickaxe | Quartz | — |
+| **Irradiated Tantalum Ore** | Overworld<br><sub>irradiated wastes</sub> | 45 to 80 | Any pickaxe | Raw Tantalum | Tantalum Ingot |
+| **Lapis Ore** | Overworld<br><sub>warped forest</sub> | 45 to 80 | Any pickaxe | Lapis Lazuli | Lapis Lazuli Powder |
+| **Netherite Ore** | Nether<br><sub>hell, nether wastes</sub> | 45 to 80 | Any pickaxe | Netherite Piece | — |
+| **Obsidian Netherite Ore** | Not generated naturally* | — | Any pickaxe | Netherite Piece | — |
+| **Profaned Diamond Ore** | Overworld<br><sub>holy ground</sub> | 10 to 96 | Any pickaxe | Diamond | Diamond Powder |
+| **Profaned Gold Ore** | Overworld<br><sub>holy ground</sub> | 10 to 96 | Any pickaxe | Raw Gold | — |
+| **Radium Ore** | Overworld<br><sub>irradiated wastes</sub> | 45 to 80 | Any pickaxe | Radium Dust | — |
+| **Redstone Ore** | Overworld<br><sub>crimson forest</sub> | 45 to 80 | Any pickaxe | Redstone | — |
+| **Rose Quartz Ore** | Overworld<br><sub>crimson forest, warped forest</sub> | 45 to 80 | Any pickaxe | Rose Quartz | — |
+| **Soul Quartz Ore** | Not generated naturally* | — | Any pickaxe | Soul Quartz | — |
+| **Sulfur Copper Ore** | Overworld<br><sub>sulfurous wastes</sub> | 10 to 96 | Any pickaxe | Raw Copper | — |
+| **Sulfur Iron Ore** | Overworld<br><sub>sulfurous wastes</sub> | 10 to 96 | Any pickaxe | Raw Iron | — |
 
 ## The Ultimate's Remaster
 

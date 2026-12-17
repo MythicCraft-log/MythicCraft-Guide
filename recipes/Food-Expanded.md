@@ -119,15 +119,15 @@
 | **Cooked Vension** | 1 | Campfire / Soul Campfire | Raw Vension |
 | **Cooked Vension** | 1 | Furnace | Raw Vension |
 | **Cooked Vension** | 1 | Smoker | Raw Vension |
-| **Corp Salad** | 1 | Crafting Table | 1× Cooked Carrot, 1× Cooked Beetroot, 1× Bowl, 1× Baked Potato |
 | **Corp Salad** | 1 | Crafting Table | 1× Carrot, 1× Beetroot, 1× Bowl, 1× Potato |
+| **Corp Salad** | 1 | Crafting Table | 1× Cooked Carrot, 1× Cooked Beetroot, 1× Bowl, 1× Baked Potato |
 | **Croissant** | 1 | Crafting Table | 3× Wheat, 2× Sugar |
-| **Cup** | 1 | Crafting Table | 2× Crimson Planks |
-| **Cup** | 1 | Crafting Table | 2× Cherry Planks |
-| **Cup** | 1 | Crafting Table | 2× Mangrove Planks |
-| **Cup** | 1 | Crafting Table | 2× Warped Planks |
-| **Cup** | 1 | Crafting Table | 2× Bamboo Planks |
 | **Cup** | 1 | Crafting Table | 2× Planks |
+| **Cup** | 1 | Crafting Table | 2× Bamboo Planks |
+| **Cup** | 1 | Crafting Table | 2× Mangrove Planks |
+| **Cup** | 1 | Crafting Table | 2× Cherry Planks |
+| **Cup** | 1 | Crafting Table | 2× Crimson Planks |
+| **Cup** | 1 | Crafting Table | 2× Warped Planks |
 | **Eclair** | 1 | Crafting Table | 1× Chocolate, 2× Wheat |
 | **Egg Horse Burger** | 1 | Crafting Table | 1× Burger Bun, 1× Cooked Horse Meat, 1× Fried Egg |
 | **Fish Taco** | 1 | Crafting Table | 1× Beetroot, 1× Carrot, 1× Tortila, 1× Cooked Fish |
@@ -151,8 +151,8 @@
 | **Honey Cookie** | 1 | Crafting Table | 2× Wheat, 1× Honeycomb |
 | **Honey Donut** | 1 | Crafting Table | 2× Honeycomb, 1× Sugar, 1× Plain Donut |
 | **Honey Horse Meat** | 1 | Crafting Table | 2× Honeycomb, 1× Cooked Horse Meat |
-| **Honey Hotdog** | 1 | Crafting Table | 1× Honey Sausage, 1× Hotdog Bread |
 | **Honey Hotdog** | 1 | Crafting Table | 1× Cooked Sausage, 1× Honeycomb, 1× Hotdog Bread |
+| **Honey Hotdog** | 1 | Crafting Table | 1× Honey Sausage, 1× Hotdog Bread |
 | **Honey Ice Cream** | 1 | Crafting Table | 1× Honeycomb, 1× Ice Cream |
 | **Honey Ice Cream Cup** | 1 | Crafting Table | 1× Honeycomb, 1× Ice Cream Cup |
 | **Honey Llama Meat** | 1 | Crafting Table | 2× Honeycomb, 1× Cooked Llama |
@@ -192,12 +192,12 @@
 | **Plain Donut** | 1 | Campfire / Soul Campfire | Raw Donut |
 | **Plain Donut** | 1 | Furnace | Raw Donut |
 | **Plain Donut** | 1 | Smoker | Raw Donut |
-| **Plate** | 1 | Crafting Table | 5× Planks |
+| **Plate** | 1 | Crafting Table | 5× Crimson Planks |
 | **Plate** | 1 | Crafting Table | 5× Cherry Planks |
+| **Plate** | 1 | Crafting Table | 5× Mangrove Planks |
 | **Plate** | 1 | Crafting Table | 5× Warped Planks |
 | **Plate** | 1 | Crafting Table | 5× Bamboo Planks |
-| **Plate** | 1 | Crafting Table | 5× Mangrove Planks |
-| **Plate** | 1 | Crafting Table | 5× Crimson Planks |
+| **Plate** | 1 | Crafting Table | 5× Planks |
 | **Pork Dish** | 1 | Crafting Table | 1× Fried Egg, 1× Cooked Porkchop, 1× Plate |
 | **Porkchop Burger** | 1 | Crafting Table | 1× Burger Bun, 1× Cooked Porkchop |
 | **Porkchop Mushroom** | 1 | Crafting Table | 4× Brown Mushroom, 1× Cooked Porkchop |

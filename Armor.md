@@ -1,8 +1,8 @@
 # 🛡️ Armor
 
-Every armor piece on the server (**845**), sorted by add-on and set. Armor points: each armor icon = 2 points, a full bar = 20. Bedrock has no armor toughness.
+Every armor piece on the server (**874**), sorted by add-on and set. Armor points: each armor icon = 2 points, a full bar = 20. Bedrock has no armor toughness.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [The Ultimate's Remaster](#the-ultimates-remaster) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -846,6 +846,40 @@ Every armor piece on the server (**845**), sorted by add-on and set. Armor point
 | **Wither Wyvern Chestplate** | Chestplate | 8 | 1501 | — |
 | **Wither Wyvern Leggings** | Leggings | 7 | 1386 | — |
 | **Wither Wyvern Boots** | Boots | 2 | 1103 | — |
+
+## Tempered in Flame
+
+| Piece | Slot | Armor | Durability | Abilities / set bonus |
+|---|---|---|---|---|
+| **Hexite Helmet** | Helmet | 4 | 1100 | — |
+| **Hexite Chestplate** | Chestplate | 10 | 1700 | — |
+| **Hexite Leggings** | Leggings | 8 | 1600 | — |
+| **Hexite Boots** | Boots | 4 | 1200 | — |
+| **Citrine Helmet** | Helmet | 3 | 670 | — |
+| **Citrine Chestplate** | Chestplate | 8 | 800 | — |
+| **Citrine Leggings** | Leggings | 6 | 750 | — |
+| **Citrine Boots** | Boots | 3 | 700 | — |
+| **Divine Helmet** | Helmet | 3 | 720 | — |
+| **Divine Chestplate** | Chestplate | 9 | 1080 | — |
+| **Divine Leggings** | Leggings | 7 | 1000 | — |
+| **Divine Boots** | Boots | 3 | 750 | — |
+| **Infernal Crown** | Helmet | 3 | — | — |
+| **Obsidian Helmet** | Helmet | 2 | 1440 | — |
+| **Obsidian Chestplate** | Chestplate | 7 | 2160 | — |
+| **Obsidian Leggings** | Leggings | 5 | 2000 | — |
+| **Obsidian Boots** | Boots | 2 | 1800 | — |
+| **Pyro Helmet** | Helmet | 7 | 3000 | Grants immunity to Freezing; and Fireworks; Absorbs damage (durability soaks hits) |
+| **Pyro Chestplate** | Chestplate | 12 | 4000 | Grants immunity to Lava; and Temperature; Absorbs damage (durability soaks hits) |
+| **Pyro Leggings** | Leggings | 10 | 3600 | Grants immunity to Fire; Absorbs damage (durability soaks hits) |
+| **Pyro Boots** | Boots | 7 | 3200 | Grants immunity to Magma; and Campfires; Absorbs damage (durability soaks hits) |
+| **Tantalum Helmet** | Helmet | 2 | 610 | — |
+| **Tantalum Chestplate** | Chestplate | 7 | 810 | — |
+| **Tantalum Leggings** | Leggings | 6 | 790 | — |
+| **Tantalum Boots** | Boots | 2 | 650 | — |
+| **Xenolith Helmet** | Helmet | 3 | 720 | — |
+| **Xenolith Chestplate** | Chestplate | 9 | 1080 | — |
+| **Xenolith Leggings** | Leggings | 7 | 1000 | — |
+| **Xenolith Boots** | Boots | 3 | 750 | — |
 
 ## The Ultimate's Remaster
 

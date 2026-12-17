@@ -1,6 +1,6 @@
 # 🛠️ Crafting recipes
 
-**8437** recipes, one page per add-on. Each line shows what you make, how many, where you craft it and what goes in. Shaped recipes list how many of each item the pattern uses; use the in-game recipe book to see the exact layout.
+**8966** recipes, one page per add-on. Each line shows what you make, how many, where you craft it and what goes in. Shaped recipes list how many of each item the pattern uses; use the in-game recipe book to see the exact layout.
 
 | Add-on | Recipes |
 |---|---|
@@ -51,6 +51,7 @@
 | [Swords of Adventure](recipes/Swords-of-Adventure.md) | 29 |
 | [System Dynamic Lights](recipes/System-Dynamic-Lights.md) | 7 |
 | [System Wyverns](recipes/System-Wyverns.md) | 93 |
+| [Tempered in Flame](recipes/Tempered-in-Flame.md) | 526 |
 | [The Ultimate's Remaster](recipes/The-Ultimate-s-Remaster.md) | 27 |
 | [True Experience Book](recipes/True-Experience-Book.md) | 1 |
 | [True Weapons](recipes/True-Weapons.md) | 255 |

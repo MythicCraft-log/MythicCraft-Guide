@@ -1,6 +1,6 @@
 # ⛏️ Tools
 
-Every mining and utility tool on the server (**262**), sorted by add-on: pickaxes, axes, shovels, hoes, paxels and multi-tools, shears, fishing rods and more.
+Every mining and utility tool on the server (**294**), sorted by add-on: pickaxes, axes, shovels, hoes, paxels and multi-tools, shears, fishing rods and more.
 
 **How to read the table**
 - **Tier** is the mining tier the tool counts as, which decides what ores it can harvest. "—" means the add-on does not set one; most of those tools can still mine anything their speed suggests.
@@ -8,7 +8,7 @@ Every mining and utility tool on the server (**262**), sorted by add-on: pickaxe
 - **Damage** is the hit damage (2 = 1 heart). **Ench.** is enchantability: higher gets better enchantments. Axes are also listed on the [Weapons](Weapons.md) page.
 - **Craft at** shows where the tool is made; "—" means it is found, dropped, traded or upgraded another way.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Origins Plus](#origins-plus) · [Paxels & AIOTs](#paxels--aiots) · [Project Twilight](#project-twilight) · [System Wyverns](#system-wyverns) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Origins Plus](#origins-plus) · [Paxels & AIOTs](#paxels--aiots) · [Project Twilight](#project-twilight) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -299,6 +299,43 @@ Every mining and utility tool on the server (**262**), sorted by add-on: pickaxe
 | **Wyvern Bone Shovel** | Shovel | — | 12 | 2676 | 7 | 10 | Crafting Table | — |
 | **Skeleton Wyvern Hoe** | Hoe | — | — | 2676 | 8 | 10 | Crafting Table | — |
 | **Wyvern Bone Hoe** | Hoe | — | — | 2676 | 6 | 10 | Crafting Table | — |
+
+## Tempered in Flame
+
+| Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Pyro Pickaxe** | Pickaxe | Diamond | 640 | 32767 | 10 | 30 | Tempered Forge | Crushing II |
+| **Hexite Pickaxe** | Pickaxe | Diamond | 138 | 2000 | 8 | 1000 | Tempered Forge | Crushing III |
+| **Xenolith Pickaxe** | Pickaxe | Diamond | 110 | 3200 | 7 | 30 | Tempered Forge | Crushing X |
+| **Divine Pickaxe** | Pickaxe | Diamond | 96 | 3200 | 7 | 30 | Tempered Forge | Crushing I |
+| **Tantalum Pickaxe** | Pickaxe | Diamond | 35 | 550 | 4 | 30 | Crafting Table | Crushing IV |
+| **Obsidian Pickaxe** | Pickaxe | Diamond | 32 | 7000 | 5 | 5 | Tempered Forge | Crushing I |
+| **Citrine Pickaxe** | Pickaxe | Diamond | 16 | 1500 | 5 | 30 | Crafting Table | — |
+| **Blackstone Pickaxe** | Pickaxe | Diamond | 8 | 132 | 4 | 30 | Crafting Table | — |
+| **Pyro Axe** | Axe | Diamond | 640 | 32767 | 11 | 30 | Tempered Forge | Disables shields on hit; Crushing II |
+| **Hexite Axe** | Axe | Diamond | 136 | 2000 | 9 | 1000 | Tempered Forge | Disables shields on hit; Crushing III |
+| **Xenolith Axe** | Axe | Diamond | 110 | 3200 | 8 | 30 | Tempered Forge | Disables shields on hit; Crushing X |
+| **Divine Axe** | Axe | Diamond | 96 | 3200 | 8 | 30 | Tempered Forge | Disables shields on hit; Crushing I |
+| **Tantalum Axe** | Axe | Diamond | 35 | 550 | 5 | 30 | Crafting Table | Disables shields on hit; Crushing IV |
+| **Obsidian Axe** | Axe | Diamond | 32 | 7000 | 6 | 5 | Tempered Forge | Disables shields on hit; Crushing I |
+| **Citrine Axe** | Axe | Diamond | 16 | 1500 | 6 | 30 | Crafting Table | Disables shields on hit |
+| **Blackstone Axe** | Axe | Diamond | 8 | 132 | 5 | 30 | Crafting Table | Disables shields on hit |
+| **Pyro Shovel** | Shovel | Diamond | 640 | 32767 | 9 | 30 | Tempered Forge | Crushing II |
+| **Hexite Shovel** | Shovel | Diamond | 138 | 2000 | 7 | 1000 | Tempered Forge | Crushing III |
+| **Xenolith Shovel** | Shovel | Diamond | 110 | 3200 | 6 | 30 | Tempered Forge | Crushing X |
+| **Divine Shovel** | Shovel | Diamond | 96 | 3200 | 6 | 30 | Tempered Forge | Crushing I |
+| **Tantalum Shovel** | Shovel | Diamond | 35 | 550 | 3 | 30 | Crafting Table | Crushing IV |
+| **Obsidian Shovel** | Shovel | Diamond | 32 | 7000 | 4 | 5 | Tempered Forge | Crushing I |
+| **Citrine Shovel** | Shovel | Diamond | 16 | 1500 | 4 | 30 | Crafting Table | — |
+| **Blackstone Shovel** | Shovel | Diamond | 8 | 132 | 3 | 30 | Crafting Table | — |
+| **Pyro Hoe** | Hoe | Diamond | 640 | 32767 | 10 | 30 | Tempered Forge | Crushing II |
+| **Hexite Hoe** | Hoe | Diamond | 138 | 2000 | 8 | 1000 | Tempered Forge | Crushing III |
+| **Xenolith Hoe** | Hoe | Diamond | 110 | 3200 | 7 | 30 | Tempered Forge | Crushing X |
+| **Divine Hoe** | Hoe | Diamond | 96 | 3200 | 7 | 30 | Tempered Forge | Crushing I |
+| **Tantalum Hoe** | Hoe | Iron | 35 | 550 | 4 | 30 | Crafting Table | Crushing IV |
+| **Obsidian Hoe** | Hoe | Diamond | 32 | 7000 | 5 | 5 | Tempered Forge | Crushing I |
+| **Citrine Hoe** | Hoe | Diamond | 16 | 1500 | 5 | 30 | Crafting Table | — |
+| **Blackstone Hoe** | Hoe | Iron | 8 | 132 | 4 | 30 | Crafting Table | — |
 
 ## The Ultimate's Remaster
 

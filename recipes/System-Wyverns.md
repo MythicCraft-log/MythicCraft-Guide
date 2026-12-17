@@ -85,15 +85,15 @@
 | **Wyvern Cooked Flesh +6** | 1 | Soul Campfire / Campfire / Furnace / Smoker | Wyvern Flesh +2.5 |
 | **Wyvern Meat** | 1 | Crafting Table | 2× Porkchop, 2× Beef, 2× Chicken, 1× Bone |
 | **Wyvern Saddle** | 1 | Crafting Table | 2× Leather, 4× Iron Ingot, 1× Saddle, 2× Wyvern Bone |
-| **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Ground Wyvern Heart, 1× Wyvern Skull, 2× Ground Wyvern Eye, 3× Ground Wyvern Scale, 1× Potion |
-| **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Fire Wyvern Heart, 1× Wyvern Skull, 2× Fire Wyvern Eye, 3× Fire Wyvern Scale, 1× Potion |
 | **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Ice Wyvern Heart, 1× Wyvern Skull, 2× Ice Wyvern Eye, 3× Ice Wyvern Scale, 1× Potion |
 | **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Wither Wyvern Heart, 1× Wyvern Skull, 2× Wither Wyvern Eye, 3× Wither Wyvern Scale, 1× Potion |
+| **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Fire Wyvern Heart, 1× Wyvern Skull, 2× Fire Wyvern Eye, 3× Fire Wyvern Scale, 1× Potion |
+| **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Ground Wyvern Heart, 1× Wyvern Skull, 2× Ground Wyvern Eye, 3× Ground Wyvern Scale, 1× Potion |
 | **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Ender Wyvern Heart, 1× Wyvern Skull, 2× Ender Wyvern Eye, 3× Ender Wyvern Scale, 1× Potion |
 | **Wyvern Slayer Potion** | 1 | Crafting Table | 2× Poison Wyvern Heart, 1× Wyvern Skull, 2× Poison Wyvern Eye, 3× Poison Wyvern Scale, 1× Potion |
+| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Wither Wyvern Scale, 1× Wyvern Bone |
+| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Ground Wyvern Scale, 1× Wyvern Bone |
 | **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Fire Wyvern Scale, 1× Wyvern Bone |
+| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Ice Wyvern Scale, 1× Wyvern Bone |
 | **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Ender Wyvern Scale, 1× Wyvern Bone |
 | **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Poison Wyvern Scale, 1× Wyvern Bone |
-| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Wither Wyvern Scale, 1× Wyvern Bone |
-| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Ice Wyvern Scale, 1× Wyvern Bone |
-| **Wyvern Sword** | 1 | Crafting Table | 2× Wyvern Horns, 2× Ground Wyvern Scale, 1× Wyvern Bone |

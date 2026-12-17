@@ -235,8 +235,8 @@
 | **Rush Spear** | 1 | Crafting Table | 2× Raw Iron Fragment, 1× Iron Ingot, 2× Stick |
 | **Sabrewing** | 1 | Crafting Table | 1× Blue Print, 1× Sabrewing |
 | **Sandy Desert Bricks** | 1 | Crafting Table | 1× Desert Bricks, 1× Sand |
-| **Sandy Ocean Brick Slab** | 6 | Crafting Table | 3× Sandy Ocean Bricks |
 | **Sandy Ocean Brick Slab** | 1 | Crafting Table | 1× Ocean Brick Slab, 1× Sand |
+| **Sandy Ocean Brick Slab** | 6 | Crafting Table | 3× Sandy Ocean Bricks |
 | **Sandy Ocean Bricks** | 1 | Crafting Table | 1× Ocean Bricks, 1× Sand |
 | **Satchel of Elements** | 1 | Crafting Table | 1× Blue Ice, 4× Diamond Dust, 1× Blaze Powder, 1× Lapis Lazuli, 1× Copper Ingot, 1× Amethyst Shard |
 | **Satchel of Elixirs** | 1 | Crafting Table | 1× Sugar, 4× Diamond Dust, 1× Blaze Powder, 1× Bundle, 1× Ender Pearl, 1× Nether Wart |

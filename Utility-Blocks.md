@@ -2,7 +2,7 @@
 
 Blocks you *use*: crafting stations, custom anvils and enchanting tables, upgrade benches, teleporters, loot crates and more. For each block, the page says what it does, how many recipes it has (for stations) and how to get it. Decorative blocks are left out.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Advance Enchanting](#advance-enchanting) · [AReforge BP](#areforge-bp) · [Better on Bedrock](#better-on-bedrock) · [Crossbow Frenzy](#crossbow-frenzy) · [Deathnerite Plus](#deathnerite-plus) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Magic Broomsticks](#magic-broomsticks) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Realistic Lucky Block](#realistic-lucky-block) · [Universal Enchantments](#universal-enchantments)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Advance Enchanting](#advance-enchanting) · [AReforge BP](#areforge-bp) · [Better on Bedrock](#better-on-bedrock) · [Crossbow Frenzy](#crossbow-frenzy) · [Deathnerite Plus](#deathnerite-plus) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Magic Broomsticks](#magic-broomsticks) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Realistic Lucky Block](#realistic-lucky-block) · [Tempered in Flame](#tempered-in-flame) · [Universal Enchantments](#universal-enchantments)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -126,12 +126,19 @@ Blocks you *use*: crafting stations, custom anvils and enchanting tables, upgrad
 |---|---|---|---|
 | **Lucky Block** | Break it for a random outcome: loot, mobs, structures or traps. | — | Found in the world, not craftable |
 
+## Tempered in Flame
+
+| Block | What it does | Recipes made here | How to get it |
+|---|---|---|---|
+| **Tempered Forge & Soul Forge** | Tempered in Flame's Nether forges. Upgrade gear here with the add-on's forging templates into its Hexite, Obsidian, Pyro, Virolite and Divine tools, weapons and armor. | 60 ([see recipes](recipes/Tempered-in-Flame.md)) | Crafting Table: 2× Plasma Magma Crystal, 1× Soul Forge, 2× Infernal Magma Crystal, 1× Blast Furnace, 2× Eldrich Magma Crystal, 1× Netherite Block |
+| **Lava Sponge** | Soaks up all lava within 4 blocks and turns into a Molten Lava Sponge. | — | Crafting Table: 1× Blue Ice, 1× Molten Lava Sponge |
+
 ## Universal Enchantments
 
 | Block | What it does | Recipes made here | How to get it |
 |---|---|---|---|
 | **Diamond Anvil** | Opens the Universal Enchantments anvil menu to combine and apply its enchantments. | — | Crafting Table: 3× Diamond Block, 4× Diamond |
 
-Vanilla stations used by add-on recipes: **Stonecutter** (748), **Furnace** (371), **Blast Furnace** (252), **Smithing Table** (124), **Smoker** (74), **Campfire** (70), **Soul Campfire** (70)
+Vanilla stations used by add-on recipes: **Stonecutter** (748), **Furnace** (385), **Blast Furnace** (253), **Smithing Table** (124), **Smoker** (76), **Campfire** (72), **Soul Campfire** (72)
 
 [⬆ Back to the guide](README.md)

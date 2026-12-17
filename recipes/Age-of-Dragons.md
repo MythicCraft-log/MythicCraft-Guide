@@ -17,9 +17,9 @@
 | **Dragon Helmet** | 1 | Crafting Table | 5× Dragon Scales |
 | **Dragon Iron Armor** | 1 | Crafting Table | 3× Iron Ingot, 3× Iron Block |
 | **Dragon Leggings** | 1 | Crafting Table | 7× Dragon Scales |
-| **Dragon Meal** | 1 | Crafting Table | 4× Bone, 5× Beef |
 | **Dragon Meal** | 1 | Crafting Table | 4× Bone, 5× Chicken |
 | **Dragon Meal** | 1 | Crafting Table | 4× Bone, 5× Porkchop |
+| **Dragon Meal** | 1 | Crafting Table | 4× Bone, 5× Beef |
 | **Dragon Netherite Armor** | 1 | Crafting Table | 3× Netherite Ingot, 3× Netherite Block |
 | **Dragon Stick** | 1 | Crafting Table | 1× Stick, 2× Stick |
 | **Dragon Sword of Bone** | 1 | Crafting Table | 2× Bone Dragon, 1× Stick |

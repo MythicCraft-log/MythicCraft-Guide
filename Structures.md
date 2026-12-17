@@ -1,8 +1,8 @@
 # 🏰 Structures
 
-**911** kinds of structures from 28 add-ons (variants grouped). "Where" lists the biome tags they generate in; "Any" means no biome limit was found.
+**995** kinds of structures from 29 add-ons (variants grouped). "Where" lists the biome tags they generate in; "Any" means no biome limit was found.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Adventures Structures](#adventures-structures) · [Archaic](#archaic) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Dungeon Expanse](#dungeon-expanse) · [Dungeons Enhanced](#dungeons-enhanced) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Legacy Stone: Structures](#legacy-stone-structures) · [Luminous Beast](#luminous-beast) · [Medieval Buildings](#medieval-buildings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Overworld Dungeons](#more-overworld-dungeons) · [Mythological Craft](#mythological-craft) · [Nether Villages](#nether-villages) · [Realistic Lucky Block](#realistic-lucky-block) · [Recurrent Complex](#recurrent-complex) · [Ruins Addon](#ruins-addon) · [Ruins Reforged](#ruins-reforged) · [Structure Mayhem](#structure-mayhem) · [System Wyverns](#system-wyverns) · [Trek Structures](#trek-structures) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Adventures Structures](#adventures-structures) · [Archaic](#archaic) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Dungeon Expanse](#dungeon-expanse) · [Dungeons Enhanced](#dungeons-enhanced) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Legacy Stone: Structures](#legacy-stone-structures) · [Luminous Beast](#luminous-beast) · [Medieval Buildings](#medieval-buildings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Overworld Dungeons](#more-overworld-dungeons) · [Mythological Craft](#mythological-craft) · [Nether Villages](#nether-villages) · [Realistic Lucky Block](#realistic-lucky-block) · [Recurrent Complex](#recurrent-complex) · [Ruins Addon](#ruins-addon) · [Ruins Reforged](#ruins-reforged) · [Structure Mayhem](#structure-mayhem) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [Trek Structures](#trek-structures) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -900,6 +900,95 @@
 | Ice Wyvern Structure Features | 1 | frozen, frozen ocean, frozen peaks, ice mountains, ice plains, ice plains spikes |
 | Poison Wyvern Structure Features | 1 | beach, birch forest, cherry, desert, extreme hills, forest |
 | Wither Wyvern Structure Features | 1 | beach, birch forest, cherry, desert, extreme hills, forest |
+
+## Tempered in Flame
+
+| Structure | Variants | Where |
+|---|---|---|
+| Basaltgeneration1 Feature Mc | 1 | basalt deltas |
+| Basaltgeneration2 Feature Mc | 1 | basalt deltas |
+| Basaltgeneration3 Feature Mc | 1 | basalt deltas |
+| Basaltgeneration4 Feature Mc | 1 | basalt deltas |
+| Basaltgeneration5 Feature Mc | 1 | basalt deltas |
+| Basalthome1 Snap | 1 | basalt deltas |
+| Basalthome2 Snap | 1 | basalt deltas |
+| Basalthome3 Snap | 3 | basalt deltas |
+| Basalthome6 Snap | 1 | basalt deltas |
+| Blackstonemanor | 1 | basalt deltas |
+| Blackstonerotatingspike | 1 | nether |
+| Bone1 Feature Mc | 1 | soulsand valley |
+| Bone2 Feature Mc | 1 | soulsand valley |
+| Bone3 Feature Mc | 1 | soulsand valley |
+| Bone4 Feature Mc | 1 | soulsand valley |
+| Bone5 Feature Mc | 1 | soulsand valley |
+| Bone6 Feature Mc | 1 | soulsand valley |
+| Bone7 Feature Mc | 1 | soulsand valley |
+| Cinderplate Tower | 1 | cinders of lament |
+| Cinderplatearena | 1 | cinders of lament |
+| Cinderquartzgeode Feature Mc | 1 | cinders of lament |
+| Cinderstructure1 Snap | 1 | cinders of lament |
+| Cinderstructure2 Snap | 1 | cinders of lament |
+| Crimson Ag | 1 | crimson forest |
+| Crimsonhome1 Snap | 1 | crimson forest |
+| Crimsonhome2 Snap | 1 | crimson forest |
+| Crimsonhome3 Snap | 1 | crimson forest |
+| Crimsonlandscape1 Feature Mc | 1 | crimson forest |
+| Crimsonlandscape2 Feature Mc | 1 | crimson forest |
+| Crimsontree | 4 | crimson forest |
+| Crimsonvillage | 1 | crimson forest |
+| Crystalstructure1 Snap | 1 | eldritch crystal cove |
+| Crystalstructure2 Snap | 1 | eldritch crystal cove |
+| Crystalstructure3 Snap | 1 | eldritch crystal cove |
+| Fallenlab | 1 | irradiated wastes |
+| Glowstonespike Feature Mc | 1 | nether |
+| Holystructure1 Snap | 1 | holy ground |
+| Holystructure2 Snap | 1 | holy ground |
+| Holystructure3 Snap | 1 | holy ground |
+| Infernalhome1 Feature Mc | 1 | nether wastes |
+| Infernalhome2 Feature Mc | 1 | nether wastes |
+| Infernalhome3 Feature Mc | 1 | nether wastes |
+| Infernalhome4 Feature Mc | 1 | nether wastes |
+| Infernalquartzgeode Feature Mc | 1 | nether |
+| Infernalspike Feature Mc | 1 | nether |
+| Infernochambers Feature Mc | 1 | nether |
+| Irradiatedhome1 Snap | 1 | irradiated wastes |
+| Irradiatedhome2 Snap | 1 | irradiated wastes |
+| Irradiatedhome3 Snap | 1 | irradiated wastes |
+| Irradiatedhome4 Feature Mc | 1 | irradiated wastes |
+| Irradiatedlab Feature Mc | 1 | irradiated wastes |
+| Necropserarena | 1 | cinders of lament |
+| Netherhome1 Snap | 1 | nether wastes |
+| Netherhome2 Snap | 1 | nether wastes |
+| Netherhome3 Snap | 1 | nether wastes |
+| Netherquartzgeode Feature Mc | 1 | basalt deltas, nether wastes |
+| Newnethermineshaft | 1 | nether |
+| Newshinestonespike Feature Mc | 1 | holy ground |
+| Rosequartzgeode Feature Mc | 1 | crimson forest, warped forest |
+| Scatter Magma Petels | 1 | nether |
+| Scatter Spice Cane | 1 | nether |
+| Soulquartzgeode Feature Mc | 1 | soulsand valley |
+| Soulsandhome1 Snap | 1 | soulsand valley |
+| Soulsandhome2 Snap | 1 | soulsand valley |
+| Soulsandhome3 Snap | 1 | soulsand valley |
+| Soulsandhome4 Snap | 1 | soulsand valley |
+| Soulsandhome5 Snap | 1 | soulsand valley |
+| Soulsandhome6 Snap | 1 | soulsand valley |
+| Soulsandhome7 Feature Mc | 1 | soulsand valley |
+| Soulsandlandscape1 Feature Mc | 1 | soulsand valley |
+| Soulsandlandscape2 Feature Mc | 1 | soulsand valley |
+| Soulsandlandscape3 Feature Mc | 1 | soulsand valley |
+| Soulsandlandscape4 Feature Mc | 1 | soulsand valley |
+| Sulfurstructure1 Snap | 1 | sulfurous wastes |
+| Sulfurstructure2 Snap | 1 | sulfurous wastes |
+| Sulfurstructure3 Snap | 1 | sulfurous wastes |
+| Warped Ag | 1 | warped forest |
+| Warpedhome1 Snap | 1 | warped forest |
+| Warpedhome2 Snap | 1 | warped forest |
+| Warpedhome3 Snap | 1 | warped forest |
+| Warpedlandscape1 Feature Mc | 1 | warped forest |
+| Warpedlandscape2 Feature Mc | 1 | warped forest |
+| Warpedtemple | 1 | warped forest |
+| Warpedtree | 4 | warped forest |
 
 ## Trek Structures
 

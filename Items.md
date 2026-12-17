@@ -1,12 +1,12 @@
 # 🎒 Items
 
-Every other item on the server (**1635**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
+Every other item on the server (**1729**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
 
 **Columns:** **Craft at** says where it is made ("—" means it is found, dropped by mobs, traded or comes from an ability). **Used in** counts the recipes that need it.
 
 Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor](Armor.md), [Trinkets](Trinkets.md) or [Utility Blocks](Utility-Blocks.md).
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -1783,6 +1783,105 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Gold Wyvern Claws** | Other | +6 Attack Damage when; equipped on your Wyvern. | Crafting Table | — |
 | **Iron Wyvern Claws** | Other | +8 Attack Damage when; equipped on your Wyvern. | Crafting Table | — |
 | **Netherite Wyvern Claws** | Other | +16 Attack Damage when; equipped on your Wyvern. | Crafting Table | — |
+
+## Tempered in Flame
+
+| Item | Kind | What it is / does | Craft at | Used in |
+|---|---|---|---|---|
+| **Cinder Quartz** | Materials | — | — | 1 |
+| **Citrine** | Materials | — | Crafting Table | 12 |
+| **Divine Essence** | Materials | Brewing Ingredient | — | 14 |
+| **Eldrich Magma Crystal Shard** | Materials | Brewing Ingredient | Crafting Table | 12 |
+| **Empty Crystal Bracelet** | Materials | Activates with a Magma Crystal | — | 3 |
+| **Empty Crystal Spear** | Materials | — | — | 3 |
+| **Hexite** | Materials | — | Crafting Table | 19 |
+| **Infernal Magma Crystal Shard** | Materials | Brewing Ingredient | Crafting Table | 12 |
+| **Infernal Quartz** | Materials | — | — | 1 |
+| **Netherite Piece** | Materials | — | — | 1 |
+| **Nuclear Ghast Tear** | Materials | Brewing Ingredient | — | 3 |
+| **Plasma Magma Crystal Shard** | Materials | Brewing Ingredient | Crafting Table | 12 |
+| **Radium Dust** | Materials | Brewing Ingredient | — | 1 |
+| **Radium Ingot** | Materials | — | Crafting Table | 16 |
+| **Raw Tantalum** | Materials | — | Crafting Table | 1 |
+| **Rose Quartz** | Materials | — | — | 1 |
+| **Ruby** | Materials | Can be used to barter with; Piglins | Crafting Table | 2 |
+| **Seraph Crystal Shard** | Materials | Brewing Ingredient | — | 1 |
+| **Shinestone** | Materials | Brewing Ingredient | — | 4 |
+| **Soul Quartz** | Materials | used to tame Infant Ghasts | — | 1 |
+| **Spices** | Materials | Brewing Ingredient | Crafting Table | 1 |
+| **Tantalum Ingot** | Materials | — | Crafting Table / Furnace / Blast Furnace | 17 |
+| **Xenolith** | Materials | — | Crafting Table | 3 |
+| **Forging Template** | Gems & upgrades | Grand Infection; Applies to; Tantalum Equipment; Requires; Soul Forge | Tempered Forge | 12 |
+| **Blaze Grimoire** | Boss & mob summons | Summons a Blaze to attack; hit targets; Hit Targets with the Grimoire; to mark them as a target; uses 1 Grimoire when used | Crafting Table | — |
+| **Irradiated Grimoire** | Boss & mob summons | Summons 5 Baby Irradiated Eyes to attack; hit targets; Hit Targets with the Grimoire; to mark them as a target; uses 1 Grimoire when used | Crafting Table | — |
+| **Potion of Eldritch Horrors** | Boss & mob summons | summons angry spirits around you | — | — |
+| **Baked Golden Potato** | Food & drink | Restores 12 hunger | Smoker / Furnace / Campfire / Soul Campfire / Pyrogen | — |
+| **Cinder Papaya** | Food & drink | Restores 4 hunger | — | 1 |
+| **Cooked Strider Flank** | Food & drink | Restores 6 hunger | Pyrogen / Furnace / Smoker / Campfire / Soul Campfire | 1 |
+| **Crimson Fruit** | Food & drink | Restores 5 hunger; used to tame Charred Allays | — | — |
+| **Enchanted Cinder Papaya** | Food & drink | Restores 4 hunger | — | — |
+| **Golden Cinder Papaya** | Food & drink | Restores 4 hunger | Crafting Table | — |
+| **Golden Delight** | Food & drink | Restores 20 hunger | — | — |
+| **Golden Potato** | Food & drink | Restores 4 hunger | Crafting Table | 4 |
+| **Potion of Biome Plasma** | Food & drink | Grants an effect; that depends on the nether biome; you're in (3:00) | — | — |
+| **Potion of Curse** | Food & drink | Weakness V (0:40); Slowness III (0:40); Mining Fatigue V (0:40) | — | — |
+| **Potion of Divinity** | Food & drink | Immortality (0:05) | — | — |
+| **Potion of Doomsday** | Food & drink | All negative Effects (0:15) | — | — |
+| **Potion of Fatal Poison** | Food & drink | Fatal Poison (0:30) | — | — |
+| **Potion of Infernum** | Food & drink | Grants Totem effects; when inside Fire or Lava | — | — |
+| **Potion of Lightwave** | Food & drink | Forces all mobs to emit; a Flash of Light | — | — |
+| **Potion of Molten Trail** | Food & drink | Fire Trail (0:45); Fire Resistance (0:50) | — | — |
+| **Potion of Profaned Light** | Food & drink | Holy Flames (0:45) | — | — |
+| **Potion of Spirit Fortune** | Food & drink | Gives a Random Effect (3:00); Negative effects have a 25%% rate | — | — |
+| **Raw Strider Flank** | Food & drink | Restores 2 hunger | — | 4 |
+| **Soul Berry** | Food & drink | Restores 3 hunger | — | — |
+| **Strider Stew** | Food & drink | Restores 16 hunger | Crafting Table | — |
+| **Warped Fruit** | Food & drink | Restores 5 hunger; used to tame Charred Allays | — | — |
+| **Hex Inferno Staff** | Scrolls, books & runes | — | — | — |
+| **Blackstone Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Blaze Trial Spawn Egg** | Ammo & throwables | Debug Item | — | — |
+| **Citrine Caltrop** | Ammo & throwables | 7 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Copper Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Diamond Caltrop** | Ammo & throwables | 6 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Divine Caltrop** | Ammo & throwables | 8 Throwing damage; sticks to the ground; dealing damage | Tempered Forge | — |
+| **Eldrich Calibrated Fire Charge** | Ammo & throwables | 3-6 Throwing damage; Eldrich Calibration; Not affected by Gravity | Crafting Table | — |
+| **Eldrich Crystal Bomb** | Ammo & throwables | — | Crafting Table | — |
+| **Eldrich Crystal Caltrop** | Ammo & throwables | 1 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Flaming Wind Charge** | Ammo & throwables | — | Crafting Table | — |
+| **Golden Caltrop** | Ammo & throwables | 3 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Hex Fire Charge** | Ammo & throwables | Brewing Ingredient | — | 2 |
+| **Hexite Caltrop** | Ammo & throwables | 9 Throwing damage; sticks to the ground; dealing damage | Crafting Table / Tempered Forge | — |
+| **Holy Hand Grenade** | Ammo & throwables | — | Crafting Table | — |
+| **Infernal Calibrated Fire Charge** | Ammo & throwables | 3-6 Throwing damage; Infernal Calibration; Bonus 3 Damage | Crafting Table | — |
+| **Infernal Crystal Bomb** | Ammo & throwables | — | Crafting Table | — |
+| **Infernal Crystal Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Iron Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Magma Cube Trial Spawn Egg** | Ammo & throwables | Debug Item | — | — |
+| **Netherite Caltrop** | Ammo & throwables | 7 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Obsidian Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Tempered Forge | — |
+| **Plasma Calibrated Fire Charge** | Ammo & throwables | 3-6 Throwing damage; Plasma Calibration; Doubles Projectile Speed | Crafting Table | — |
+| **Plasma Crystal Bomb** | Ammo & throwables | — | Crafting Table | — |
+| **Plasma Crystal Caltrop** | Ammo & throwables | 4 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Pyro Caltrop** | Ammo & throwables | 11 Throwing damage; sticks to the ground; dealing damage | Tempered Forge | — |
+| **Signal Bomb** | Ammo & throwables | Activates togglable blocks | Crafting Table | — |
+| **Splash Potion of Curse** | Ammo & throwables | Weakness V (0:25); Slowness III (0:25); Mining Fatigue V (0:25) | — | — |
+| **Splash Potion of Doomsday** | Ammo & throwables | All negative Effects (0:10) | — | — |
+| **Splash Potion of Fatal Poison** | Ammo & throwables | Fatal Poison (0:20) | — | — |
+| **Stone Caltrop** | Ammo & throwables | 4 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Tantalum Caltrop** | Ammo & throwables | 5 Throwing damage; sticks to the ground; dealing damage | Crafting Table | 1 |
+| **Wooden Caltrop** | Ammo & throwables | 3 Throwing damage; sticks to the ground; dealing damage | Crafting Table | — |
+| **Xenolith Caltrop** | Ammo & throwables | 8 Throwing damage; sticks to the ground; dealing damage | Tempered Forge | — |
+| **Hexite Crate Key** | Keys | Place on top of; Hexite Crate to open it; the key will shatter if not placed on; top of the crate | — | — |
+| **Inferno Trial Key** | Keys | — | — | — |
+| **Bottomless Lava Bucket** | Buckets | — | — | — |
+| **Flamethrower** | Other | Fires out Flames; Ammo Types; Slimeball; Magma Cream; Spirit Essence; Hex Firecharge; Nuclear Fuel; Ammo types cannot mix | — | — |
+| **Flashlight** | Other | — | Crafting Table | — |
+| **Inferno Death Whistle** | Other | Loud enough to wake up; a sleeping Ghast | — | — |
+| **Mystery Bag** | Other | Wrathnar's Shop | — | — |
+| **Nuclear Fuel** | Other | — | Crafting Table | — |
+| **Soul Stand** | Other | Mobs target the Stand | — | — |
+| **Spirit Essence** | Other | Brewing Ingredient | — | — |
+| **Tubular Bell** | Other | — | Crafting Table | — |
 
 ## The Ultimate's Remaster
 

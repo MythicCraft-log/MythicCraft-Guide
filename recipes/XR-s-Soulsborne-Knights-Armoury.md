@@ -4,8 +4,8 @@
 
 | Makes | Count | Where | Ingredients |
 |---|---|---|---|
-| **Advanced Nether Star** | 1 | Crafting Table | 3× Enhanced Nether Star |
 | **Advanced Nether Star** | 1 | Crafting Table | 9× Nether Star |
+| **Advanced Nether Star** | 1 | Crafting Table | 3× Enhanced Nether Star |
 | **Archangel of Avarice's Armorplate** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Armorplate, 1× Warmonger Knight's Armorplate |
 | **Archangel of Avarice's Greaves** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Greaves, 1× Warmonger Knight's Greaves |
 | **Archangel of Avarice's Leggings** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Leggings, 1× Warmonger Knight's Leggings |

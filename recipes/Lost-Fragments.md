@@ -36,10 +36,10 @@
 | **Honjo Masamune** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Honjo Masamune, 1× Fragment of Honjo Masamune, 1× Fragment of Honjo Masamune |
 | **Horn** | 1 | Crafting Table | 1× Fragment of Horn, 1× God’s Soul, 1× Fragment of Horn, 1× Fragment of Horn |
 | **Jupiter** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Jupiter, 1× Fragment of Jupiter, 1× Fragment of Jupiter |
+| **Khopesh** | 1 | Crafting Table | 1× Fragment of Khopesh, 1× God’s Soul, 1× Fragment of Khopesh, 1× Fragment of Khopesh |
 | **Kusanagi** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Kusanagi, 1× Fragment of Kusanagi, 1× Fragment of Kusanagi |
 | **La Pucelle** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of La Pucelle, 1× Fragment of La Pucelle, 1× Fragment of La Pucelle |
 | **Leavateinn** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Laevateinn, 1× Fragment of Laevateinn, 1× Fragment of Laevateinn |
-| **Luner Sword** | 1 | Crafting Table | 1× Fragment of Khopesh, 1× God’s Soul, 1× Fragment of Khopesh, 1× Fragment of Khopesh |
 | **Macuahuitl** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Macuahuitl, 1× Fragment of Macuahuitl, 1× Fragment of Macuahuitl |
 | **Mars** | 1 | Crafting Table | 4× Fragments of God’s Soul, 1× Fragment of Mars, 1× Fragment of Mars, 1× Fragment of Mars |
 | **Mjornil** | 1 | Crafting Table | 1× Fragment of Mjornil, 1× God’s Soul, 1× Fragment of Mjornil, 1× Fragment of Mjornil |

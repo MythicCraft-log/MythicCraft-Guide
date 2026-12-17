@@ -1,13 +1,13 @@
 # ⚔️ Weapons
 
-Every weapon on the server: **669 melee** and **133 ranged**, sorted by add-on.
+Every weapon on the server: **701 melee** and **133 ranged**, sorted by add-on.
 
 **How to read the numbers**
 - **Damage** is per full-power hit (Sweep 'N Slash, Java-style combat). 2 damage = 1 heart.
 - **Speed** is attack speed like Java: swings per second at full power. Swinging before the cooldown fills does less damage.
 - **Crit** is the multiplier for a jump crit (falling hit). Default 1.5×. Axes are 1.5 + 0.05 × damage. "No cooldown" weapons always hit at full power.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -768,6 +768,43 @@ Every weapon on the server: **669 melee** and **133 ranged**, sorted by add-on.
 | **Ice Wyvern Bow** | Bow | Ice Wyvern Arrow: 1 | Full draw 1s | Ice Wyvern Arrow | Can slow down enemies; +12 Ranged Damage |
 | **Poison Wyvern Bow** | Bow | Poison Wyvern Arrow: 1 | Full draw 1s | Poison Wyvern Arrow | Can poison enemies; +12 Ranged Damage |
 | **Wither Wyvern Bow** | Bow | Wither Wyvern Arrow: 1 | Full draw 1s | Wither Wyvern Arrow | Can wither enemies; +12 Ranged Damage |
+
+## Tempered in Flame
+
+| Weapon | Type | Damage | Speed | Crit | Abilities |
+|---|---|---|---|---|---|
+| **Pyro Sword** | Sword | 12 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Hexite Sword** | Sword | 10 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Divine Sword** | Sword | 9 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Xenolith Sword** | Sword | 9 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Obsidian Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Citrine Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Netherfall Grandsword** | Sword | 6 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 15s) |
+| **Tantalum Sword** | Sword | 6 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Blackstone Sword** | Sword | 6 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Damned Dagger** | Dagger | 6 | No cooldown | 1.5× | Deals extra damage to Angelic mobs; Spawns Cursed Flames on hit |
+| **Shinestone Throwing Knife** | Dagger | 2 | No cooldown | 1.5× | 6-8 Throwing damage |
+| **Pyro Axe** | Axe | 11 | 0.9 | 2.05× | Crushing II; Mining Speed: 320; Disables shields on hit |
+| **Hexite Axe** | Axe | 9 | 0.9 | 1.95× | Crushing III; Mining Speed: 48; Disables shields on hit |
+| **Xenolith Axe** | Axe | 8 | 0.9 | 1.9× | Crushing X; Mining Speed: 10; Disables shields on hit |
+| **Divine Axe** | Axe | 8 | 0.9 | 1.9× | Crushing I; Mining Speed: 48; Disables shields on hit |
+| **Obsidian Axe** | Axe | 6 | 0.9 | 1.8× | Crushing I; Mining Speed: 16; Disables shields on hit |
+| **Citrine Axe** | Axe | 6 | 0.9 | 1.8× | Mining Speed: 16; Disables shields on hit |
+| **Tantalum Axe** | Axe | 5 | 0.9 | 1.75× | Crushing IV; Mining Speed: 7; Disables shields on hit |
+| **Blackstone Axe** | Axe | 5 | 0.9 | 1.75× | Mining Speed: 8; Disables shields on hit |
+| **Pyro Spear** | Spear | 9 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.25s) |
+| **Hexite Spear** | Spear | 7 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Eldrich Crystal Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Plasma Crystal Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Xenolith Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Infernal Crystal Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Divine Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Citrine Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Obsidian Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Tantalum Spear** | Spear | 3 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Blackstone Spear** | Spear | 3 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Irradiated Mecha Claw** | Gauntlet | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 3s) |
+| **Dawnbreaker** | Other melee | 5 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.2s) |
 
 ## The Ultimate's Remaster
 

@@ -1,8 +1,8 @@
 # 👑 Bosses
 
-**149** total. The big fights. Health and attack are in damage points (2 = 1 heart). Most bosses guard structures or are summoned; check each add-on's items (summoning items, guide books) to find them.
+**153** total. The big fights. Health and attack are in damage points (2 = 1 heart). Most bosses guard structures or are summoned; check each add-on's items (summoning items, guide books) to find them.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Ruins Reforged](#ruins-reforged) · [World Animals](#world-animals)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Ruins Reforged](#ruins-reforged) · [Tempered in Flame](#tempered-in-flame) · [World Animals](#world-animals)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -231,6 +231,15 @@
 | Boss | Health | Attack | Natural spawn | Drops |
 |---|---|---|---|---|
 | **Shroom Colossus** | 150 (75 ♥) | 7 | Structures / summoned | Red Mushroom, Brown Mushroom, Bone Meal, Rotten Flesh, Bone, Fermented Spider Eye, Ghast Tear, Red Mushroom Block |
+
+## Tempered in Flame
+
+| Boss | Health | Attack | Natural spawn | Drops |
+|---|---|---|---|---|
+| **Ghast Baby** | 10000 (5000 ♥) | 15 | soulsand valley | — |
+| **Mutated Nuclear Ghast** | 800 (400 ♥) | — | Structures / summoned | — |
+| **Necropser** | 600 (300 ♥) | 16 | Structures / summoned | — |
+| **Nethest** | 20 (10 ♥) | 15 | crimson forest, nether wastes, warped forest | — |
 
 ## World Animals
 

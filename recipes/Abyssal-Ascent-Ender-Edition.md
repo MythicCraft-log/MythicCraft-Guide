@@ -40,21 +40,21 @@
 | **Baked Chorus Stick** | 1 | Campfire / Soul Campfire | Chorus Stick |
 | **Baked Chorus Stick** | 1 | Furnace | Chorus Stick |
 | **Baked Chorus Stick** | 1 | Smoker | Chorus Stick |
-| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Cosmic Plank Slab |
 | **Barrel** | 1 | Crafting Table | 6× Stick, 2× Void Plank Slab |
-| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Distorted Plank Slab |
-| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Endra Plank Slab |
 | **Barrel** | 1 | Crafting Table | 6× Stick, 2× Blushie Plank Slab |
-| **Bed** | 1 | Crafting Table | 3× Wool, 3× Cosmic Planks |
-| **Bed** | 1 | Crafting Table | 3× Wool, 3× Distorted Planks |
-| **Bed** | 1 | Crafting Table | 3× Wool, 3× Void Planks |
-| **Bed** | 1 | Crafting Table | 3× Wool, 3× Blushie Planks |
+| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Endra Plank Slab |
+| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Cosmic Plank Slab |
+| **Barrel** | 1 | Crafting Table | 6× Stick, 2× Distorted Plank Slab |
 | **Bed** | 1 | Crafting Table | 3× Wool, 3× Endra Planks |
+| **Bed** | 1 | Crafting Table | 3× Wool, 3× Blushie Planks |
+| **Bed** | 1 | Crafting Table | 3× Wool, 3× Distorted Planks |
+| **Bed** | 1 | Crafting Table | 3× Wool, 3× Cosmic Planks |
+| **Bed** | 1 | Crafting Table | 3× Wool, 3× Void Planks |
+| **Beehive** | 1 | Crafting Table | 6× Blushie Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Cosmic Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Distorted Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Endra Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Void Planks, 3× Honeycomb |
-| **Beehive** | 1 | Crafting Table | 6× Blushie Planks, 3× Honeycomb |
 | **Black Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Black Dye |
 | **Blastling Grimoire** | 4 | Crafting Table | 2× Ender Pearl, 4× Book, 2× Gunpowder, 1× Ascendant |
 | **Blaze Powder** | 1 | Furnace | Blushie Powder |
@@ -101,8 +101,8 @@
 | **Blue Glimmered Cosmic Mosaic** | 8 | Crafting Table | 8× Cosmic Mosaic, 1× Blue Cosmic Crystal |
 | **Blue Glimmered Cosmic Plank Slab** | 6 | Crafting Table | 3× Blue Glimmered Cosmic Planks |
 | **Blue Glimmered Cosmic Plank Stairs** | 3 | Crafting Table | 6× Blue Glimmered Cosmic Planks |
-| **Blue Glimmered Cosmic Planks** | 4 | Crafting Table | 1× Blue Glimmered Cosmic Log |
 | **Blue Glimmered Cosmic Planks** | 8 | Crafting Table | 8× Cosmic Planks, 1× Blue Cosmic Crystal |
+| **Blue Glimmered Cosmic Planks** | 4 | Crafting Table | 1× Blue Glimmered Cosmic Log |
 | **Blue Glimmered Cosmic Tile Slab** | 6 | Crafting Table | 3× Blue Glimmered Cosmic Tiles |
 | **Blue Glimmered Cosmic Tile Stairs** | 3 | Crafting Table | 6× Blue Glimmered Cosmic Tiles |
 | **Blue Glimmered Cosmic Tiles** | 8 | Crafting Table | 8× Cosmic Stone Tiles, 1× Blue Cosmic Crystal |
@@ -137,41 +137,41 @@
 | **Blushie Wart Brick Stairs** | 3 | Crafting Table | 6× Blushie Wart Bricks |
 | **Blushie Wart Bricks** | 1 | Crafting Table | 4× Blushie Wart |
 | **Book** | 1 | Crafting Table | 3× Paper, 1× End Leather |
-| **Bookshelf** | 1 | Crafting Table | 6× Distorted Planks, 3× Book |
-| **Bookshelf** | 1 | Crafting Table | 6× Void Planks, 3× Book |
-| **Bookshelf** | 1 | Crafting Table | 6× Blushie Planks, 3× Book |
 | **Bookshelf** | 1 | Crafting Table | 6× Cosmic Planks, 3× Book |
 | **Bookshelf** | 1 | Crafting Table | 6× Endra Planks, 3× Book |
-| **Bowl** | 4 | Crafting Table | 3× Distorted Planks |
+| **Bookshelf** | 1 | Crafting Table | 6× Void Planks, 3× Book |
+| **Bookshelf** | 1 | Crafting Table | 6× Distorted Planks, 3× Book |
+| **Bookshelf** | 1 | Crafting Table | 6× Blushie Planks, 3× Book |
 | **Bowl** | 4 | Crafting Table | 3× Endra Planks |
-| **Bowl** | 4 | Crafting Table | 3× Blushie Planks |
 | **Bowl** | 4 | Crafting Table | 3× Void Planks |
+| **Bowl** | 4 | Crafting Table | 3× Blushie Planks |
+| **Bowl** | 4 | Crafting Table | 3× Distorted Planks |
 | **Bowl** | 4 | Crafting Table | 3× Cosmic Planks |
-| **Brewing Stand** | 1 | Crafting Table | 1× Blaze Rod, 3× Arkose |
 | **Brewing Stand** | 1 | Crafting Table | 1× Blushie Rod, 3× Arkose |
+| **Brewing Stand** | 1 | Crafting Table | 1× Blaze Rod, 3× Arkose |
 | **Brown Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Brown Dye |
 | **Brown Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Brown Dye |
 | **Bundle** | 1 | Crafting Table | 1× String, 1× End Leather |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Distorted Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Cosmic Log |
-| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Void Log |
-| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Endra Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Barked Blushie Log |
-| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Endra Log |
+| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Endra Log |
+| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Charcoal, 3× Void Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Cosmic Log |
+| **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Endra Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Void Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Distorted Log |
 | **Campfire** | 1 | Crafting Table | 3× Stick, 1× Coal, 3× Barked Blushie Log |
 | **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Cosmic Planks |
+| **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Endra Planks |
+| **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Distorted Planks |
 | **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Blushie Planks |
 | **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Void Planks |
-| **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Distorted Planks |
-| **Cartography Table** | 1 | Crafting Table | 2× Paper, 4× Endra Planks |
-| **Chest** | 1 | Crafting Table | 8× Void Planks |
-| **Chest** | 1 | Crafting Table | 8× Blushie Planks |
 | **Chest** | 1 | Crafting Table | 8× Distorted Planks |
 | **Chest** | 1 | Crafting Table | 8× Cosmic Planks |
 | **Chest** | 1 | Crafting Table | 8× Endra Planks |
+| **Chest** | 1 | Crafting Table | 8× Blushie Planks |
+| **Chest** | 1 | Crafting Table | 8× Void Planks |
 | **Chiseled Arkose** | 1 | Crafting Table | 2× Arkose Brick Slab |
 | **Chiseled Blue Cosmic Stone Bricks** | 1 | Crafting Table | 2× Blue Cosmic Stone Bricks |
 | **Chiseled Cloud Crystal Bricks** | 1 | Crafting Table | 2× Cloud Crystal Brick Slab |
@@ -206,11 +206,11 @@
 | **Cloudstone Tile Stairs** | 3 | Crafting Table | 6× Cloudstone Tiles |
 | **Cloudstone Tiles** | 4 | Crafting Table | 4× Cloudstone Bricks |
 | **Cobbled End Stone Stairs** | 3 | Crafting Table | 6× Ender Cobbled End Stone |
-| **Composter** | 1 | Crafting Table | 7× Cosmic Plank Slab |
+| **Composter** | 1 | Crafting Table | 7× Distorted Plank Slab |
+| **Composter** | 1 | Crafting Table | 7× Endra Plank Slab |
 | **Composter** | 1 | Crafting Table | 7× Blushie Plank Slab |
 | **Composter** | 1 | Crafting Table | 7× Void Plank Slab |
-| **Composter** | 1 | Crafting Table | 7× Endra Plank Slab |
-| **Composter** | 1 | Crafting Table | 7× Distorted Plank Slab |
+| **Composter** | 1 | Crafting Table | 7× Cosmic Plank Slab |
 | **Cooked Dragonflesh** | 1 | Campfire / Soul Campfire | Raw Dragonflesh |
 | **Cooked Dragonflesh** | 1 | Furnace | Raw Dragonflesh |
 | **Cooked Dragonflesh** | 1 | Smoker | Raw Dragonflesh |
@@ -256,11 +256,11 @@
 | **Cosmonium Shovel** | 1 | Crafting Table | 1× Cosmic Core, 2× Amethyst Shard |
 | **Cosmonium Spear** | 1 | Crafting Table | 1× Cosmic Core, 2× Amethyst Shard |
 | **Cosmonium Sword** | 1 | Crafting Table | 1× Cosmonium Ingot, 1× Cosmic Core, 1× Amethyst Shard |
+| **Crafting Table** | 1 | Crafting Table | 4× Endra Planks |
+| **Crafting Table** | 1 | Crafting Table | 4× Blushie Planks |
 | **Crafting Table** | 1 | Crafting Table | 4× Cosmic Planks |
 | **Crafting Table** | 1 | Crafting Table | 4× Distorted Planks |
 | **Crafting Table** | 1 | Crafting Table | 4× Void Planks |
-| **Crafting Table** | 1 | Crafting Table | 4× Blushie Planks |
-| **Crafting Table** | 1 | Crafting Table | 4× Endra Planks |
 | **Cut Molybdenum** | 4 | Crafting Table | 4× Block of Molybdenum |
 | **Cut Molybdenum Slab** | 6 | Crafting Table | 3× Cut Molybdenum |
 | **Cut Molybdenum Stairs** | 3 | Crafting Table | 6× Cut Molybdenum |
@@ -274,10 +274,10 @@
 | **Cyan Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Cyan Dye |
 | **Dark Evupul Glider** | 1 | Crafting Table | 4× Dark Evupul Wing, 1× String, 2× Elyeetle Wing |
 | **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Endra Plank Slab |
-| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Cosmic Plank Slab |
-| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Blushie Plank Slab |
-| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Void Plank Slab |
 | **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Distorted Plank Slab |
+| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Void Plank Slab |
+| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Blushie Plank Slab |
+| **Daylight Detector** | 1 | Crafting Table | 3× Glass, 3× Quartz, 3× Cosmic Plank Slab |
 | **Distorted Chain** | 9 | Crafting Table | 3× Distorted Log |
 | **Distorted Door** | 3 | Crafting Table | 6× Distorted Planks |
 | **Distorted Grate** | 4 | Crafting Table | 4× Distorted Log |
@@ -375,8 +375,8 @@
 | **Enduranium Chestplate** | 1 | Soul Forge | 6× Diamond, 1× Forging Template, 1× Diamond Chestplate, 1× Enduranium Ingot |
 | **Enduranium Helmet** | 1 | Soul Forge | 6× Diamond, 1× Forging Template, 1× Diamond Helmet, 1× Enduranium Ingot |
 | **Enduranium Hoe** | 1 | Soul Forge | 6× Diamond, 1× Forging Template, 1× Diamond Hoe, 1× Enduranium Ingot |
-| **Enduranium Ingot** | 9 | Crafting Table | 1× Block of Enduranium |
 | **Enduranium Ingot** | 1 | Crafting Table | 4× Enduranium Scrap, 1× Diamond Block |
+| **Enduranium Ingot** | 9 | Crafting Table | 1× Block of Enduranium |
 | **Enduranium Ingot** | 1 | Furnace / Blast Furnace | Raw Enduranium Ingot |
 | **Enduranium Leggings** | 1 | Soul Forge | 6× Diamond, 1× Forging Template, 1× Diamond Leggings, 1× Enduranium Ingot |
 | **Enduranium Pickaxe** | 1 | Soul Forge | 6× Diamond, 1× Forging Template, 1× Diamond Pickaxe, 1× Enduranium Ingot |
@@ -401,14 +401,14 @@
 | **Final Bone Tiles** | 1 | Crafting Table | 4× Final Bone Bricks |
 | **Final Lantern** | 1 | Crafting Table | 8× Molybdenum Nugget, 1× Final Torch |
 | **Final Torch** | 16 | Crafting Table | 1× Dark Matter, 1× Voidstone |
-| **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Blushie Planks |
 | **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Void Planks |
-| **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Endra Planks |
 | **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Distorted Planks |
 | **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Cosmic Planks |
+| **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Blushie Planks |
+| **Fletching Table** | 1 | Crafting Table | 2× Flint, 4× Endra Planks |
 | **Forging Template** | 2 | Soul Forge | 7× Sapphire, 1× Enduranium Scrap, 1× Forging Template |
-| **Forging Template** | 2 | Soul Forge | 4× Ascendant, 1× Netherstar, 2× Enduranium Ingot, 1× Forging Template, 1× Block of Ascendant |
 | **Forging Template** | 2 | Soul Forge | 7× Dragonscale, 1× Enduranium Ingot, 1× Forging Template |
+| **Forging Template** | 2 | Soul Forge | 4× Ascendant, 1× Netherstar, 2× Enduranium Ingot, 1× Forging Template, 1× Block of Ascendant |
 | **Frame** | 1 | Crafting Table | 8× Stick, 1× End Leather |
 | **Fried End Chicken Egg** | 1 | Campfire / Soul Campfire | End Egg |
 | **Fried End Chicken Egg** | 1 | Furnace | End Egg |
@@ -427,26 +427,26 @@
 | **Green Primevel Lamp** | 1 | Crafting Table | 4× Polished Endstone, 1× Ascendant, 3× Amethyst Block, 1× Block of Green Primevel Crystal |
 | **Green Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Green Dye |
 | **Green Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Green Dye |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Cosmic Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Blushie Planks |
 | **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Void Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Blushie Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Distorted Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Blushie Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Void Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Endra Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Endra Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Blushie Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Void Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Endra Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Distorted Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Void Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Cosmic Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Distorted Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Endra Planks |
-| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Cosmic Planks |
 | **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Cosmic Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Blushie Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Cosmic Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Cosmic Planks |
 | **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Distorted Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Blushie Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Distorted Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab, 2× Endra Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Blushie Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Cosmic Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Distorted Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Endra Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Endra Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Endra Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Distorted Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Blushie Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab2, 2× Void Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab4, 2× Void Planks |
+| **Grindstone** | 1 | Crafting Table | 2× Stick, 1× Stone Slab3, 2× Void Planks |
 | **Jade Axe** | 1 | Soul Forge | 2× Jade, 1× Forging Template, 2× Block of Jade, 1× Iron Axe, 2× Iron Ingot, 1× Iron Block |
 | **Jade Bars** | 16 | Crafting Table | 6× Jade |
 | **Jade Boots** | 1 | Soul Forge | 2× Jade, 1× Forging Template, 2× Block of Jade, 1× Iron Boots, 2× Iron Ingot, 1× Iron Block |
@@ -466,29 +466,29 @@
 | **Jade Tile Stairs** | 3 | Crafting Table | 6× Jade Tiles |
 | **Jade Tiles** | 4 | Crafting Table | 4× Jade Bricks |
 | **Jaded End Stone Pillar** | 8 | Crafting Table | 4× Ender End Stone Pillar, 1× Block of Jade |
-| **Jukebox** | 1 | Crafting Table | 8× Distorted Planks, 1× Diamond |
-| **Jukebox** | 1 | Crafting Table | 8× Endra Planks, 1× Diamond |
 | **Jukebox** | 1 | Crafting Table | 8× Void Planks, 1× Diamond |
-| **Jukebox** | 1 | Crafting Table | 8× Blushie Planks, 1× Diamond |
+| **Jukebox** | 1 | Crafting Table | 8× Distorted Planks, 1× Diamond |
 | **Jukebox** | 1 | Crafting Table | 8× Cosmic Planks, 1× Diamond |
+| **Jukebox** | 1 | Crafting Table | 8× Blushie Planks, 1× Diamond |
+| **Jukebox** | 1 | Crafting Table | 8× Endra Planks, 1× Diamond |
 | **Larimar** | 9 | Crafting Table | 1× Block of Larimer |
 | **Lavender Bread** | 1 | Crafting Table | 3× Chorus Lavender |
 | **Lavender Cookie** | 8 | Crafting Table | 1× Blushie Seasoning, 1× Blushie Bark, 1× Chorus Lavender |
-| **Lectern** | 1 | Crafting Table | 4× Cosmic Plank Slab, 1× Bookshelf |
-| **Lectern** | 1 | Crafting Table | 4× Blushie Plank Slab, 1× Bookshelf |
 | **Lectern** | 1 | Crafting Table | 4× Void Plank Slab, 1× Bookshelf |
-| **Lectern** | 1 | Crafting Table | 4× Distorted Plank Slab, 1× Bookshelf |
 | **Lectern** | 1 | Crafting Table | 4× Endra Plank Slab, 1× Bookshelf |
+| **Lectern** | 1 | Crafting Table | 4× Distorted Plank Slab, 1× Bookshelf |
+| **Lectern** | 1 | Crafting Table | 4× Blushie Plank Slab, 1× Bookshelf |
+| **Lectern** | 1 | Crafting Table | 4× Cosmic Plank Slab, 1× Bookshelf |
 | **Light Blue Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Light Blue Dye |
 | **Light Blue Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Light Blue Dye |
 | **Light Gray Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Light Gray Dye |
 | **Light Gray Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Light Gray Dye |
 | **Lime Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Lime Dye |
 | **Lime Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Lime Dye |
-| **Loom** | 1 | Crafting Table | 2× String, 2× Cosmic Planks |
 | **Loom** | 1 | Crafting Table | 2× String, 2× Void Planks |
-| **Loom** | 1 | Crafting Table | 2× String, 2× Blushie Planks |
 | **Loom** | 1 | Crafting Table | 2× String, 2× Endra Planks |
+| **Loom** | 1 | Crafting Table | 2× String, 2× Cosmic Planks |
+| **Loom** | 1 | Crafting Table | 2× String, 2× Blushie Planks |
 | **Loom** | 1 | Crafting Table | 2× String, 2× Distorted Planks |
 | **Magenta Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Magenta Dye |
 | **Magenta Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Magenta Dye |
@@ -530,11 +530,11 @@
 | **Mystic Void Crystal** | 1 | Crafting Table | 7× Ender Glass, 1× Void Crystal Shard, 1× Ender Eye |
 | **Nightmare Gas Bottle** | 1 | Brewing Stand | Nightmare Gas Bottle + Glimmerstone Dust |
 | **Nightmare Gas Bottle** | 1 | Brewing Stand | Awkward + Dark Matter |
-| **Noteblock** | 1 | Crafting Table | 8× Void Planks, 1× Redstone |
-| **Noteblock** | 1 | Crafting Table | 8× Cosmic Planks, 1× Redstone |
 | **Noteblock** | 1 | Crafting Table | 8× Blushie Planks, 1× Redstone |
-| **Noteblock** | 1 | Crafting Table | 8× Distorted Planks, 1× Redstone |
+| **Noteblock** | 1 | Crafting Table | 8× Cosmic Planks, 1× Redstone |
+| **Noteblock** | 1 | Crafting Table | 8× Void Planks, 1× Redstone |
 | **Noteblock** | 1 | Crafting Table | 8× Endra Planks, 1× Redstone |
+| **Noteblock** | 1 | Crafting Table | 8× Distorted Planks, 1× Redstone |
 | **Obsidian Brick Slab** | 6 | Crafting Table | 3× Obsidian Bricks |
 | **Obsidian Brick Stairs** | 3 | Crafting Table | 6× Obsidian Bricks |
 | **Obsidian Bricks** | 4 | Crafting Table | 4× Obsidian |
@@ -543,9 +543,9 @@
 | **Orange Primevel Lamp** | 1 | Crafting Table | 4× Polished Endstone, 1× Ascendant, 3× Amethyst Block, 1× Block of Orange Primevel Crystal |
 | **Orange Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Orange Dye |
 | **Orange Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Orange Dye |
-| **Paper** | 6 | Crafting Table | 3× Blushie Cane |
-| **Paper** | 3 | Crafting Table | 3× Blushie Cane |
 | **Paper** | 9 | Crafting Table | 3× Blushie Bark |
+| **Paper** | 3 | Crafting Table | 3× Blushie Cane |
+| **Paper** | 6 | Crafting Table | 3× Blushie Cane |
 | **Pink Cosmic Chain** | 9 | Crafting Table | 3× Polished Pink Cosmic Stone |
 | **Pink Cosmic Grate** | 4 | Crafting Table | 4× Polished Pink Cosmic Stone |
 | **Pink Cosmic Lantern** | 2 | Crafting Table | 4× Polished Cosmic Stone, 1× Pink Cosmic Torch |
@@ -565,8 +565,8 @@
 | **Pink Glimmered Cosmic Mosaic** | 8 | Crafting Table | 8× Cosmic Mosaic, 1× Pink Cosmic Crystal |
 | **Pink Glimmered Cosmic Plank Slab** | 6 | Crafting Table | 3× Pink Glimmered Cosmic Planks |
 | **Pink Glimmered Cosmic Plank Stairs** | 3 | Crafting Table | 6× Pink Glimmered Cosmic Planks |
-| **Pink Glimmered Cosmic Planks** | 8 | Crafting Table | 8× Cosmic Planks, 1× Pink Cosmic Crystal |
 | **Pink Glimmered Cosmic Planks** | 4 | Crafting Table | 1× Pink Glimmered Cosmic Log |
+| **Pink Glimmered Cosmic Planks** | 8 | Crafting Table | 8× Cosmic Planks, 1× Pink Cosmic Crystal |
 | **Pink Glimmered Cosmic Tile Slab** | 6 | Crafting Table | 3× Pink Glimmered Cosmic Tiles |
 | **Pink Glimmered Cosmic Tile Stairs** | 3 | Crafting Table | 6× Pink Glimmered Cosmic Tiles |
 | **Pink Glimmered Cosmic Tiles** | 8 | Crafting Table | 8× Cosmic Stone Tiles, 1× Pink Cosmic Crystal |
@@ -574,11 +574,11 @@
 | **Pink Primevel Lamp** | 1 | Crafting Table | 4× Polished Endstone, 1× Ascendant, 3× Amethyst Block, 1× Block of Pink Primevel Crystal |
 | **Pink Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× Pink Dye |
 | **Pink Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× Pink Dye |
-| **Piston** | 1 | Crafting Table | 3× Void Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
-| **Piston** | 1 | Crafting Table | 3× Blushie Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
 | **Piston** | 1 | Crafting Table | 3× Distorted Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
-| **Piston** | 1 | Crafting Table | 3× Cosmic Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
+| **Piston** | 1 | Crafting Table | 3× Void Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
 | **Piston** | 1 | Crafting Table | 3× Endra Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
+| **Piston** | 1 | Crafting Table | 3× Blushie Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
+| **Piston** | 1 | Crafting Table | 3× Cosmic Planks, 4× Cobblestone, 1× Iron Ingot, 1× Redstone |
 | **Pocket Cloud Crystal** | 1 | Crafting Table | 1× Ender Glass, 1× Cloud Crystal Shard |
 | **Pocket Ender Crystal** | 1 | Crafting Table | 1× Ender Glass, 1× Ender Crystal Shard |
 | **Pocket Void Crystal** | 1 | Crafting Table | 1× Ender Glass, 1× Void Crystal Shard |
@@ -607,37 +607,37 @@
 | **Polished Voidstone** | 4 | Crafting Table | 4× Voidstone |
 | **Polished Voidstone Slab** | 6 | Crafting Table | 3× Polished Voidstone |
 | **Polished Voidstone Stairs** | 3 | Crafting Table | 6× Polished Voidstone |
-| **Potion of Acceleration** | 1 | Brewing Stand | Potion of Acceleration + Glimmerstone Dust |
 | **Potion of Acceleration** | 1 | Brewing Stand | Awkward + Elyeetle Wing |
-| **Potion of Defense** | 1 | Brewing Stand | Potion of Defense + Glowstone Dust |
-| **Potion of Defense** | 1 | Brewing Stand | Awkward + Dragonscale |
-| **Potion of Defense** | 1 | Brewing Stand | Potion of Defense + Purple Primevel Crystal |
+| **Potion of Acceleration** | 1 | Brewing Stand | Potion of Acceleration + Glimmerstone Dust |
 | **Potion of Defense** | 1 | Brewing Stand | Potion of Defense + Redstone |
+| **Potion of Defense** | 1 | Brewing Stand | Potion of Defense + Purple Primevel Crystal |
+| **Potion of Defense** | 1 | Brewing Stand | Awkward + Dragonscale |
+| **Potion of Defense** | 1 | Brewing Stand | Potion of Defense + Glowstone Dust |
 | **Potion of Dimensional Rift** | 1 | Brewing Stand | Awkward + Ascendant |
-| **Potion of Event Horizon** | 1 | Brewing Stand | Potion of Event Horizon + Glimmerstone Dust |
 | **Potion of Event Horizon** | 1 | Brewing Stand | Awkward + Void Crystal Shard |
+| **Potion of Event Horizon** | 1 | Brewing Stand | Potion of Event Horizon + Glimmerstone Dust |
 | **Potion of Haste** | 1 | Brewing Stand | Potion of Haste + Redstone |
 | **Potion of Haste** | 1 | Brewing Stand | Potion of Health Boost + Redstone |
-| **Potion of Haste** | 1 | Brewing Stand | Potion of Haste + Glowstone Dust |
-| **Potion of Haste** | 1 | Brewing Stand | Awkward + Dabloon |
 | **Potion of Haste** | 1 | Brewing Stand | Potion of Haste + Yellow Primevel Crystal |
+| **Potion of Haste** | 1 | Brewing Stand | Awkward + Dabloon |
+| **Potion of Haste** | 1 | Brewing Stand | Potion of Haste + Glowstone Dust |
 | **Potion of Healing** | 1 | Brewing Stand | Strong Healing + Pink Primevel Crystal |
-| **Potion of Health Boost** | 1 | Brewing Stand | Awkward + Blushie Bark |
-| **Potion of Health Boost** | 1 | Brewing Stand | Potion of Health Boost + Glowstone Dust |
 | **Potion of Health Boost** | 1 | Brewing Stand | Potion of Health Boost + Orange Primevel Crystal |
+| **Potion of Health Boost** | 1 | Brewing Stand | Potion of Health Boost + Glowstone Dust |
+| **Potion of Health Boost** | 1 | Brewing Stand | Awkward + Blushie Bark |
 | **Potion of Launch** | 1 | Brewing Stand | Potion of Launch + Glimmerstone Dust |
 | **Potion of Launch** | 1 | Brewing Stand | Awkward + Shulker Shell |
-| **Potion of Leaping** | 1 | Brewing Stand | Strong Leaping + Green Primevel Crystal |
 | **Potion of Leaping** | 1 | Brewing Stand | Long Leaping + Green Primevel Crystal |
-| **Potion of Leverage** | 1 | Brewing Stand | Potion of Leverage + Glimmerstone Dust |
+| **Potion of Leaping** | 1 | Brewing Stand | Strong Leaping + Green Primevel Crystal |
 | **Potion of Leverage** | 1 | Brewing Stand | Awkward + Blushie Powder |
+| **Potion of Leverage** | 1 | Brewing Stand | Potion of Leverage + Glimmerstone Dust |
 | **Potion of Neptune** | 1 | Brewing Stand | Potion of Neptune + Redstone |
 | **Potion of Neptune** | 1 | Brewing Stand | Potion of Neptune + Glowstone Dust |
 | **Potion of Neptune** | 1 | Brewing Stand | Awkward + Horizon Fish |
 | **Potion of Neptune** | 1 | Brewing Stand | Potion of Neptune + Cyan Primevel Crystal |
 | **Potion of Nether Dimensional Rift** | 1 | Brewing Stand | Potion of Dimensional Rift + Glimmerstone Dust |
-| **Potion of Pulsar** | 1 | Brewing Stand | Awkward + Ender Crystal Shard |
 | **Potion of Pulsar** | 1 | Brewing Stand | Potion of Pulsar + Glimmerstone Dust |
+| **Potion of Pulsar** | 1 | Brewing Stand | Awkward + Ender Crystal Shard |
 | **Potion of Rejuvenation** | 1 | Brewing Stand | Awkward + Glistening Ender Melon |
 | **Potion of Rejuvenation** | 1 | Brewing Stand | Potion of Rejuvenation + Glimmerstone Dust |
 | **Potion of Resurrection** | 1 | Brewing Stand | Potion of Return + Glimmerstone Dust |
@@ -679,16 +679,16 @@
 | **Sapphire Shovel** | 1 | Crafting Table | 1× Sapphire, 2× Ender Stick |
 | **Sapphire Spear** | 1 | Crafting Table | 1× Sapphire, 2× Ender Stick |
 | **Sapphire Sword** | 1 | Crafting Table | 2× Sapphire, 1× Ender Stick |
-| **Shield** | 1 | Crafting Table | 6× Endra Planks, 1× Iron Ingot |
 | **Shield** | 1 | Crafting Table | 6× Cosmic Planks, 1× Iron Ingot |
-| **Shield** | 1 | Crafting Table | 6× Distorted Planks, 1× Iron Ingot |
 | **Shield** | 1 | Crafting Table | 6× Void Planks, 1× Iron Ingot |
 | **Shield** | 1 | Crafting Table | 6× Blushie Planks, 1× Iron Ingot |
-| **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Distorted Planks |
-| **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Void Planks |
+| **Shield** | 1 | Crafting Table | 6× Endra Planks, 1× Iron Ingot |
+| **Shield** | 1 | Crafting Table | 6× Distorted Planks, 1× Iron Ingot |
 | **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Blushie Planks |
 | **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Endra Planks |
+| **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Distorted Planks |
 | **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Cosmic Planks |
+| **Smithing Table** | 1 | Crafting Table | 2× Iron Ingot, 4× Void Planks |
 | **Smooth End Stone Slab** | 6 | Crafting Table | 3× Smooth End Stone |
 | **Smooth End Stone Stairs** | 3 | Crafting Table | 6× Smooth End Stone |
 | **Splash Nightmare Gas Bottle** | 1 | Brewing Stand | Nightmare Gas Bottle + Gunpowder |
@@ -696,17 +696,17 @@
 | **Splash Potion of Launch** | 1 | Brewing Stand | Potion of Launch + Gunpowder |
 | **Splash Potion of Nether Dimensional Rift** | 1 | Brewing Stand | Potion of Nether Dimensional Rift + Gunpowder |
 | **Star Board Staff** | 1 | Crafting Table | 1× Blue Cosmic Crystal, 1× Cosmic Core, 2× Elyeetle Wing, 2× Cosmonium Ingot, 1× Pink Cosmic Crystal |
-| **Stick** | 4 | Crafting Table | 2× Distorted Planks |
 | **Stick** | 4 | Crafting Table | 2× Endra Planks |
+| **Stick** | 4 | Crafting Table | 2× Void Planks |
+| **Stick** | 4 | Crafting Table | 2× Distorted Planks |
 | **Stick** | 4 | Crafting Table | 2× Cosmic Planks |
 | **Stick** | 4 | Crafting Table | 2× Blushie Planks |
-| **Stick** | 4 | Crafting Table | 2× Void Planks |
 | **Supreme Eye of Ender** | 1 | Crafting Table | 1× Elyeetle Wing, 1× Cosmic Core, 1× Ender Eye, 1× Dragonscale, 1× Ascendant |
 | **Tinted Ender Glass** | 2 | Crafting Table | 4× Amethyst Shard, 1× Ender Glass |
 | **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Cosmic Planks |
-| **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Distorted Planks |
 | **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Endra Planks |
 | **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Blushie Planks |
+| **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Distorted Planks |
 | **Tripwire Hook** | 2 | Crafting Table | 1× Iron Ingot, 1× Stick, 1× Void Planks |
 | **Void Axe** | 1 | Crafting Table | 2× Dark Matter, 1× Ascendant, 2× Voidstone |
 | **Void Block Slab** | 6 | Crafting Table | 3× Ender Void Block |
@@ -743,35 +743,35 @@
 | **Warping Stick** | 1 | Crafting Table | 4× Blushie Bark, 1× Block of Ender Pearl, 2× Blushie Rod |
 | **White Stained Ender Glass** | 8 | Crafting Table | 8× Ender Glass, 1× White Dye |
 | **White Void Block** | 8 | Crafting Table | 8× Ender Void Block, 1× White Dye |
+| **Wooden Axe** | 1 | Crafting Table | 3× Blushie Planks, 2× Stick |
+| **Wooden Axe** | 1 | Crafting Table | 3× Distorted Planks, 2× Stick |
 | **Wooden Axe** | 1 | Crafting Table | 3× Void Planks, 2× Stick |
 | **Wooden Axe** | 1 | Crafting Table | 3× Cosmic Planks, 2× Stick |
-| **Wooden Axe** | 1 | Crafting Table | 3× Distorted Planks, 2× Stick |
-| **Wooden Axe** | 1 | Crafting Table | 3× Blushie Planks, 2× Stick |
 | **Wooden Axe** | 1 | Crafting Table | 3× Endra Planks, 2× Stick |
 | **Wooden Battle Axe** | 1 | Crafting Table | 5× Cosmic Planks, 2× Stick |
 | **Wooden Claymore** | 1 | Crafting Table | 4× Cosmic Planks, 1× Stick |
 | **Wooden Greatsword** | 1 | Crafting Table | 4× Cosmic Planks, 1× Stick |
+| **Wooden Hoe** | 1 | Crafting Table | 2× Blushie Planks, 2× Stick |
+| **Wooden Hoe** | 1 | Crafting Table | 2× Void Planks, 2× Stick |
+| **Wooden Hoe** | 1 | Crafting Table | 2× Endra Planks, 2× Stick |
 | **Wooden Hoe** | 1 | Crafting Table | 2× Cosmic Planks, 2× Stick |
 | **Wooden Hoe** | 1 | Crafting Table | 2× Distorted Planks, 2× Stick |
-| **Wooden Hoe** | 1 | Crafting Table | 2× Blushie Planks, 2× Stick |
-| **Wooden Hoe** | 1 | Crafting Table | 2× Endra Planks, 2× Stick |
-| **Wooden Hoe** | 1 | Crafting Table | 2× Void Planks, 2× Stick |
 | **Wooden Morningstar** | 1 | Crafting Table | 3× Cosmic Planks, 1× Stick |
-| **Wooden Pickaxe** | 1 | Crafting Table | 3× Endra Planks, 2× Stick |
+| **Wooden Pickaxe** | 1 | Crafting Table | 3× Distorted Planks, 2× Stick |
 | **Wooden Pickaxe** | 1 | Crafting Table | 3× Void Planks, 2× Stick |
 | **Wooden Pickaxe** | 1 | Crafting Table | 3× Cosmic Planks, 2× Stick |
+| **Wooden Pickaxe** | 1 | Crafting Table | 3× Endra Planks, 2× Stick |
 | **Wooden Pickaxe** | 1 | Crafting Table | 3× Blushie Planks, 2× Stick |
-| **Wooden Pickaxe** | 1 | Crafting Table | 3× Distorted Planks, 2× Stick |
 | **Wooden Scythe** | 1 | Crafting Table | 3× Cosmic Planks, 2× Stick |
 | **Wooden Shovel** | 1 | Crafting Table | 1× Distorted Planks, 2× Stick |
+| **Wooden Shovel** | 1 | Crafting Table | 1× Cosmic Planks, 2× Stick |
 | **Wooden Shovel** | 1 | Crafting Table | 1× Endra Planks, 2× Stick |
 | **Wooden Shovel** | 1 | Crafting Table | 1× Void Planks, 2× Stick |
-| **Wooden Shovel** | 1 | Crafting Table | 1× Cosmic Planks, 2× Stick |
 | **Wooden Shovel** | 1 | Crafting Table | 1× Blushie Planks, 2× Stick |
-| **Wooden Sword** | 1 | Crafting Table | 2× Void Planks, 1× Stick |
-| **Wooden Sword** | 1 | Crafting Table | 2× Cosmic Planks, 1× Stick |
-| **Wooden Sword** | 1 | Crafting Table | 2× Blushie Planks, 1× Stick |
 | **Wooden Sword** | 1 | Crafting Table | 2× Distorted Planks, 1× Stick |
+| **Wooden Sword** | 1 | Crafting Table | 2× Blushie Planks, 1× Stick |
+| **Wooden Sword** | 1 | Crafting Table | 2× Cosmic Planks, 1× Stick |
+| **Wooden Sword** | 1 | Crafting Table | 2× Void Planks, 1× Stick |
 | **Wooden Sword** | 1 | Crafting Table | 2× Endra Planks, 1× Stick |
 | **Yellow Crystal Throwing Knife** | 4 | Crafting Table | 1× Yellow Primevel Crystal, 1× Ender Stick |
 | **Yellow Primevel Crystal** | 9 | Crafting Table | 1× Block of Yellow Primevel Crystal |

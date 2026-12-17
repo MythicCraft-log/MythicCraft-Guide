@@ -8,11 +8,11 @@
 | **Bō** | 1 | Crafting Table | 3× Stick, 2× String |
 | **Candy Cane** | 1 | Crafting Table | 2× Sugar, 2× Diamond |
 | **Christmas Tree** | 1 | Crafting Table | 4× Dark Oak Sapling, 1× Gold Ingot, 2× Diamond |
-| **Club** | 1 | Crafting Table | 2× Mangrove Log |
-| **Club** | 1 | Crafting Table | 2× Log |
-| **Club** | 1 | Crafting Table | 2× Warped Stem |
-| **Club** | 1 | Crafting Table | 2× Crimson Stem |
 | **Club** | 1 | Crafting Table | 2× Cherry Log |
+| **Club** | 1 | Crafting Table | 2× Log |
+| **Club** | 1 | Crafting Table | 2× Crimson Stem |
+| **Club** | 1 | Crafting Table | 2× Mangrove Log |
+| **Club** | 1 | Crafting Table | 2× Warped Stem |
 | **Copper Barbed Mace** | 1 | Crafting Table | 4× Copper Ingot, 3× Stick |
 | **Copper Bardiche** | 1 | Crafting Table | 5× Copper Ingot, 2× Stick |
 | **Copper Bearbed Axe** | 1 | Crafting Table | 4× Copper Ingot, 2× Stick |

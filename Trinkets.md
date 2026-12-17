@@ -1,8 +1,8 @@
 # 💍 Trinkets, accessories & artefacts
 
-**187** wearable trinkets and usable artefacts. Accessories go in the accessory slots added by **Novelty** (open them from your inventory). Artefacts from Minecraft Dungeons are used like items and have a cooldown.
+**192** wearable trinkets and usable artefacts. Accessories go in the accessory slots added by **Novelty** (open them from your inventory). Artefacts from Minecraft Dungeons are used like items and have a cooldown.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Crysnight](#crysnight) · [Euforia's Items](#euforias-items) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Crysnight](#crysnight) · [Euforia's Items](#euforias-items) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Tempered in Flame](#tempered-in-flame)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -230,5 +230,15 @@
 | **Wind Horn** | Artefact (use item) | Inflicts Knockback and Slowness; Cooldown: 10s |
 | **Wonderful Wheat** | Artefact (use item) | Summons a Tamed Llama; Cooldown: 37s |
 | **Wonderful Wheat** | Artefact (use item) | Summons a Tamed Llama; Cooldown: 30s |
+
+## Tempered in Flame
+
+| Trinket | Slot | What it does |
+|---|---|---|
+| **Cross Bracelet** | Off-hand | Angels have less target range; Nearby Unholy Fae mobs; now heal you; Grants Immunity to; Potent Seraph Crystal |
+| **Eldrich Crystal Bracelet** | Off-hand | Summons a Disc; that grants Resistance to; all players inside |
+| **Infernal Crystal Bracelet** | Off-hand | Summons a Disc; that grants Speed to; all players inside |
+| **Lava Charm** | Off-hand | Grants 7 seconds immunity to; fire and lava; cooldown resets when standing in air |
+| **Plasma Crystal Bracelet** | Off-hand | Summons a Disc; that grants Strength to; all players inside |
 
 [⬆ Back to the guide](README.md)

@@ -83,6 +83,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Swords of Adventure | Skully | Adventure Time swords |
 | System Dynamic Lights | Not listed in the pack | Held and dropped light sources light up the area |
 | System Wyverns | SystemTv (@SystemTv_) | Tameable wyverns with their own gear |
+| Tempered in Flame | Sir Rel | Reworks the Nether with new biomes, mobs, bosses, ores, gear and structures |
 | The Ultimate's Remaster | Athan213 | Ultimate-tier tools and armor |
 | Trek Structures | Unofficial Bedrock port of the Trek datapack | Port of the Trek datapack: 100+ new Overworld structures |
 | True Experience Book | Truecowboy | Store experience in a book |
