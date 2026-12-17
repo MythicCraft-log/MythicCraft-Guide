@@ -984,7 +984,7 @@ No special powers: the plain Minecraft experience.
 |---|---|
 | **Crimson Body** | Your body is covered in a layer of living, slimy blood. |
 | **Blood Harvest** | Creatures you kill drop Blood Essence equal to their max health. Bosses and undead mobs drop none, but other players do. |
-| **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): all II. Mid-Rank (500-1000): all III. High-Rank (1000, max): Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
+| **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): 2 rows of hearts, Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): 3 rows of hearts, all II. Mid-Rank (500-1000): 4 rows of hearts, all III. High-Rank (1000, max): 5 rows of hearts, Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
 | **Bloodthirsty** | As a Vampire, your diet is limited to drinking blood. You may not satiate your hunger with normal foods, and instead can only drink blood. Blood is restored every time you hit any living being. If your blood reaches zero, you get weakness and will continuously take damage. |
 | **Demon Dash** | Use the Demon Dash item to blink up to 15 blocks forward. |
 | **Sun-Cursed** | Direct sunlight burns you badly. |
