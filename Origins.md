@@ -2,7 +2,7 @@
 
 MythicCraft uses **Origins Plus** with the **Heroic Origins** expansion. Every player picks an **Origin** (race) and a **Class** when they first join. Use an **Orb of Origins** to change either one later.
 
-There are **23 origins** and **15 classes**.
+There are **29 origins** and **15 classes**.
 
 **Tips**
 - Your origin's active powers are items in your inventory. Use them to trigger the power.
@@ -39,6 +39,12 @@ There are **23 origins** and **15 classes**.
 | [Rootkin](#rootkin) | High gameplay impact | 6 | 10 |
 | [Child of Zeus](#child-of-zeus) | High gameplay impact | 7 | 16 |
 | [Vampire](#vampire) | High gameplay impact | 6 | 16 |
+| [Sun-Dragonkin](#sun-dragonkin) | High gameplay impact | 5 | 22 |
+| [Moon-Dragonkin](#moon-dragonkin) | High gameplay impact | 5 | 27 |
+| [Sea-Dragonkin](#sea-dragonkin) | High gameplay impact | 5 | 19 |
+| [Sky-Dragonkin](#sky-dragonkin) | High gameplay impact | 5 | 19 |
+| [Remnant](#remnant) | High gameplay impact | 10 | 14 |
+| [Blood Demon](#blood-demon) | High gameplay impact | 10 | 13 |
 
 ### Classes
 
@@ -754,6 +760,256 @@ No special powers: the plain Minecraft experience.
 | 14 | Venomous Bats | Item | 60 levels |
 | 15 | Charged Bats | Item | 60 levels |
 | 16 | Vampire King's Right | Item | 60 levels |
+
+[⬆ Back to contents](#contents)
+
+### Sun-Dragonkin
+
+*Bound by blood to the sun wyverns of Skyveil, the Sun-Dragonkin carry a Dragon Soul Link that lets them take the shape of a radiant sun wyvern.  They learn the Sun Dragon's Breathing Techniques, passed down through generations of Sun-Dragonkin.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Sun Dragon Form and your normal form. |
+| **Sun Dragon Form** | In Sun Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
+| **Sun Breath** | In Sun Dragon Form, hold the Sun Breath item to breathe a long blast of searing sunlight that burns everything in front of you. 5s cooldown. |
+| **Sunwing Flight** | In Sun Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
+| **Daylight Fury** | During the day, your breath and Breathing Techniques deal 2x damage. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Sun-Dragon: 1st Breath | Item | 5 levels |
+| 2 | Sun-Dragon: 2nd Breath | Item | 10 levels |
+| 3 | Sun-Dragon: 3rd Breath | Item | 15 levels |
+| 4 | Sun-Dragon: 4th Breath | Item | 20 levels |
+| 5 | Sun-Dragon: 5th Breath | Item | 25 levels |
+| 6 | Sun-Dragon: 6th Breath | Item | 30 levels |
+| 7 | Sun-Dragon: 7th Breath | Item | 35 levels |
+| 8 | Sun-Dragon: 8th Breath | Item | 40 levels |
+| 9 | Sun-Dragon: 9th Breath | Item | 45 levels |
+| 10 | Sun-Dragon: 10th Breath | Item | 50 levels |
+| 11 | Sun-Dragon: 11th Breath | Item | 55 levels |
+| 12 | Sun-Dragon: 12th Breath | Item | 60 levels |
+| 13 | Sun-Dragon: 13th Breath | Item | 65 levels |
+| 14 | Sun-Dragon: 14th Breath | Item | 70 levels |
+| 15 | Sun-Dragon: 15th Breath | Item | 75 levels |
+| 16 | Sun-Dragon: 16th Breath | Item | 80 levels |
+| 17 | Sun-Dragon: 17th Breath | Item | 85 levels |
+| 18 | Sun-Dragon: 18th Breath | Item | 90 levels |
+| 19 | Sun-Dragon: 19th Breath | Item | 95 levels |
+| 20 | Sun-Dragon: 20th Breath | Item | 100 levels |
+| 21 | Sun-Dragon: 21st Breath | Item | 105 levels |
+| 22 | Sun-Dragon: Final Breath | Item | 110 levels |
+
+[⬆ Back to contents](#contents)
+
+### Moon-Dragonkin
+
+*Bound by blood to the moon wyverns of Skyveil, the Moon-Dragonkin carry a Dragon Soul Link that lets them take the shape of a shadowy moon wyvern.  They learn the Moon Dragon's Breathing Techniques, passed down through generations of Moon-Dragonkin.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Moon Dragon Form and your normal form. |
+| **Moon Dragon Form** | In Moon Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
+| **Moon Breath** | In Moon Dragon Form, hold the Moon Breath item to breathe a long blast of cold moonfire that burns everything in front of you. 5s cooldown. |
+| **Moonwing Flight** | In Moon Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
+| **Moonlit Fury** | At night, your breath and Breathing Techniques deal 2x damage. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Moon-Dragon: 1st Breath | Item | 5 levels |
+| 2 | Moon-Dragon: 2nd Breath | Item | 10 levels |
+| 3 | Moon-Dragon: 3rd Breath | Item | 15 levels |
+| 4 | Moon-Dragon: 4th Breath | Item | 20 levels |
+| 5 | Moon-Dragon: 5th Breath | Item | 25 levels |
+| 6 | Moon-Dragon: 6th Breath | Item | 30 levels |
+| 7 | Moon-Dragon: 7th Breath | Item | 35 levels |
+| 8 | Moon-Dragon: 8th Breath | Item | 40 levels |
+| 9 | Moon-Dragon: 9th Breath | Item | 45 levels |
+| 10 | Moon-Dragon: 10th Breath | Item | 50 levels |
+| 11 | Moon-Dragon: 11th Breath | Item | 55 levels |
+| 12 | Moon-Dragon: 12th Breath | Item | 60 levels |
+| 13 | Moon-Dragon: 13th Breath | Item | 65 levels |
+| 14 | Moon-Dragon: 14th Breath | Item | 70 levels |
+| 15 | Moon-Dragon: 15th Breath | Item | 75 levels |
+| 16 | Moon-Dragon: 16th Breath | Item | 80 levels |
+| 17 | Moon-Dragon: 17th Breath | Item | 85 levels |
+| 18 | Moon-Dragon: 18th Breath | Item | 90 levels |
+| 19 | Moon-Dragon: 19th Breath | Item | 95 levels |
+| 20 | Moon-Dragon: 20th Breath | Item | 100 levels |
+| 21 | Moon-Dragon: 21st Breath | Item | 105 levels |
+| 22 | Moon-Dragon: 22nd Breath | Item | 110 levels |
+| 23 | Moon-Dragon: 23rd Breath | Item | 115 levels |
+| 24 | Moon-Dragon: 24th Breath | Item | 120 levels |
+| 25 | Moon-Dragon: 25th Breath | Item | 125 levels |
+| 26 | Moon-Dragon: 26th Breath | Item | 130 levels |
+| 27 | Moon-Dragon: 27th Breath | Item | 135 levels |
+
+[⬆ Back to contents](#contents)
+
+### Sea-Dragonkin
+
+*Bound by blood to the sea wyverns of Skyveil, the Sea-Dragonkin carry a Dragon Soul Link that lets them take the shape of a deep-blue sea wyvern.  They learn the Sea Dragon's Breathing Techniques, passed down through generations of Sea-Dragonkin.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Sea Dragon Form and your normal form. |
+| **Sea Dragon Form** | In Sea Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
+| **Sea Breath** | In Sea Dragon Form, hold the Sea Breath item to breathe a long blast of searing tidefire that burns everything in front of you. 5s cooldown. |
+| **Seawing Flight** | In Sea Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
+| **Tidal Fury** | In water or in the rain, your breath and Breathing Techniques deal 2x damage. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Sea-Dragon: 1st Breath | Item | 5 levels |
+| 2 | Sea-Dragon: 2nd Breath | Item | 10 levels |
+| 3 | Sea-Dragon: 3rd Breath | Item | 15 levels |
+| 4 | Sea-Dragon: 4th Breath | Item | 20 levels |
+| 5 | Sea-Dragon: 5th Breath | Item | 25 levels |
+| 6 | Sea-Dragon: 6th Breath | Item | 30 levels |
+| 7 | Sea-Dragon: 7th Breath | Item | 35 levels |
+| 8 | Sea-Dragon: 8th Breath | Item | 40 levels |
+| 9 | Sea-Dragon: 9th Breath | Item | 45 levels |
+| 10 | Sea-Dragon: 10th Breath | Item | 50 levels |
+| 11 | Sea-Dragon: 11th Breath | Item | 55 levels |
+| 12 | Sea-Dragon: 12th Breath | Item | 60 levels |
+| 13 | Sea-Dragon: 13th Breath | Item | 65 levels |
+| 14 | Sea-Dragon: 14th Breath | Item | 70 levels |
+| 15 | Sea-Dragon: 15th Breath | Item | 75 levels |
+| 16 | Sea-Dragon: 16th Breath | Item | 80 levels |
+| 17 | Sea-Dragon: 17th Breath | Item | 85 levels |
+| 18 | Sea-Dragon: 18th Breath | Item | 90 levels |
+| 19 | Sea-Dragon: 19th Breath | Item | 95 levels |
+
+[⬆ Back to contents](#contents)
+
+### Sky-Dragonkin
+
+*Bound by blood to the sky wyverns of Skyveil, the Sky-Dragonkin carry a Dragon Soul Link that lets them take the shape of a gleaming white-and-gold sky wyvern.  They learn the Sky Dragon's Breathing Techniques, passed down through generations of Sky-Dragonkin.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Sky Dragon Form and your normal form. |
+| **Sky Dragon Form** | In Sky Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
+| **Sky Breath** | In Sky Dragon Form, hold the Sky Breath item to breathe a long blast of blinding skyfire that burns everything in front of you. 5s cooldown. |
+| **Skywing Flight** | In Sky Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
+| **Skyborne Fury** | While flying, your breath and Breathing Techniques deal 2x damage. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Sky-Dragon: 1st Breath | Item | 5 levels |
+| 2 | Sky-Dragon: 2nd Breath | Item | 10 levels |
+| 3 | Sky-Dragon: 3rd Breath | Item | 15 levels |
+| 4 | Sky-Dragon: 4th Breath | Item | 20 levels |
+| 5 | Sky-Dragon: 5th Breath | Item | 25 levels |
+| 6 | Sky-Dragon: 6th Breath | Item | 30 levels |
+| 7 | Sky-Dragon: 7th Breath | Item | 35 levels |
+| 8 | Sky-Dragon: 8th Breath | Item | 40 levels |
+| 9 | Sky-Dragon: 9th Breath | Item | 45 levels |
+| 10 | Sky-Dragon: 10th Breath | Item | 50 levels |
+| 11 | Sky-Dragon: 11th Breath | Item | 55 levels |
+| 12 | Sky-Dragon: 12th Breath | Item | 60 levels |
+| 13 | Sky-Dragon: 13th Breath | Item | 65 levels |
+| 14 | Sky-Dragon: 14th Breath | Item | 70 levels |
+| 15 | Sky-Dragon: 15th Breath | Item | 75 levels |
+| 16 | Sky-Dragon: 16th Breath | Item | 80 levels |
+| 17 | Sky-Dragon: 17th Breath | Item | 85 levels |
+| 18 | Sky-Dragon: 18th Breath | Item | 90 levels |
+| 19 | Sky-Dragon: 19th Breath | Item | 95 levels |
+
+[⬆ Back to contents](#contents)
+
+### Remnant
+
+*When the Wither was first called into the world, its three skulls were torn from the fallen guards of the Nether fortresses, and every soul they held was meant to burn away. Some did not. The Remnants are what was left behind: wither skeletons who clawed back pieces of their old minds, grown tall and gaunt in the Wither's black fire. Its curse lives in their marrow. Every touch withers, the sun scorches their bones, and the piglins of the bastions, who still remember the fortress wars, never forgive the dead that walk. A Remnant is a lost soul. It was torn from its rest and refused by both the living world and the next, so it wanders between them, half-remembering a name it can no longer speak. Other lost souls drift toward it like moths, and from their whispers it learns the forgotten forms of Death Breathing.  They carry four Hexes inherited from the three-headed storm itself, and learn the Death Breathing forms of the lost souls who walk beside them.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Wither Hexes** | You start with four Hexes: fast, invisible splash curses. Withering Hex (Wither II, 8s, 3s cooldown), Harrowing Hex (Harming II, 6s cooldown), Lingering Withering Hex (Wither cloud, 8s, 5s cooldown) and Lingering Harrowing Hex (Harming cloud, 8s, 10s cooldown). |
+| **Withered Form** | You walk the world in the body of a wither skeleton, standing as tall as one. |
+| **Witherbound** | Undead mobs (except zombified piglins) treat you as one of their own, and the Wither's curse cannot touch you: you are immune to Wither. |
+| **Withering Touch** | Every hit you land inflicts Wither for 2 seconds. |
+| **Undead Blood** | Potions affect you like undead mobs: Harming heals you, Healing hurts you, and Poison and Regeneration do nothing. |
+| **Undead** | You begin to burn in daylight if you are not invisible or if not wearing any helmet. |
+| **Nether Inhabitant** | Your natural spawn will be in the Nether. |
+| **Ancient Grudge** | Piglins and zombified piglins are always hostile to you, gold or no gold. |
+| **Infernal Vigor** | You always have Fire Resistance and Speed III. Sunlight still burns you. |
+| **Soul Stride** | Soul sand and soul soil do not slow you down. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Withering Hex | Item | Free (starts unlocked) |
+| 2 | Harrowing Hex | Item | Free (starts unlocked) |
+| 3 | Lingering Withering Hex | Item | Free (starts unlocked) |
+| 4 | Lingering Harrowing Hex | Item | Free (starts unlocked) |
+| 5 | Wither Skull | Item | 10 levels |
+| 6 | Grave Cutter | Item | 20 levels |
+| 7 | Soul Snare | Item | 30 levels |
+| 8 | Mourning Crescent | Item | 40 levels |
+| 9 | Funeral Procession | Item | 50 levels |
+| 10 | Reaper's Toll | Item | 60 levels |
+| 11 | Corpse Lantern | Item | 70 levels |
+| 12 | Underworld Spiral | Item | 80 levels |
+| 13 | Silent Burial | Item | 90 levels |
+| 14 | Death God's Embrace | Item | 100 levels |
+
+[⬆ Back to contents](#contents)
+
+### Blood Demon
+
+*Deep beneath the Nether's crimson forests lies a lake of boiling blood, fed by every soul the fortresses ever claimed. The cursed souls trapped there do not rest. They twist and hunger, and from time to time one of them claws its way back into a body of flesh. Those reborn this way are the Blood Demons: undying, sun-cursed and always thirsty, bound to the damned souls that still whisper from the lake. Every drop of Blood Essence they drink feeds the curse, and the curse makes them stronger, carrying them from a nameless No-Rank Demon to a feared High-Rank Demon. No armor can hold a body that is always tearing itself apart and healing again.  They wield the blood techniques handed down by the demons who came before them.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Crimson Body** | Your body is covered in a layer of living, slimy blood. |
+| **Blood Harvest** | Creatures you kill drop Blood Essence equal to their max health. Bosses and undead mobs drop none, but other players do. |
+| **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): all II. Mid-Rank (500-1000): all III. High-Rank (1000, max): Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
+| **Bloodthirsty** | As a Vampire, your diet is limited to drinking blood. You may not satiate your hunger with normal foods, and instead can only drink blood. Blood is restored every time you hit any living being. If your blood reaches zero, you get weakness and will continuously take damage. |
+| **Demon Dash** | Use the Demon Dash item to blink up to 15 blocks forward. |
+| **Sun-Cursed** | Direct sunlight burns you badly. |
+| **Nether Inhabitant** | Your natural spawn will be in the Nether. |
+| **Damned Kin** | Undead mobs see you as one of their own and leave you alone. |
+| **Venomous Blood** | Every hit you land poisons for 2 seconds, and poison cannot harm you. |
+| **Cursed Flesh** | You cannot wear any armor. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | §4Demon Dash | Item | Free (starts unlocked) |
+| 2 | §4Rampant Arc Rampage | Item | 5 levels |
+| 3 | §4Rotating Circular Slashes: Flying Blood Scythes | Item | 10 levels |
+| 4 | §cSlicing Artery | Item | 15 levels |
+| 5 | §cCrimson Tide | Item | 20 levels |
+| 6 | §cRampant Arc Frenzy | Item | 25 levels |
+| 7 | §cSlaughter House | Item | 30 levels |
+| 8 | §cVein Frenzy | Item | 35 levels |
+| 9 | §cBlack Blood Brambles | Item | 40 levels |
+| 10 | §fBlack Blood - Brambles | Item | 45 levels |
+| 11 | §fShockwave | Item | 50 levels |
+| 12 | §fEnergy Ball | Item | 55 levels |
+| 13 | §fShockwave Energy Blast | Item | 60 levels |
 
 [⬆ Back to contents](#contents)
 

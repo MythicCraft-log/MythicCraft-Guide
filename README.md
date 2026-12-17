@@ -12,7 +12,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [💍 Trinkets](Trinkets.md) | 187 accessories, charms, rings and Dungeons artefacts |
 | [🎒 Items](Items.md) | 1635 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
 | [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
-| [🧬 Origins](Origins.md) | 23 origins and 14 classes: every power, weakness, perk and Heroic ability with its XP cost |
+| [🧬 Origins](Origins.md) | 29 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
 | [🐺 Mobs](Mobs.md) | 637 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
 | [👑 Bosses](Bosses.md) | 149 bosses and mini-bosses |
 | [🏰 Structures](Structures.md) | 911 kinds of structures and where they generate |
@@ -34,6 +34,7 @@ Other things to know:
 - **Accessory slots:** trinkets go in the accessory slots added by Novelty.
 - **Roll & stamina:** you can dodge roll, and sprinting and rolling use stamina.
 - **Reforge:** weapons and armor can be reforged for random bonus stats.
+- **Armed mobs:** zombies, husks, drowned and zombie villagers can spawn wearing a random full armor set from the add-ons and holding a random add-on sword. Skeletons, strays and bogged can carry a random add-on bow and fire its own arrows. Pillagers can carry add-on crossbows and vindicators any add-on melee weapon. Boss drops, More Bosses, SAO Swords, Lost Weapons, Elemental Weapons, Origins items, the 4D Sword and the Artemis bows never show up, and mobs never drop the gear they spawn with.
 
 ## 🧩 Add-ons in the pack
 
