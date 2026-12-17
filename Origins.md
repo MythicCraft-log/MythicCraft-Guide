@@ -1209,6 +1209,6 @@ No special powers: the plain Minecraft experience.
 
 ---
 
-*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. See [Credits](Credits.md) for every creator.*
+*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. The Dragonkin dragon forms come from **Skyveil Wyverns** by AL3XANDRE, and the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon's arts come from **Kimetsunoyaiba** (Breathing Abilities) by Orca Jr. See [Credits](Credits.md) for every creator.*
 
 [🏠 Back to the guide](README.md)

@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.9**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 88 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.9**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 90 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -19,7 +19,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [💎 Ores](Ores.md) | 58 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8152 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 88 add-ons |
+| [🙏 Credits](Credits.md) | The creators of all 90 add-ons |
 
 ## ⚔️ How combat works
 
@@ -74,6 +74,7 @@ Other things to know:
 | Improvised Guns | R401 / JERA | Muskets, shotguns, mortars and other early guns |
 | Java Saturation | Raiyon | Java-style hunger and saturation |
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
+| Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
 | Lost Fragments | Skully | Legendary weapons rebuilt from fragments found in the frost |
 | Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
@@ -96,7 +97,7 @@ Other things to know:
 | Ninja | Skully | Ninja weapons, armor and tools |
 | Novelty (accessory slots) | Kamii | Adds accessory slots used by Artifacts, Euforia's Items and Magic Rings |
 | Ore & Tree Vein Miner | RisabGamerz | Crouch and break to mine whole ore veins and trees |
-| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy) | Pick an origin with its own powers, weaknesses and hero abilities |
+| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr | Pick an origin with its own powers, weaknesses and hero abilities |
 | PandaMine's Better Low Fire | PandaMine5 | Smaller fire overlay and no lava fog |
 | Paxels & AIOTs | Dorios Studios | All-in-one tools |
 | Piggyback | Daniye | Ride on other players' backs |
@@ -112,6 +113,7 @@ Other things to know:
 | Ruins Reforged | HungKaioZ | Reworked ruins |
 | SAO Swords | Not listed in the pack | 8 Sword Art Online swords with sword skills (sneak to switch) |
 | Simple Damage Indicator | Euforia | Shows damage numbers when you hit |
+| Skyveil Wyverns | AL3XANDRE | Sun, Moon, Sky and Sea wyverns, used for the Dragonkin origins' dragon forms (inside Origins Plus) |
 | Structure Mayhem | Sir Rel | Many new structures |
 | Sweep 'N Slash | Seawhite, theaddonn | Java Edition 1.9+ combat: attack cooldowns, sweeping and crits |
 | Swords of Adventure | Skully | Adventure Time swords |

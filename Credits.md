@@ -38,6 +38,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Improvised Guns | R401 / JERA | Muskets, shotguns, mortars and other early guns |
 | Java Saturation | Raiyon | Java-style hunger and saturation |
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
+| Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
 | Lost Fragments | Skully | Legendary weapons rebuilt from fragments found in the frost |
 | Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
@@ -60,7 +61,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Ninja | Skully | Ninja weapons, armor and tools |
 | Novelty (accessory slots) | Kamii | Adds accessory slots used by Artifacts, Euforia's Items and Magic Rings |
 | Ore & Tree Vein Miner | RisabGamerz | Crouch and break to mine whole ore veins and trees |
-| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy) | Pick an origin with its own powers, weaknesses and hero abilities |
+| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr | Pick an origin with its own powers, weaknesses and hero abilities |
 | PandaMine's Better Low Fire | PandaMine5 | Smaller fire overlay and no lava fog |
 | Paxels & AIOTs | Dorios Studios | All-in-one tools |
 | Piggyback | Daniye | Ride on other players' backs |
@@ -76,6 +77,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Ruins Reforged | HungKaioZ | Reworked ruins |
 | SAO Swords | Not listed in the pack | 8 Sword Art Online swords with sword skills (sneak to switch) |
 | Simple Damage Indicator | Euforia | Shows damage numbers when you hit |
+| Skyveil Wyverns | AL3XANDRE | Sun, Moon, Sky and Sea wyverns, used for the Dragonkin origins' dragon forms (inside Origins Plus) |
 | Structure Mayhem | Sir Rel | Many new structures |
 | Sweep 'N Slash | Seawhite, theaddonn | Java Edition 1.9+ combat: attack cooldowns, sweeping and crits |
 | Swords of Adventure | Skully | Adventure Time swords |
