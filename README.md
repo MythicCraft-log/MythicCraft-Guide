@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.8**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 88 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **9.6.9**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 88 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -26,7 +26,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 MythicCraft uses **Sweep 'N Slash**, which brings Java Edition combat to Bedrock:
 - **Attack cooldown:** every weapon has an attack speed. Wait for the swing to recharge to hit at full power.
 - **Sweeping:** swords and many other weapons hit enemies around your target.
-- **Critical hits:** hit while falling (jump, then attack) for bonus damage. Most weapons crit for 1.5×; some special weapons crit for up to 3×.
+- **Critical hits:** hit while falling (jump, then attack) for bonus damage. Most weapons crit for 1.5×; some special weapons crit for 2×, and the heaviest axes and maces for up to 2.75×.
 - **Axes disable shields** and crit harder the stronger they are.
 
 Other things to know:
