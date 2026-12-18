@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.0.4**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 91 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.3.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 92 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -12,14 +12,14 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [💍 Trinkets](Trinkets.md) | 192 accessories, charms, rings and Dungeons artefacts |
 | [🎒 Items](Items.md) | 1729 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
 | [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
-| [🧬 Origins](Origins.md) | 29 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
+| [🧬 Origins](Origins.md) | 30 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
 | [🐺 Mobs](Mobs.md) | 675 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
 | [👑 Bosses](Bosses.md) | 153 bosses and mini-bosses |
 | [🏰 Structures](Structures.md) | 995 kinds of structures and where they generate |
 | [💎 Ores](Ores.md) | 81 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8966 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 91 add-ons |
+| [🙏 Credits](Credits.md) | The creators of all 92 add-ons |
 
 ## ⚔️ How combat works
 
@@ -40,6 +40,7 @@ Other things to know:
 
 | Add-on | Created by | About |
 |---|---|---|
+| A Magic Way | Kamii | Spell magic, used for the Blessed Vessel abilities (inside Origins Plus) |
 | Abyssal Ascent (Ender Edition) | Sir Rel | Rebuilds the End with new biomes, mobs, ores, gear and a harder Ender Dragon |
 | Advance Enchanting | ZorroCraft | Extra enchanting features and enchantments |
 | Adventures Structures | Mrs Trader | New adventure structures to explore |
@@ -97,7 +98,7 @@ Other things to know:
 | Ninja | Skully | Ninja weapons, armor and tools |
 | Novelty (accessory slots) | Kamii | Adds accessory slots used by Artifacts, Euforia's Items and Magic Rings |
 | Ore & Tree Vein Miner | RisabGamerz | Crouch and break to mine whole ore veins and trees |
-| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr | Pick an origin with its own powers, weaknesses and hero abilities |
+| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr; Blessed Vessel abilities from A Magic Way by Kamii | Pick an origin with its own powers, weaknesses and hero abilities |
 | PandaMine's Better Low Fire | PandaMine5 | Smaller fire overlay and no lava fog |
 | Paxels & AIOTs | Dorios Studios | All-in-one tools |
 | Piggyback | Daniye | Ride on other players' backs |

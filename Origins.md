@@ -2,7 +2,7 @@
 
 MythicCraft uses **Origins Plus** with the **Heroic Origins** expansion. Every player picks an **Origin** (race) and a **Class** when they first join. Use an **Orb of Origins** to change either one later.
 
-There are **29 origins** and **15 classes**.
+There are **30 origins** and **15 classes**.
 
 **Tips**
 - Your origin's active powers are items in your inventory. Use them to trigger the power.
@@ -39,12 +39,13 @@ There are **29 origins** and **15 classes**.
 | [Rootkin](#rootkin) | High gameplay impact | 6 | 10 |
 | [Child of Zeus](#child-of-zeus) | High gameplay impact | 7 | 16 |
 | [Vampire](#vampire) | High gameplay impact | 6 | 16 |
+| [Blood Demon](#blood-demon) | High gameplay impact | 10 | 13 |
 | [Sun-Dragonkin](#sun-dragonkin) | High gameplay impact | 5 | 22 |
 | [Moon-Dragonkin](#moon-dragonkin) | High gameplay impact | 5 | 27 |
-| [Sea-Dragonkin](#sea-dragonkin) | High gameplay impact | 5 | 19 |
 | [Sky-Dragonkin](#sky-dragonkin) | High gameplay impact | 5 | 19 |
+| [Sea-Dragonkin](#sea-dragonkin) | High gameplay impact | 5 | 19 |
 | [Remnant](#remnant) | High gameplay impact | 10 | 14 |
-| [Blood Demon](#blood-demon) | High gameplay impact | 10 | 13 |
+| [Blessed Vessel](#blessed-vessel) | High gameplay impact | 9 | 19 |
 
 ### Classes
 
@@ -763,6 +764,45 @@ No special powers: the plain Minecraft experience.
 
 [⬆ Back to contents](#contents)
 
+### Blood Demon
+
+*Deep beneath the Nether's crimson forests lies a lake of boiling blood, fed by every soul the fortresses ever claimed. The cursed souls trapped there do not rest. They twist and hunger, and from time to time one of them claws its way back into a body of flesh. Those reborn this way are the Blood Demons: undying, sun-cursed and always thirsty, bound to the damned souls that still whisper from the lake. Every drop of Blood Essence they drink feeds the curse, and the curse makes them stronger, carrying them from a nameless No-Rank Demon to a feared High-Rank Demon. No armor can hold a body that is always tearing itself apart and healing again.  They wield the blood techniques handed down by the demons who came before them.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Crimson Body** | Your body is covered in a layer of living, slimy blood. |
+| **Blood Harvest** | Creatures you kill drop Blood Essence equal to their max health. Bosses and undead mobs drop none, but other players do. |
+| **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): 2 rows of hearts, Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): 3 rows of hearts, all II. Mid-Rank (500-1000): 4 rows of hearts, all III. High-Rank (1000, max): 5 rows of hearts, Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
+| **Bloodthirsty** | As a Vampire, your diet is limited to drinking blood. You may not satiate your hunger with normal foods, and instead can only drink blood. Blood is restored every time you hit any living being. If your blood reaches zero, you get weakness and will continuously take damage. |
+| **Demon Dash** | Use the Demon Dash item to blink up to 15 blocks forward. |
+| **Sun-Cursed** | Direct sunlight burns you badly. |
+| **Nether Inhabitant** | Your natural spawn will be in the Nether. |
+| **Damned Kin** | Undead mobs see you as one of their own and leave you alone. |
+| **Venomous Blood** | Every hit you land poisons for 6 seconds, and poison cannot harm you. |
+| **Cursed Flesh** | You cannot wear any armor. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Demon Dash | Item | Free (starts unlocked) |
+| 2 | Rampant Arc Rampage | Item | 5 levels |
+| 3 | Rotating Circular Slashes: Flying Blood Scythes | Item | 10 levels |
+| 4 | Slicing Artery | Item | 15 levels |
+| 5 | Crimson Tide | Item | 20 levels |
+| 6 | Rampant Arc Frenzy | Item | 25 levels |
+| 7 | Slaughter House | Item | 30 levels |
+| 8 | Vein Frenzy | Item | 35 levels |
+| 9 | Black Blood Brambles | Item | 40 levels |
+| 10 | Black Blood - Brambles | Item | 45 levels |
+| 11 | Shockwave | Item | 50 levels |
+| 12 | Energy Ball | Item | 55 levels |
+| 13 | Shockwave Energy Blast | Item | 60 levels |
+
+[⬆ Back to contents](#contents)
+
 ### Sun-Dragonkin
 
 *Bound by blood to the sun wyverns of Skyveil, the Sun-Dragonkin carry a Dragon Soul Link that lets them take the shape of a radiant sun wyvern.  They learn the Sun Dragon's Breathing Techniques, passed down through generations of Sun-Dragonkin.*
@@ -854,46 +894,6 @@ No special powers: the plain Minecraft experience.
 
 [⬆ Back to contents](#contents)
 
-### Sea-Dragonkin
-
-*Bound by blood to the sea wyverns of Skyveil, the Sea-Dragonkin carry a Dragon Soul Link that lets them take the shape of a deep-blue sea wyvern.  They learn the Sea Dragon's Breathing Techniques, passed down through generations of Sea-Dragonkin.*
-
-**Impact:** High gameplay impact
-
-| Power | What it does |
-|---|---|
-| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Sea Dragon Form and your normal form. |
-| **Sea Dragon Form** | In Sea Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
-| **Sea Breath** | In Sea Dragon Form, hold the Sea Breath item to breathe a long blast of searing tidefire that burns everything in front of you. 5s cooldown. |
-| **Seawing Flight** | In Sea Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
-| **Tidal Fury** | In water or in the rain, your breath and Breathing Techniques deal 2x damage. |
-
-**Heroic abilities** (unlocked in this order with XP levels)
-
-| # | Ability | Type | Cost |
-|---|---|---|---|
-| 1 | Sea-Dragon: 1st Breath | Item | 5 levels |
-| 2 | Sea-Dragon: 2nd Breath | Item | 10 levels |
-| 3 | Sea-Dragon: 3rd Breath | Item | 15 levels |
-| 4 | Sea-Dragon: 4th Breath | Item | 20 levels |
-| 5 | Sea-Dragon: 5th Breath | Item | 25 levels |
-| 6 | Sea-Dragon: 6th Breath | Item | 30 levels |
-| 7 | Sea-Dragon: 7th Breath | Item | 35 levels |
-| 8 | Sea-Dragon: 8th Breath | Item | 40 levels |
-| 9 | Sea-Dragon: 9th Breath | Item | 45 levels |
-| 10 | Sea-Dragon: 10th Breath | Item | 50 levels |
-| 11 | Sea-Dragon: 11th Breath | Item | 55 levels |
-| 12 | Sea-Dragon: 12th Breath | Item | 60 levels |
-| 13 | Sea-Dragon: 13th Breath | Item | 65 levels |
-| 14 | Sea-Dragon: 14th Breath | Item | 70 levels |
-| 15 | Sea-Dragon: 15th Breath | Item | 75 levels |
-| 16 | Sea-Dragon: 16th Breath | Item | 80 levels |
-| 17 | Sea-Dragon: 17th Breath | Item | 85 levels |
-| 18 | Sea-Dragon: 18th Breath | Item | 90 levels |
-| 19 | Sea-Dragon: 19th Breath | Item | 95 levels |
-
-[⬆ Back to contents](#contents)
-
 ### Sky-Dragonkin
 
 *Bound by blood to the sky wyverns of Skyveil, the Sky-Dragonkin carry a Dragon Soul Link that lets them take the shape of a gleaming white-and-gold sky wyvern.  They learn the Sky Dragon's Breathing Techniques, passed down through generations of Sky-Dragonkin.*
@@ -934,6 +934,46 @@ No special powers: the plain Minecraft experience.
 
 [⬆ Back to contents](#contents)
 
+### Sea-Dragonkin
+
+*Bound by blood to the sea wyverns of Skyveil, the Sea-Dragonkin carry a Dragon Soul Link that lets them take the shape of a deep-blue sea wyvern.  They learn the Sea Dragon's Breathing Techniques, passed down through generations of Sea-Dragonkin.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Dragon Soul Link** | You always carry a Dragon Soul Link that can't be lost. Use it to switch between Sea Dragon Form and your normal form. |
+| **Sea Dragon Form** | In Sea Dragon Form you have 100 health, Strength II, Regeneration II, Speed, Night Vision, Resistance II, Water Breathing and Conduit Power, and take no fall damage. |
+| **Sea Breath** | In Sea Dragon Form, hold the Sea Breath item to breathe a long blast of searing tidefire that burns everything in front of you. 5s cooldown. |
+| **Seawing Flight** | In Sea Dragon Form, double jump (tap jump twice quickly) to take flight. Look up or down to climb or dive; sneak to land. |
+| **Tidal Fury** | In water or in the rain, your breath and Breathing Techniques deal 2x damage. |
+
+**Heroic abilities** (unlocked in this order with XP levels)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Sea-Dragon: 1st Breath | Item | 5 levels |
+| 2 | Sea-Dragon: 2nd Breath | Item | 10 levels |
+| 3 | Sea-Dragon: 3rd Breath | Item | 15 levels |
+| 4 | Sea-Dragon: 4th Breath | Item | 20 levels |
+| 5 | Sea-Dragon: 5th Breath | Item | 25 levels |
+| 6 | Sea-Dragon: 6th Breath | Item | 30 levels |
+| 7 | Sea-Dragon: 7th Breath | Item | 35 levels |
+| 8 | Sea-Dragon: 8th Breath | Item | 40 levels |
+| 9 | Sea-Dragon: 9th Breath | Item | 45 levels |
+| 10 | Sea-Dragon: 10th Breath | Item | 50 levels |
+| 11 | Sea-Dragon: 11th Breath | Item | 55 levels |
+| 12 | Sea-Dragon: 12th Breath | Item | 60 levels |
+| 13 | Sea-Dragon: 13th Breath | Item | 65 levels |
+| 14 | Sea-Dragon: 14th Breath | Item | 70 levels |
+| 15 | Sea-Dragon: 15th Breath | Item | 75 levels |
+| 16 | Sea-Dragon: 16th Breath | Item | 80 levels |
+| 17 | Sea-Dragon: 17th Breath | Item | 85 levels |
+| 18 | Sea-Dragon: 18th Breath | Item | 90 levels |
+| 19 | Sea-Dragon: 19th Breath | Item | 95 levels |
+
+[⬆ Back to contents](#contents)
+
 ### Remnant
 
 *When the Wither was first called into the world, its three skulls were torn from the fallen guards of the Nether fortresses, and every soul they held was meant to burn away. Some did not. The Remnants are what was left behind: wither skeletons who clawed back pieces of their old minds, grown tall and gaunt in the Wither's black fire. Its curse lives in their marrow. Every touch withers, the sun scorches their bones, and the piglins of the bastions, who still remember the fortress wars, never forgive the dead that walk. A Remnant is a lost soul. It was torn from its rest and refused by both the living world and the next, so it wanders between them, half-remembering a name it can no longer speak. Other lost souls drift toward it like moths, and from their whispers it learns the forgotten forms of Death Breathing.  They carry four Hexes inherited from the three-headed storm itself, and learn the Death Breathing forms of the lost souls who walk beside them.*
@@ -945,7 +985,7 @@ No special powers: the plain Minecraft experience.
 | **Wither Hexes** | You start with four Hexes: fast, invisible splash curses. Withering Hex (Wither II, 8s, 3s cooldown), Harrowing Hex (Harming II, 6s cooldown), Lingering Withering Hex (Wither cloud, 8s, 5s cooldown) and Lingering Harrowing Hex (Harming cloud, 8s, 10s cooldown). |
 | **Withered Form** | You walk the world in the body of a wither skeleton, standing as tall as one. |
 | **Witherbound** | Undead mobs (except zombified piglins) treat you as one of their own, and the Wither's curse cannot touch you: you are immune to Wither. |
-| **Withering Touch** | Every hit you land inflicts Wither for 2 seconds. |
+| **Withering Touch** | Every hit you land inflicts Wither for 6 seconds. |
 | **Undead Blood** | Potions affect you like undead mobs: Harming heals you, Healing hurts you, and Poison and Regeneration do nothing. |
 | **Undead** | You begin to burn in daylight if you are not invisible or if not wearing any helmet. |
 | **Nether Inhabitant** | Your natural spawn will be in the Nether. |
@@ -974,42 +1014,59 @@ No special powers: the plain Minecraft experience.
 
 [⬆ Back to contents](#contents)
 
-### Blood Demon
+### Blessed Vessel
 
-*Deep beneath the Nether's crimson forests lies a lake of boiling blood, fed by every soul the fortresses ever claimed. The cursed souls trapped there do not rest. They twist and hunger, and from time to time one of them claws its way back into a body of flesh. Those reborn this way are the Blood Demons: undying, sun-cursed and always thirsty, bound to the damned souls that still whisper from the lake. Every drop of Blood Essence they drink feeds the curse, and the curse makes them stronger, carrying them from a nameless No-Rank Demon to a feared High-Rank Demon. No armor can hold a body that is always tearing itself apart and healing again.  They wield the blood techniques handed down by the demons who came before them.*
+*Long ago, before the first block was ever placed, the gods walked the world and left a sliver of their power in the bloodlines of those who served them. Most of those lines faded, but a rare few descendants still wake one day with that ancient strength blazing inside them. They become Blessed Vessels: living vessels for a god's aura. The aura pours out of them as a pale blue light that weighs down every creature nearby, and it lends them the strength, speed and resilience of the heavens. The gods ask for something in return, though. A Vessel can no longer rest, eats only food touched by gold or blessed by Demeter, and trusts no shield, helmet or tool, only the holy blade. They are proud and unbreakable, and they are not entirely mortal anymore.  As the god within them stirs, a Vessel learns its Blessings, Protections and Judgements.*
 
 **Impact:** High gameplay impact
 
 | Power | What it does |
 |---|---|
-| **Crimson Body** | Your body is covered in a layer of living, slimy blood. |
-| **Blood Harvest** | Creatures you kill drop Blood Essence equal to their max health. Bosses and undead mobs drop none, but other players do. |
-| **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): 2 rows of hearts, Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): 3 rows of hearts, all II. Mid-Rank (500-1000): 4 rows of hearts, all III. High-Rank (1000, max): 5 rows of hearts, Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
-| **Bloodthirsty** | As a Vampire, your diet is limited to drinking blood. You may not satiate your hunger with normal foods, and instead can only drink blood. Blood is restored every time you hit any living being. If your blood reaches zero, you get weakness and will continuously take damage. |
-| **Demon Dash** | Use the Demon Dash item to blink up to 15 blocks forward. |
-| **Sun-Cursed** | Direct sunlight burns you badly. |
-| **Nether Inhabitant** | Your natural spawn will be in the Nether. |
-| **Damned Kin** | Undead mobs see you as one of their own and leave you alone. |
-| **Venomous Blood** | Every hit you land poisons for 2 seconds, and poison cannot harm you. |
-| **Cursed Flesh** | You cannot wear any armor. |
+| **Blessed Body** | Your body carries a god's strength: you always have Strength IV, Resistance IV and Speed IV. |
+| **Aura** | Your divine aura presses down on everything around you. Mobs within 5 blocks get Slowness II. |
+| **Vessel's Radiance** | A light-blue divine glow and drifting motes of light surround you. |
+| **Godly Diet** | You can only eat golden foods and Demeter's Bread. |
+| **Restless** | The divine within you never rests. You cannot sleep in beds. |
+| **Strong-Willed** | Your will is your shield. You cannot hold shields or totems. |
+| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon gives you Weakness, Mining Fatigue and Slowness, and takes away your Resistance. |
+| **Prideful** | You are too proud to wear a helmet. |
+| **Mortal Frailty** | Decay still clings to your mortal half. Poison and Wither deal 2x damage to you. |
 
-**Heroic abilities** (unlocked in this order with XP levels)
+**Heroic abilities** are split into skill trees. Each tree levels up on its own, and the skills inside a tree unlock in this order with XP levels.
+
+**Blessings**
 
 | # | Ability | Type | Cost |
 |---|---|---|---|
-| 1 | §4Demon Dash | Item | Free (starts unlocked) |
-| 2 | §4Rampant Arc Rampage | Item | 5 levels |
-| 3 | §4Rotating Circular Slashes: Flying Blood Scythes | Item | 10 levels |
-| 4 | §cSlicing Artery | Item | 15 levels |
-| 5 | §cCrimson Tide | Item | 20 levels |
-| 6 | §cRampant Arc Frenzy | Item | 25 levels |
-| 7 | §cSlaughter House | Item | 30 levels |
-| 8 | §cVein Frenzy | Item | 35 levels |
-| 9 | §cBlack Blood Brambles | Item | 40 levels |
-| 10 | §fBlack Blood - Brambles | Item | 45 levels |
-| 11 | §fShockwave | Item | 50 levels |
-| 12 | §fEnergy Ball | Item | 55 levels |
-| 13 | §fShockwave Energy Blast | Item | 60 levels |
+| 1 | Guiding Light | Item | 20 levels |
+| 2 | Soul Detection | Item | 40 levels |
+| 3 | Cleanse | Item | 60 levels |
+| 4 | Random Blessing | Item | 80 levels |
+| 5 | Healing Aura | Item | 100 levels |
+| 6 | Aura Walk | Item | 120 levels |
+| 7 | Flash Steps | Item | 140 levels |
+| 8 | Ascension | Item | 160 levels |
+
+**Protections**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Aura Wall | Item | 20 levels |
+| 2 | Blessed Aura Line | Item | 40 levels |
+| 3 | Absolute Area | Item | 60 levels |
+| 4 | Aura Pressure | Item | 80 levels |
+
+**Judgements**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Burst of Aura | Item | 20 levels |
+| 2 | Aura Swords | Item | 40 levels |
+| 3 | Aura Beam | Item | 60 levels |
+| 4 | Aura Rain | Item | 80 levels |
+| 5 | Field of Judgement | Item | 100 levels |
+| 6 | Aura Dragon | Item | 120 levels |
+| 7 | Unyielding Force | Item | 140 levels |
 
 [⬆ Back to contents](#contents)
 
@@ -1209,6 +1266,6 @@ No special powers: the plain Minecraft experience.
 
 ---
 
-*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. The Dragonkin dragon forms come from **Skyveil Wyverns** by AL3XANDRE, and the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon's arts come from **Kimetsunoyaiba** (Breathing Abilities) by Orca Jr. See [Credits](Credits.md) for every creator.*
+*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. The Dragonkin dragon forms come from **Skyveil Wyverns** by AL3XANDRE, the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon's arts come from **Kimetsunoyaiba** (Breathing Abilities) by Orca Jr, and the Blessed Vessel's abilities come from **A Magic Way** by Kamii. See [Credits](Credits.md) for every creator.*
 
 [🏠 Back to the guide](README.md)
