@@ -6,8 +6,8 @@
 |---|---|---|---|
 | **Chemical X** | 1 | Brewing Stand | Splash Potion + Obsidian |
 | **Chemical X** | 1 | Brewing Stand | Potion + Obsidian |
-| **Chemical X** | 1 | Crafting Table | 4× Obsidian, 1× Potion |
 | **Chemical X** | 1 | Crafting Table | 4× Obsidian, 1× Splash Potion |
+| **Chemical X** | 1 | Crafting Table | 4× Obsidian, 1× Potion |
 | **Endersoul Hand** | 1 | Crafting Table | 4× Endersoul Fragment, 1× Ender Eye |
 | **Mutant Bogged Arms** | 1 | Crafting Table | 2× Mutant Bogged Shoulder Pad, 4× Mutant Bogged Limb |
 | **Mutant Bogged Boots** | 1 | Crafting Table | 2× Mutant Bogged Limb |

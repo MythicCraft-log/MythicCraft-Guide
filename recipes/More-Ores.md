@@ -5,10 +5,10 @@
 | Makes | Count | Where | Ingredients |
 |---|---|---|---|
 | **Celestium Block** | 1 | Crafting Table | 9× Celestium Ingot |
-| **Celestium Ingot** | 1 | Crafting Table | 9× Celestium Nugget |
 | **Celestium Ingot** | 9 | Crafting Table | 1× Celestium Block |
-| **Celestium Nugget** | 1 | Crafting Table | 8× Stardust, 1× Iron Nugget |
+| **Celestium Ingot** | 1 | Crafting Table | 9× Celestium Nugget |
 | **Celestium Nugget** | 9 | Crafting Table | 1× Celestium Ingot |
+| **Celestium Nugget** | 1 | Crafting Table | 8× Stardust, 1× Iron Nugget |
 | **Celestium Upgrade** | 2 | Crafting Table | 7× Stardust, 1× Celestium Upgrade, 1× Netherite Ingot |
 | **Cobalt Axe** | 1 | Crafting Table | 3× Cobalt Ingot, 2× Stick |
 | **Cobalt Block** | 1 | Crafting Table | 9× Cobalt Ingot |
@@ -18,9 +18,9 @@
 | **Cobalt Helmet** | 1 | Crafting Table | 5× Cobalt Ingot |
 | **Cobalt Hoe** | 1 | Crafting Table | 2× Cobalt Ingot, 2× Stick |
 | **Cobalt Ingot** | 9 | Crafting Table | 1× Cobalt Block |
-| **Cobalt Ingot** | 1 | Furnace / Blast Furnace | Cobalt Ore |
-| **Cobalt Ingot** | 1 | Furnace / Blast Furnace | Raw Cobalt |
 | **Cobalt Ingot** | 1 | Furnace / Blast Furnace | Deepslate Cobalt Ore |
+| **Cobalt Ingot** | 1 | Furnace / Blast Furnace | Raw Cobalt |
+| **Cobalt Ingot** | 1 | Furnace / Blast Furnace | Cobalt Ore |
 | **Cobalt Leggings** | 1 | Crafting Table | 7× Cobalt Ingot |
 | **Cobalt Pickaxe** | 1 | Crafting Table | 3× Cobalt Ingot, 2× Stick |
 | **Cobalt Shovel** | 1 | Crafting Table | 1× Cobalt Ingot, 2× Stick |
@@ -57,9 +57,9 @@
 | **Raw Titanium** | 9 | Crafting Table | 1× Raw Titanium Block |
 | **Raw Titanium Block** | 1 | Crafting Table | 9× Raw Titanium |
 | **Ruby** | 9 | Crafting Table | 1× Ruby Block |
-| **Ruby** | 1 | Furnace / Blast Furnace | Deepslate Ruby Ore |
 | **Ruby** | 1 | Furnace / Blast Furnace | Ruby Ore |
 | **Ruby** | 1 | Furnace / Blast Furnace | Nether Ruby Ore |
+| **Ruby** | 1 | Furnace / Blast Furnace | Deepslate Ruby Ore |
 | **Ruby Axe** | 1 | Crafting Table | 3× Ruby, 2× Stick |
 | **Ruby Block** | 1 | Crafting Table | 9× Ruby |
 | **Ruby Boots** | 1 | Crafting Table | 4× Ruby |
@@ -88,16 +88,16 @@
 | **Stardust** | 1 | Furnace / Blast Furnace | End Stardust Ore |
 | **Titanium Block** | 1 | Crafting Table | 9× Titanium Ingot |
 | **Titanium Block** | 1 | Furnace / Blast Furnace | Raw Titanium Block |
-| **Titanium Ingot** | 9 | Crafting Table | 1× Titanium Block |
 | **Titanium Ingot** | 1 | Crafting Table | 9× Titanium Nugget |
+| **Titanium Ingot** | 9 | Crafting Table | 1× Titanium Block |
 | **Titanium Ingot** | 1 | Furnace / Blast Furnace | Raw Titanium |
 | **Titanium Ingot** | 1 | Furnace / Blast Furnace | Titanium Ore |
 | **Titanium Ingot** | 1 | Furnace / Blast Furnace | Deepslate Titanium Ore |
 | **Titanium Nugget** | 9 | Crafting Table | 1× Titanium Ingot |
 | **Titanium Upgrade** | 2 | Crafting Table | 7× Sapphire, 1× Titanium Upgrade, 1× Titanium Ingot |
 | **Topaz** | 9 | Crafting Table | 1× Topaz Block |
-| **Topaz** | 1 | Furnace / Blast Furnace | Deepslate Topaz Ore |
 | **Topaz** | 1 | Furnace / Blast Furnace | Topaz Ore |
+| **Topaz** | 1 | Furnace / Blast Furnace | Deepslate Topaz Ore |
 | **Topaz Axe** | 1 | Crafting Table | 3× Topaz, 2× Stick |
 | **Topaz Block** | 1 | Crafting Table | 9× Topaz |
 | **Topaz Boots** | 1 | Crafting Table | 4× Topaz |

@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.3.2**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 92 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.3.3**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 92 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -18,7 +18,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [🏰 Structures](Structures.md) | 995 kinds of structures and where they generate |
 | [💎 Ores](Ores.md) | 81 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
-| [🛠️ Crafting recipes](Recipes.md) | 8966 recipes, one page per add-on |
+| [🛠️ Crafting recipes](Recipes.md) | 8998 recipes, one page per add-on |
 | [🙏 Credits](Credits.md) | The creators of all 92 add-ons |
 
 ## ⚔️ How combat works

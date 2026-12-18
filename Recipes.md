@@ -1,6 +1,6 @@
 # 🛠️ Crafting recipes
 
-**8966** recipes, one page per add-on. Each line shows what you make, how many, where you craft it and what goes in. Shaped recipes list how many of each item the pattern uses; use the in-game recipe book to see the exact layout.
+**8998** recipes, one page per add-on. Each line shows what you make, how many, where you craft it and what goes in. Shaped recipes list how many of each item the pattern uses; use the in-game recipe book to see the exact layout.
 
 | Add-on | Recipes |
 |---|---|
@@ -25,7 +25,7 @@
 | [Euforia's Items](recipes/Euforia-s-Items.md) | 1 |
 | [Fabulous Furniture](recipes/Fabulous-Furniture.md) | 610 |
 | [Food Expanded](recipes/Food-Expanded.md) | 261 |
-| [Forsaken Odyssey](recipes/Forsaken-Odyssey.md) | 4137 |
+| [Forsaken Odyssey](recipes/Forsaken-Odyssey.md) | 4195 |
 | [Improvised Guns](recipes/Improvised-Guns.md) | 11 |
 | [Lost Fragments](recipes/Lost-Fragments.md) | 44 |
 | [Luminous Beast](recipes/Luminous-Beast.md) | 3 |

@@ -34,9 +34,9 @@
 | **Cyan Whistle (Dogs Plus)** | 1 | Crafting Table | 3× Bamboo, 1× Iron Nugget, 1× Cyan Dye |
 | **Dog Bathtub (Dogs Plus)** | 1 | Crafting Table | 2× any wooden slabs, 1× Bucket, 3× any planks |
 | **Dog Food (Dogs Plus)** | 4 | Crafting Table | 7× Paper, 1× Carrot, 1× Beef |
-| **Dog Snack (Dogs Plus)** | 6 | Crafting Table | 1× Wheat, 1× Bone, 1× Egg, 1× Carrot |
 | **Dog Snack (Dogs Plus)** | 6 | Crafting Table | 1× Wheat, 1× Bone, 1× Brown Egg, 1× Carrot |
 | **Dog Snack (Dogs Plus)** | 6 | Crafting Table | 1× Wheat, 1× Bone, 1× Blue Egg, 1× Carrot |
+| **Dog Snack (Dogs Plus)** | 6 | Crafting Table | 1× Wheat, 1× Bone, 1× Egg, 1× Carrot |
 | **Dog Soap (Dogs Plus)** | 1 | Crafting Table | 1× Potion, 2× Allium, 1× Slime Ball |
 | **Gray Big Doghouse (Dogs Plus)** | 1 | Crafting Table | 3× Gray Wool Slab, 5× any planks |
 | **Gray Dog Bed (Dogs Plus)** | 1 | Crafting Table | 5× any wooden slabs, 1× Gray Cushion |

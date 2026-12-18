@@ -180,18 +180,18 @@
 | **Eldrich Crystal Tile Stairs** | 3 | Crafting Table | 6× Eldrich Crystal Tiles |
 | **Eldrich Crystal Tiles** | 4 | Crafting Table | 4× Block of Eldrich Crystal |
 | **Eldrich Magma Crystal** | 1 | Crafting Table | 4× Eldrich Magma Crystal Shard |
-| **Eldrich Magma Crystal Shard** | 9 | Crafting Table | 1× Block of Eldrich Crystal |
 | **Eldrich Magma Crystal Shard** | 1 | Crafting Table | 1× Eldrich Crystal Spear |
 | **Eldrich Magma Crystal Shard** | 1 | Crafting Table | 1× Eldrich Crystal Bracelet |
+| **Eldrich Magma Crystal Shard** | 9 | Crafting Table | 1× Block of Eldrich Crystal |
 | **Eldrich Molten Glass** | 4 | Crafting Table | 4× Molten Glass, 1× Eldrich Magma Crystal Shard |
 | **Eldrich Torch** | 8 | Crafting Table | 1× Eldrich Magma Crystal Shard, 1× Obsidian |
 | **Flaming Wind Charge** | 4 | Crafting Table | 4× Blaze Powder, 4× Wind Charge |
 | **Flashlight** | 1 | Crafting Table | 3× Shinestone, 1× Netherite Ingot, 1× Iron Ingot |
+| **Forging Template** | 2 | Hell Soul Forge | 7× Obsidian, 1× Netherite Ingot, 1× Forging Template |
 | **Forging Template** | 2 | Hell Soul Forge | 3× Radium Ingot, 1× Netherite Ingot, 2× Block of Xenolith, 1× Forging Template, 2× Diamond |
 | **Forging Template** | 2 | Hell Soul Forge | 3× Hexite, 1× Forging Template, 3× Netherite Ingot, 2× Block of Brimstone |
-| **Forging Template** | 2 | Hell Soul Forge | 7× Netherite Scrap, 1× Netherstar, 1× Forging Template |
-| **Forging Template** | 2 | Hell Soul Forge | 7× Obsidian, 1× Netherite Ingot, 1× Forging Template |
 | **Forging Template** | 2 | Hell Soul Forge | 2× Divine Essence, 4× Block of Seraph Crystal, 1× Forging Template, 2× Netherite Scrap |
+| **Forging Template** | 2 | Hell Soul Forge | 7× Netherite Scrap, 1× Netherstar, 1× Forging Template |
 | **Fractured Bone** | 1 | Crafting Table | 1× Bone Block |
 | **Fractured Wither Bone** | 1 | Crafting Table | 1× Wither Bone Block |
 | **Furnace** | 1 | Crafting Table | 8× Cobbled Infernalslate |
@@ -259,8 +259,8 @@
 | **Infernal Crystal Tiles** | 4 | Crafting Table | 4× Block of Infernal Crystal |
 | **Infernal Magma Crystal** | 1 | Crafting Table | 4× Infernal Magma Crystal Shard |
 | **Infernal Magma Crystal Shard** | 1 | Crafting Table | 1× Infernal Crystal Bracelet |
-| **Infernal Magma Crystal Shard** | 1 | Crafting Table | 1× Infernal Crystal Spear |
 | **Infernal Magma Crystal Shard** | 9 | Crafting Table | 1× Block of Infernal Crystal |
+| **Infernal Magma Crystal Shard** | 1 | Crafting Table | 1× Infernal Crystal Spear |
 | **Infernal Molten Glass** | 4 | Crafting Table | 4× Molten Glass, 1× Infernal Magma Crystal Shard |
 | **Infernal Quartz Brick Slab** | 6 | Crafting Table | 3× Infernal Quartz Bricks |
 | **Infernal Quartz Brick Stairs** | 3 | Crafting Table | 6× Infernal Quartz Bricks |
@@ -356,9 +356,9 @@
 | **Plasma Crystal Tile Stairs** | 3 | Crafting Table | 6× Plasma Crystal Tiles |
 | **Plasma Crystal Tiles** | 4 | Crafting Table | 4× Block of Plasma Crystal |
 | **Plasma Magma Crystal** | 1 | Crafting Table | 4× Plasma Magma Crystal Shard |
-| **Plasma Magma Crystal Shard** | 9 | Crafting Table | 1× Block of Plasma Crystal |
 | **Plasma Magma Crystal Shard** | 1 | Crafting Table | 1× Plasma Crystal Spear |
 | **Plasma Magma Crystal Shard** | 1 | Crafting Table | 1× Plasma Crystal Bracelet |
+| **Plasma Magma Crystal Shard** | 9 | Crafting Table | 1× Block of Plasma Crystal |
 | **Plasma Molten Glass** | 4 | Crafting Table | 4× Molten Glass, 1× Plasma Magma Crystal Shard |
 | **Plasma Torch** | 8 | Crafting Table | 1× Plasma Magma Crystal Shard, 1× Sunstone |
 | **Polished Cinderplate** | 4 | Crafting Table | 4× Cinderplate |
@@ -408,8 +408,8 @@
 | **Pyro Shovel** | 1 | Hell Soul Forge | 1× Infernal Magma Crystal, 1× Forging Template, 1× Plasma Magma Crystal, 2× Block of Ruby, 1× Netherite Shovel, 2× Netherite Ingot, 1× Eldrich Magma Crystal |
 | **Pyro Spear** | 1 | Hell Soul Forge | 1× Infernal Magma Crystal, 1× Forging Template, 1× Plasma Magma Crystal, 2× Block of Ruby, 1× Netherite Spear, 2× Netherite Ingot, 1× Eldrich Magma Crystal |
 | **Pyro Sword** | 1 | Hell Soul Forge | 1× Infernal Magma Crystal, 1× Forging Template, 1× Plasma Magma Crystal, 2× Block of Ruby, 1× Netherite Sword, 2× Netherite Ingot, 1× Eldrich Magma Crystal |
-| **Radium Ingot** | 9 | Crafting Table | 1× Block of Radium |
 | **Radium Ingot** | 1 | Crafting Table | 8× Radium Dust, 1× Tantalum Ingot |
+| **Radium Ingot** | 9 | Crafting Table | 1× Block of Radium |
 | **Radium TNT** | 1 | Crafting Table | 4× Tnt, 4× Radium Ingot, 1× Block of Xenolith |
 | **Raw Tantalum** | 9 | Crafting Table | 1× Block of Raw Tantalum |
 | **Red Nether Brick Pillar** | 1 | Crafting Table | 2× Large Red Nether Brick Slab |
@@ -486,8 +486,8 @@
 | **Tantalum Grate** | 4 | Crafting Table | 4× Block of Tantalum |
 | **Tantalum Helmet** | 1 | Crafting Table | 5× Tantalum Ingot |
 | **Tantalum Hoe** | 1 | Crafting Table | 2× Tantalum Ingot, 2× Stick |
-| **Tantalum Ingot** | 4 | Crafting Table | 1× Block of White Tantalum |
 | **Tantalum Ingot** | 4 | Crafting Table | 1× Block of Tantalum |
+| **Tantalum Ingot** | 4 | Crafting Table | 1× Block of White Tantalum |
 | **Tantalum Ingot** | 4 | Crafting Table | 1× Block of Black Tantalum |
 | **Tantalum Ingot** | 1 | Furnace / Blast Furnace | Raw Tantalum |
 | **Tantalum Leggings** | 1 | Crafting Table | 7× Tantalum Ingot |

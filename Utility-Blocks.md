@@ -139,6 +139,6 @@ Blocks you *use*: crafting stations, custom anvils and enchanting tables, upgrad
 |---|---|---|---|
 | **Diamond Anvil** | Opens the Universal Enchantments anvil menu to combine and apply its enchantments. | — | Crafting Table: 3× Diamond Block, 4× Diamond |
 
-Vanilla stations used by add-on recipes: **Stonecutter** (748), **Furnace** (385), **Blast Furnace** (253), **Smithing Table** (124), **Smoker** (76), **Campfire** (72), **Soul Campfire** (72)
+Vanilla stations used by add-on recipes: **Stonecutter** (760), **Furnace** (397), **Blast Furnace** (253), **Smithing Table** (124), **Smoker** (76), **Campfire** (72), **Soul Campfire** (72)
 
 [⬆ Back to the guide](README.md)

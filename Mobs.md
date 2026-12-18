@@ -419,7 +419,7 @@
 | **Skeleton Guard** | 20 (10 ♥) | 3 | Hostile | No | monster, overworld | Bone, Chain Links |
 | **Skeleton Miner** | 32 (16 ♥) | 3 | Hostile | No | — | Bone, Diamond |
 | **Skeleton Swordsman** | 20 (10 ♥) | 3 | Hostile | No | monster, overworld | Bone, Iron Powder |
-| **Snow Cube** | 32 (16 ♥) | 4 | Hostile | No | beach, cold, frozen peaks, grove, ice plains, jagged peaks | Snowball |
+| **Snow Cube** | 32 (16 ♥) | 4 | Hostile | No | beach, cold, frozen peaks, grove, ice caves, ice plains | Snowball |
 | **Soul Firebird** | 22 (11 ♥) | — | Passive | Feed Torchflower Seeds | soulsand valley | Soul Fire Feather |
 | **Sparrow** | 6 (3 ♥) | — | Passive | No | cherry grove, flower forest, forest, jungle, meadow, overgrown jungle | Brown Feather |
 | **Squirrel** | 20 (10 ♥) | — | Passive | Feed Apple | cherry grove, flower forest, forest, jungle, meadow, overgrown jungle | Raw Squirrel, Squirrel Hide |

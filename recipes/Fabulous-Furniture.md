@@ -8,9 +8,9 @@
 | **Bathroom Sink** | 1 | Ff Carpentry Table | 4× Porcelain Clay, 1× Cauldron |
 | **Bathroom Sink With Cabinet** | 1 | Ff Carpentry Table | 2× Porcelain Clay, 1× Cauldron, 5× Oak Planks |
 | **Bathroom Wall Sink** | 1 | Ff Carpentry Table | 2× Porcelain Clay, 1× Cauldron, 2× Iron Ingot |
-| **Beehive** | 1 | Crafting Table | 6× Maple Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Spicewood Planks, 3× Honeycomb |
 | **Beehive** | 1 | Crafting Table | 6× Cinder Planks, 3× Honeycomb |
+| **Beehive** | 1 | Crafting Table | 6× Maple Planks, 3× Honeycomb |
 | **Black Fridge** | 1 | Ff Carpentry Table | 7× Black Porcelain Clay, 1× Chest, 1× Iron Ingot |
 | **Black Porcelain Clay** | 1 | Ff Carpentry Table | 1× Black Dye, 1× Porcelain Clay |
 | **Black Porcelain Tile** | 1 | Furnace | Black Porcelain Clay |
@@ -18,28 +18,28 @@
 | **Blender** | 1 | Ff Carpentry Table | 1× Glass, 2× Iron Ingot, 1× Redstone |
 | **Blueprint** | 1 | Ff Carpentry Table | 1× Paper, 1× Blue Dye |
 | **Bookshelf** | 1 | Crafting Table | 6× Maple Planks, 3× Book |
-| **Bookshelf** | 1 | Crafting Table | 6× Cinder Planks, 3× Book |
 | **Bookshelf** | 1 | Crafting Table | 6× Spicewood Planks, 3× Book |
+| **Bookshelf** | 1 | Crafting Table | 6× Cinder Planks, 3× Book |
 | **Bread Slice** | 3 | Crafting Table | 1× Bread |
 | **Candy Cane** | 1 | Ff Carpentry Table | 2× Sugar, 2× Red Dye |
 | **Chest** | 1 | Crafting Table | 8× Maple Planks |
 | **Chest** | 1 | Crafting Table | 8× Cinder Planks |
 | **Chest** | 1 | Crafting Table | 8× Spicewood Planks |
-| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Cinder Planks, 3× Wooden Slab |
-| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Spicewood Planks, 3× Wooden Slab |
-| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Planks, 3× Maple Slab |
 | **Chiseled Bookshelf** | 1 | Crafting Table | 6× Planks, 3× Cinder Slab |
 | **Chiseled Bookshelf** | 1 | Crafting Table | 6× Planks, 3× Spicewood Slab |
 | **Chiseled Bookshelf** | 1 | Crafting Table | 6× Maple Planks, 3× Wooden Slab |
+| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Planks, 3× Maple Slab |
+| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Cinder Planks, 3× Wooden Slab |
+| **Chiseled Bookshelf** | 1 | Crafting Table | 6× Spicewood Planks, 3× Wooden Slab |
 | **Christmas Crown** | 1 | Ff Carpentry Table | 7× Spruce Leaves, 1× Red Dye |
 | **Christmas Lights Block** | 2 | Ff Carpentry Table | 3× String, 3× Glowstone |
 | **Christmas Stockings** | 2 | Ff Carpentry Table | 3× String, 4× Red Dye |
 | **Cinder Door Item** | 3 | Crafting Table | 6× Cinder Planks |
 | **Cinder Log** | 1 | Blast Furnace | Log |
 | **Cinder Log** | 1 | Smoker | Log |
-| **Cinder Planks** | 4 | Crafting Table | 1× Stripped Cinder Log |
-| **Cinder Planks** | 4 | Crafting Table | 1× Cinder Log |
 | **Cinder Planks** | 4 | Crafting Table | 1× Stripped Cinder Wood |
+| **Cinder Planks** | 4 | Crafting Table | 1× Cinder Log |
+| **Cinder Planks** | 4 | Crafting Table | 1× Stripped Cinder Log |
 | **Cinder Planks** | 4 | Crafting Table | 1× Cinder Wood |
 | **Cinder Slab** | 6 | Crafting Table | 3× Cinder Planks |
 | **Cinder Stairs** | 4 | Crafting Table | 6× Cinder Planks |
@@ -48,9 +48,9 @@
 | **Coffee Glass Jar (Empty)** | 2 | Ff Carpentry Table | 4× Glass, 1× Black Dye |
 | **Coffee Machine** | 1 | Ff Carpentry Table | 4× Iron Ingot, 1× Black Dye, 1× Redstone |
 | **Cooked Turker** | 1 | Ff Carpentry Table | 1× Cooked Chicken, 2× Oak Leaves, 1× Porcelain Clay |
-| **Crafting Table** | 1 | Crafting Table | 4× Maple Planks |
 | **Crafting Table** | 1 | Crafting Table | 4× Spicewood Planks |
 | **Crafting Table** | 1 | Crafting Table | 4× Cinder Planks |
+| **Crafting Table** | 1 | Crafting Table | 4× Maple Planks |
 | **Diamond Knife** | 1 | Ff Carpentry Table | 3× Diamond, 1× Stick |
 | **Empty brush** | 1 | Ff Carpentry Table | 1× Wool, 2× Stick |
 | **Empty Dish** | 1 | Ff Carpentry Table | 2× Porcelain Clay |
@@ -77,9 +77,9 @@
 | **Garden Fence Spicewood** | 1 | Ff Carpentry Table | 4× Spicewood Planks, 2× Stick |
 | **Garden Fence Spruce** | 1 | Ff Carpentry Table | 4× Spruce Planks, 2× Stick |
 | **Garden Fence Warped** | 1 | Ff Carpentry Table | 4× Warped Planks, 2× Stick |
-| **Garden Gnome** | 1 | Crafting Table | 1× Orange Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
-| **Garden Gnome** | 1 | Crafting Table | 1× Pink Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
 | **Garden Gnome** | 1 | Crafting Table | 1× Lime Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
+| **Garden Gnome** | 1 | Crafting Table | 1× Pink Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
+| **Garden Gnome** | 1 | Crafting Table | 1× Orange Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
 | **Garden Gnome** | 1 | Crafting Table | 1× Red Wool, 2× Hardened Clay, 1× Clay Ball, 3× Brick |
 | **Gift Box White** | 1 | Ff Carpentry Table | 8× Paper, 1× Chest |
 | **Glass cup** | 2 | Ff Carpentry Table | 3× Glass |
@@ -121,10 +121,10 @@
 | **Laptop** | 1 | Ff Carpentry Table | 4× Iron Ingot, 1× Glass, 1× Redstone |
 | **Leaves Wall Decor** | 2 | Ff Carpentry Table | 3× String, 1× Orange Autumn Leaves, 1× Yellow Autumn Leaves, 1× Red Autumn Leaves |
 | **Maple Door** | 3 | Crafting Table | 6× Maple Planks |
-| **Maple Planks** | 4 | Crafting Table | 1× Stripped Maple Wood |
-| **Maple Planks** | 4 | Crafting Table | 1× Maple Wood |
 | **Maple Planks** | 4 | Crafting Table | 1× Stripped Maple Log |
+| **Maple Planks** | 4 | Crafting Table | 1× Maple Wood |
 | **Maple Planks** | 4 | Crafting Table | 1× Maple Log |
+| **Maple Planks** | 4 | Crafting Table | 1× Stripped Maple Wood |
 | **Maple Slab** | 6 | Crafting Table | 3× Maple Planks |
 | **Maple Stairs** | 4 | Crafting Table | 6× Maple Planks |
 | **Maple Trapdoor** | 2 | Crafting Table | 6× Maple Planks |
@@ -188,18 +188,18 @@
 | **Smooth Wood Warped** | 4 | Ff Carpentry Table | 1× Stripped Warped Stem |
 | **Spatula** | 1 | Ff Carpentry Table | 1× Iron Ingot, 2× Stick |
 | **Spicewood Door Item** | 3 | Crafting Table | 6× Spicewood Planks |
-| **Spicewood Planks** | 4 | Crafting Table | 1× Stripped Spicewood Wood |
 | **Spicewood Planks** | 4 | Crafting Table | 1× Spicewood Wood |
 | **Spicewood Planks** | 4 | Crafting Table | 1× Stripped Spicewood Log |
 | **Spicewood Planks** | 4 | Crafting Table | 1× Spicewood Log |
+| **Spicewood Planks** | 4 | Crafting Table | 1× Stripped Spicewood Wood |
 | **Spicewood Slab** | 6 | Crafting Table | 3× Spicewood Planks |
 | **Spicewood Stairs** | 4 | Crafting Table | 6× Spicewood Planks |
 | **Spicewood Trapdoor** | 2 | Crafting Table | 6× Spicewood Planks |
 | **Stacked Books** | 1 | Ff Carpentry Table | 1× Book |
 | **Stacked Papers** | 1 | Ff Carpentry Table | 3× Paper |
-| **Stick** | 4 | Crafting Table | 2× Spicewood Planks |
 | **Stick** | 4 | Crafting Table | 2× Cinder Planks |
 | **Stick** | 4 | Crafting Table | 2× Maple Planks |
+| **Stick** | 4 | Crafting Table | 2× Spicewood Planks |
 | **Stove** | 1 | Ff Carpentry Table | 4× Iron Ingot, 1× Furnace |
 | **Tablecloth Squares** | 2 | Ff Carpentry Table | 2× Carpet |
 | **Tall Pumpkin** | 1 | Ff Carpentry Table | 2× Pumpkin |

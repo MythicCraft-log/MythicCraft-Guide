@@ -4,54 +4,54 @@
 
 | Makes | Count | Where | Ingredients |
 |---|---|---|---|
-| **1** | 1 | Crafting Table | 3× Orange Wool, 3× Vacant Planks |
-| **1** | 1 | Crafting Table | 3× Orange Wool, 3× Chorus Planks |
 | **1** | 1 | Crafting Table | 3× Orange Wool, 3× Voiding Planks |
-| **1** | 1 | Furnace / Blast Furnace | Voiding Log |
-| **1** | 1 | Furnace / Blast Furnace | Vacant Log |
+| **1** | 1 | Crafting Table | 3× Orange Wool, 3× Chorus Planks |
+| **1** | 1 | Crafting Table | 3× Orange Wool, 3× Vacant Planks |
 | **1** | 1 | Furnace / Blast Furnace | Chorus Log |
+| **1** | 1 | Furnace / Blast Furnace | Vacant Log |
+| **1** | 1 | Furnace / Blast Furnace | Voiding Log |
+| **10** | 1 | Crafting Table | 3× Purple Wool, 3× Vacant Planks |
 | **10** | 1 | Crafting Table | 3× Purple Wool, 3× Voiding Planks |
 | **10** | 1 | Crafting Table | 3× Purple Wool, 3× Chorus Planks |
-| **10** | 1 | Crafting Table | 3× Purple Wool, 3× Vacant Planks |
-| **11** | 1 | Crafting Table | 3× Blue Wool, 3× Vacant Planks |
 | **11** | 1 | Crafting Table | 3× Blue Wool, 3× Voiding Planks |
 | **11** | 1 | Crafting Table | 3× Blue Wool, 3× Chorus Planks |
+| **11** | 1 | Crafting Table | 3× Blue Wool, 3× Vacant Planks |
 | **12** | 1 | Crafting Table | 3× Brown Wool, 3× Chorus Planks |
-| **12** | 1 | Crafting Table | 3× Brown Wool, 3× Voiding Planks |
 | **12** | 1 | Crafting Table | 3× Brown Wool, 3× Vacant Planks |
-| **13** | 1 | Crafting Table | 3× Green Wool, 3× Voiding Planks |
+| **12** | 1 | Crafting Table | 3× Brown Wool, 3× Voiding Planks |
 | **13** | 1 | Crafting Table | 3× Green Wool, 3× Vacant Planks |
 | **13** | 1 | Crafting Table | 3× Green Wool, 3× Chorus Planks |
+| **13** | 1 | Crafting Table | 3× Green Wool, 3× Voiding Planks |
 | **14** | 1 | Crafting Table | 3× Red Wool, 3× Chorus Planks |
 | **14** | 1 | Crafting Table | 3× Red Wool, 3× Vacant Planks |
 | **14** | 1 | Crafting Table | 3× Red Wool, 3× Voiding Planks |
+| **15** | 1 | Crafting Table | 3× Black Wool, 3× Chorus Planks |
 | **15** | 1 | Crafting Table | 3× Black Wool, 3× Vacant Planks |
 | **15** | 1 | Crafting Table | 3× Black Wool, 3× Voiding Planks |
-| **15** | 1 | Crafting Table | 3× Black Wool, 3× Chorus Planks |
-| **2** | 1 | Crafting Table | 3× Magenta Wool, 3× Chorus Planks |
-| **2** | 1 | Crafting Table | 3× Magenta Wool, 3× Voiding Planks |
 | **2** | 1 | Crafting Table | 3× Magenta Wool, 3× Vacant Planks |
-| **3** | 1 | Crafting Table | 3× Light Blue Wool, 3× Vacant Planks |
+| **2** | 1 | Crafting Table | 3× Magenta Wool, 3× Voiding Planks |
+| **2** | 1 | Crafting Table | 3× Magenta Wool, 3× Chorus Planks |
 | **3** | 1 | Crafting Table | 3× Light Blue Wool, 3× Voiding Planks |
+| **3** | 1 | Crafting Table | 3× Light Blue Wool, 3× Vacant Planks |
 | **3** | 1 | Crafting Table | 3× Light Blue Wool, 3× Chorus Planks |
+| **4** | 1 | Crafting Table | 3× Yellow Wool, 3× Voiding Planks |
 | **4** | 1 | Crafting Table | 3× Yellow Wool, 3× Chorus Planks |
 | **4** | 1 | Crafting Table | 3× Yellow Wool, 3× Vacant Planks |
-| **4** | 1 | Crafting Table | 3× Yellow Wool, 3× Voiding Planks |
-| **5** | 1 | Crafting Table | 3× Lime Wool, 3× Voiding Planks |
-| **5** | 1 | Crafting Table | 3× Lime Wool, 3× Vacant Planks |
 | **5** | 1 | Crafting Table | 3× Lime Wool, 3× Chorus Planks |
+| **5** | 1 | Crafting Table | 3× Lime Wool, 3× Vacant Planks |
+| **5** | 1 | Crafting Table | 3× Lime Wool, 3× Voiding Planks |
 | **6** | 1 | Crafting Table | 3× Pink Wool, 3× Chorus Planks |
-| **6** | 1 | Crafting Table | 3× Pink Wool, 3× Voiding Planks |
 | **6** | 1 | Crafting Table | 3× Pink Wool, 3× Vacant Planks |
+| **6** | 1 | Crafting Table | 3× Pink Wool, 3× Voiding Planks |
+| **7** | 1 | Crafting Table | 3× Gray Wool, 3× Chorus Planks |
 | **7** | 1 | Crafting Table | 3× Gray Wool, 3× Voiding Planks |
 | **7** | 1 | Crafting Table | 3× Gray Wool, 3× Vacant Planks |
-| **7** | 1 | Crafting Table | 3× Gray Wool, 3× Chorus Planks |
-| **8** | 1 | Crafting Table | 3× Light Gray Wool, 3× Chorus Planks |
 | **8** | 1 | Crafting Table | 3× Light Gray Wool, 3× Vacant Planks |
+| **8** | 1 | Crafting Table | 3× Light Gray Wool, 3× Chorus Planks |
 | **8** | 1 | Crafting Table | 3× Light Gray Wool, 3× Voiding Planks |
-| **9** | 1 | Crafting Table | 3× Cyan Wool, 3× Voiding Planks |
 | **9** | 1 | Crafting Table | 3× Cyan Wool, 3× Chorus Planks |
 | **9** | 1 | Crafting Table | 3× Cyan Wool, 3× Vacant Planks |
+| **9** | 1 | Crafting Table | 3× Cyan Wool, 3× Voiding Planks |
 | **Acacia Crafting Table** | 1 | Crafting Table | 4× Planks |
 | **Acacia Planks** | 2 | Crafting Table | 1× Small Acacia Log |
 | **Aluminum Ingot** | 1 | Furnace / Blast Furnace | Raw Aluminum |
@@ -74,9 +74,9 @@
 | **Basalt Brick Slab** | 2 | Stonecutter | 1× Basalt Bricks |
 | **Basalt Brick Wall** | 1 | Stonecutter | 1× Basalt Bricks |
 | **Basalt Bricks** | 1 | Stonecutter | 1× Basalt |
+| **Bed** | 1 | Crafting Table | 3× White Wool, 3× Vacant Planks |
 | **Bed** | 1 | Crafting Table | 3× White Wool, 3× Voiding Planks |
 | **Bed** | 1 | Crafting Table | 3× White Wool, 3× Chorus Planks |
-| **Bed** | 1 | Crafting Table | 3× White Wool, 3× Vacant Planks |
 | **Birch Crafting Table** | 1 | Crafting Table | 4× Planks |
 | **Birch Planks** | 2 | Crafting Table | 1× Small Birch Log |
 | **Block of Corstinite** | 1 | Crafting Table | 9× Corstinite Ingot |
@@ -92,9 +92,9 @@
 | **Cherry Crafting Table** | 1 | Crafting Table | 4× Cherry Planks |
 | **Cherry Planks** | 2 | Crafting Table | 1× Small Cherry Log |
 | **Chest** | 1 | Crafting Table | 8× Vacant Planks |
-| **Chest** | 1 | Crafting Table | 8× Chorus Planks |
 | **Chest** | 1 | Crafting Table | 8× Voiding Planks |
 | **Chest** | 1 | Crafting Table | 3× Vacant Planks |
+| **Chest** | 1 | Crafting Table | 8× Chorus Planks |
 | **Chiseled Basalt Brick Slab** | 2 | Stonecutter | 1× Basalt Bricks |
 | **Chiseled Basalt Brick Wall** | 1 | Stonecutter | 1× Basalt Bricks |
 | **Chiseled Basalt Bricks** | 1 | Stonecutter | 1× Basalt Bricks |
@@ -106,11 +106,11 @@
 | **Chorus Crafting Table** | 1 | Crafting Table | 4× Chorus Planks |
 | **Chorus Door** | 3 | Crafting Table | 6× Chorus Planks |
 | **Chorus Flitter** | 1 | Furnace | Popped Chorus Fruit |
-| **Chorus Planks** | 4 | Crafting Table | 1× Chorus Log |
-| **Chorus Planks** | 2 | Crafting Table | 1× Small Chorus Log |
 | **Chorus Planks** | 4 | Crafting Table | 1× Stripped Chorus Log |
+| **Chorus Planks** | 4 | Crafting Table | 1× Chorus Log |
 | **Chorus Planks** | 4 | Crafting Table | 1× Stripped Chorus Wood |
 | **Chorus Planks** | 4 | Crafting Table | 1× Chorus Wood |
+| **Chorus Planks** | 2 | Crafting Table | 1× Small Chorus Log |
 | **Chorus Slab** | 3 | Crafting Table | 3× Chorus Planks |
 | **Chorus Trapdoor** | 2 | Crafting Table | 6× Chorus Planks |
 | **Chorus Wood** | 1 | Crafting Table | 4× Chorus Log |
@@ -236,9 +236,9 @@
 | **Sandstone Bricks** | 1 | Stonecutter | 1× Sandstone |
 | **Sandwich** | 3 | Crafting Table | 2× Bread, 2× Cabbage Leaf, 1× Cooked Beef Patty |
 | **Schroom Hat** | 1 | Crafting Table | 1× Carnivorous Mandibite, 1× Combustible Scrap, 1× Groohog Horn, 2× Schroom Sample, 1× Persisting Embodiment, 2× String |
-| **Shield** | 1 | Crafting Table | 6× Chorus Planks, 1× Iron Ingot |
-| **Shield** | 1 | Crafting Table | 6× Voiding Planks, 1× Iron Ingot |
 | **Shield** | 1 | Crafting Table | 6× Vacant Planks, 1× Iron Ingot |
+| **Shield** | 1 | Crafting Table | 6× Voiding Planks, 1× Iron Ingot |
+| **Shield** | 1 | Crafting Table | 6× Chorus Planks, 1× Iron Ingot |
 | **Shulker Boots** | 1 | Crafting Table | 4× Shulker Shell, 1× Persisting Embodiment |
 | **Shulker Chestplate** | 1 | Crafting Table | 8× Shulker Shell, 1× Persisting Embodiment |
 | **Shulker Helmet** | 1 | Crafting Table | 5× Shulker Shell, 1× Persisting Embodiment |
@@ -283,8 +283,8 @@
 | **Stardust Upgrade** | 2 | Crafting Table | 7× Deepslate, 1× Stardust Upgrade, 1× Stardust Ingot |
 | **Stellar Crystals** | 1 | Smithing Table | Broken Music Disc + Netherite Ingot + Stardust Upgrade (template) |
 | **Stick** | 1 | Crafting Table | 2× Voiding Planks |
-| **Stick** | 1 | Crafting Table | 2× Chorus Planks |
 | **Stick** | 1 | Crafting Table | 2× Vacant Planks |
+| **Stick** | 1 | Crafting Table | 2× Chorus Planks |
 | **Stone Dagger** | 1 | Crafting Table | 1× Cobblestone, 1× String, 1× Stick |
 | **Stone Spear** | 1 | Crafting Table | 1× Cobblestone, 1× Flint, 1× Stick |
 | **String** | 4 | Crafting Table | 1× Wool |
@@ -298,8 +298,8 @@
 | **Vacant Crafting Table** | 1 | Crafting Table | 4× Vacant Planks |
 | **Vacant Door** | 3 | Crafting Table | 6× Vacant Planks |
 | **Vacant Planks** | 4 | Crafting Table | 1× Vacant Log |
-| **Vacant Planks** | 2 | Crafting Table | 1× Small Vacant Log |
 | **Vacant Planks** | 4 | Crafting Table | 1× Stripped Vacant Log |
+| **Vacant Planks** | 2 | Crafting Table | 1× Small Vacant Log |
 | **Vacant Planks** | 4 | Crafting Table | 1× Vacant Wood |
 | **Vacant Planks** | 4 | Crafting Table | 1× Stripped Vacant Wood |
 | **Vacant Slab** | 3 | Crafting Table | 3× Vacant Planks |
@@ -309,11 +309,11 @@
 | **Voidberry Pie** | 1 | Crafting Table | 2× Purple Dye, 1× Sugar, 3× Dough, 1× End Berry |
 | **Voiding Crafting Table** | 1 | Crafting Table | 4× Voiding Planks |
 | **Voiding Door** | 3 | Crafting Table | 6× Voiding Planks |
-| **Voiding Planks** | 2 | Crafting Table | 1× Small Voiding Log |
-| **Voiding Planks** | 4 | Crafting Table | 1× Stripped Voiding Wood |
 | **Voiding Planks** | 4 | Crafting Table | 1× Voiding Wood |
+| **Voiding Planks** | 2 | Crafting Table | 1× Small Voiding Log |
 | **Voiding Planks** | 4 | Crafting Table | 1× Stripped Voiding Log |
 | **Voiding Planks** | 4 | Crafting Table | 1× Voiding Log |
+| **Voiding Planks** | 4 | Crafting Table | 1× Stripped Voiding Wood |
 | **Voiding Slab** | 3 | Crafting Table | 3× Voiding Planks |
 | **Voiding Trapdoor** | 2 | Crafting Table | 6× Voiding Planks |
 | **Voiding Wood** | 1 | Crafting Table | 4× Voiding Log |

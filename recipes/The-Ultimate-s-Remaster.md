@@ -18,16 +18,16 @@
 | **The Ultimate Spear** | 1 | Crafting Table | 1× Titanium Ingot, 1× Uranium Ingot, 1× Iron Ingot |
 | **The Ultimate Sword** | 1 | Crafting Table | 1× Titanium Ingot, 1× Uranium Ingot, 1× Iron Ingot |
 | **Titanium Block** | 1 | Crafting Table | 9× Titanium Ingot |
-| **Titanium Ingot** | 1 | Crafting Table | 9× Titanium Nugget |
 | **Titanium Ingot** | 9 | Crafting Table | 1× Titanium Block |
+| **Titanium Ingot** | 1 | Crafting Table | 9× Titanium Nugget |
 | **Titanium Nugget** | 9 | Crafting Table | 1× Titanium Ingot |
 | **Titanium Nugget** | 1 | Furnace / Blast Furnace | Deepslate Titanium Ore |
-| **Titanium Nugget** | 1 | Furnace / Blast Furnace | Piece of Raw Titanium |
 | **Titanium Nugget** | 1 | Furnace / Blast Furnace | Titanium Ore |
+| **Titanium Nugget** | 1 | Furnace / Blast Furnace | Piece of Raw Titanium |
 | **Uranium Block** | 1 | Crafting Table | 9× Uranium Ingot |
 | **Uranium Ingot** | 9 | Crafting Table | 1× Uranium Block |
 | **Uranium Ingot** | 1 | Crafting Table | 9× Uranium Nugget |
 | **Uranium Nugget** | 9 | Crafting Table | 1× Uranium Ingot |
-| **Uranium Nugget** | 1 | Furnace / Blast Furnace | Uranium Ore |
 | **Uranium Nugget** | 1 | Furnace / Blast Furnace | Piece of Raw Uranium |
+| **Uranium Nugget** | 1 | Furnace / Blast Furnace | Uranium Ore |
 | **Uranium Nugget** | 1 | Furnace / Blast Furnace | Deepslate Uranium Ore |

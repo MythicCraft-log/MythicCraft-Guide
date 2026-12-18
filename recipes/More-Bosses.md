@@ -18,10 +18,10 @@
 | **Raider's Horn** | 1 | Crafting Table | 4× Iron Ingot, 4× Emerald, 1× Crossbow |
 | **Reef Offering** | 1 | Crafting Table / More Bosses Table | 4× Tropical Fish, 4× Nautilus Shell, 1× Heart Of The Sea |
 | **Shapeshifter's Eye** | 1 | More Bosses Table | 4× Crying Obsidian, 4× Chorus Fruit, 1× Ender Eye |
-| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Cobblestone, 1× Coarse Dirt, 2× Coal, 1× Leather |
-| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Gravel, 1× Coarse Dirt, 2× Coal, 1× Leather |
-| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Gravel, 1× Soul Soil, 2× Coal, 1× Leather |
 | **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Cobblestone, 1× Soul Soil, 2× Coal, 1× Leather |
+| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Gravel, 1× Soul Soil, 2× Coal, 1× Leather |
+| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Gravel, 1× Coarse Dirt, 2× Coal, 1× Leather |
+| **Skeleton King's Tomb** | 1 | More Bosses Table | 5× Cobblestone, 1× Coarse Dirt, 2× Coal, 1× Leather |
 | **Summoning Table** | 1 | Crafting Table | 2× Cobblestone, 1× Emerald, 3× any planks |
 | **Suspicious Stone** | 1 | More Bosses Table | 4× Cobblestone, 1× Gold Ingot |
 | **Tremor Generator** | 1 | More Bosses Table | 5× Iron Ingot, 3× Cobbled Deepslate, 1× Redstone |

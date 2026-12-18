@@ -23,8 +23,8 @@
 | **Fire Dragon Boots** | 1 | Crafting Table | 4× Fire Dragon Scales |
 | **Fire Dragon Chestplate** | 1 | Crafting Table | 8× Fire Dragon Scales |
 | **Fire Dragon Helmet** | 1 | Crafting Table | 5× Fire Dragon Scales |
-| **Fire Dragon Leggings** | 1 | Crafting Table | 7× Fire Dragon Scales |
 | **Fire Dragon Leggings** | 1 | Crafting Table | 7× Ice Dragon Scales |
+| **Fire Dragon Leggings** | 1 | Crafting Table | 7× Fire Dragon Scales |
 | **Fire Ingot** | 1 | Crafting Table | 8× Fire Orb, 1× Iron Ingot |
 | **Fire Sword** | 1 | Crafting Table | 4× Cerberus Paw, 4× Fire Ingot, 1× Minotaur Bone Sword |
 | **Goblin Control Wand** | 1 | Crafting Table | 1× Goblin Skull, 1× Stick |
@@ -59,10 +59,10 @@
 | **Leshy Door** | 3 | Crafting Table | 6× Leshy Planks |
 | **Leshy Fence** | 3 | Crafting Table | 4× Leshy Planks, 2× Stick |
 | **Leshy Fence Gate** | 1 | Crafting Table | 4× Stick, 2× Leshy Planks |
-| **Leshy Planks** | 4 | Crafting Table | 1× Leshy Log |
-| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Log |
 | **Leshy Planks** | 4 | Crafting Table | 1× Leshy Wood |
 | **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Wood |
+| **Leshy Planks** | 4 | Crafting Table | 1× Leshy Log |
+| **Leshy Planks** | 4 | Crafting Table | 1× Stripped Leshy Log |
 | **Leshy Slab** | 6 | Crafting Table | 3× Leshy Planks |
 | **Leshy Trapdoor** | 2 | Crafting Table | 6× Leshy Planks |
 | **Leshy Wood** | 3 | Crafting Table | 4× Leshy Log |

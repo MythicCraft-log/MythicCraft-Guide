@@ -4,8 +4,8 @@
 
 | Makes | Count | Where | Ingredients |
 |---|---|---|---|
-| **Advanced Nether Star** | 1 | Crafting Table | 9× Nether Star |
 | **Advanced Nether Star** | 1 | Crafting Table | 3× Enhanced Nether Star |
+| **Advanced Nether Star** | 1 | Crafting Table | 9× Nether Star |
 | **Archangel of Avarice's Armorplate** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Armorplate, 1× Warmonger Knight's Armorplate |
 | **Archangel of Avarice's Greaves** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Greaves, 1× Warmonger Knight's Greaves |
 | **Archangel of Avarice's Leggings** | 1 | Crafting Table | 4× Brimstone Steel Plate, 1× Advanced Nether Star, 2× Damascus Steel Plate, 1× Nameless Knight's Leggings, 1× Warmonger Knight's Leggings |
@@ -109,8 +109,8 @@
 | **Servant of the Unholy's Greaves** | 1 | Crafting Table | 2× Royal Steel Plate, 1× Brimstone Ingot, 2× Damascus Steel Ingot, 1× Tarnished Steel Greaves, 3× Damascus Steel Plate |
 | **Servant of the Unholy's Helm** | 1 | Crafting Table | 3× Damascus Steel Ingot, 1× Hardened Steel Plate, 4× Damascus Steel Plate, 1× Tarnished Steel Helm |
 | **Servant of the Unholy's Leggings** | 1 | Crafting Table | 4× Damascus Steel Ingot, 4× Damascus Steel Plate, 1× Tarnished Steel Leggings |
-| **Soul Stack** | 1 | Crafting Table | 7× Dark Soul Essence, 1× Echo Shard, 1× Glowstone Dust |
 | **Soul Stack** | 1 | Crafting Table | 7× Blazing Fragment Essence, 1× Blaze Powder, 1× Magma |
+| **Soul Stack** | 1 | Crafting Table | 7× Dark Soul Essence, 1× Echo Shard, 1× Glowstone Dust |
 | **Tarnished Steel Armorplate** | 1 | Crafting Table | 8× Tarnished Steel Ingot, 1× Royal Steel Armorplate |
 | **Tarnished Steel Greaves** | 1 | Crafting Table | 8× Tarnished Steel Ingot, 1× Royal Steel Greaves |
 | **Tarnished Steel Helm** | 1 | Crafting Table | 8× Tarnished Steel Ingot, 1× Royal Steel Grand Bascinet |
