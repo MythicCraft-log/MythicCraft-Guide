@@ -117,8 +117,8 @@
 | **Yeti** | 190 (95 ♥) | 13 | cold | Yeti Trophy, Music Disc, Frosty Horn |
 | **Bone Stalker** | 190 (95 ♥) | 14 | roofed | Bone Stalker Trophy, Music Disc, Bone Rattle |
 | **Toxic Gator** | 190 (95 ♥) | 10 | swamp | Toxic Gator Trophy, Music Disc, Gator Tooth |
-| **King Hermit** | 170 (85 ♥) | 12 | beach | King Hermit Trophy, Music Disc, Shellmet |
 | **Mummy** | 170 (85 ♥) | 18 | desert | Mummy Trophy, Music Disc, Mummy Wraps |
+| **King Hermit** | 170 (85 ♥) | 12 | beach | King Hermit Trophy, Music Disc, Shellmet |
 
 ## Minecraft Dungeons (Dungeons 2)
 

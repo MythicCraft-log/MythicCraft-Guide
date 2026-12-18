@@ -1025,10 +1025,10 @@ No special powers: the plain Minecraft experience.
 | **Blessed Body** | Your body carries a god's strength: you always have Strength IV, Resistance IV and Speed IV. |
 | **Aura** | Your divine aura presses down on everything around you. Mobs within 5 blocks get Slowness II. |
 | **Vessel's Radiance** | A light-blue divine glow and drifting motes of light surround you. |
-| **Godly Diet** | You can only eat golden foods and Demeter's Bread. |
+| **Godly Diet** | You can only eat golden foods and Demeter's Bread (from Mythological Craft). |
 | **Restless** | The divine within you never rests. You cannot sleep in beds. |
 | **Strong-Willed** | Your will is your shield. You cannot hold shields or totems. |
-| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon gives you Weakness, Mining Fatigue and Slowness, and takes away your Resistance. |
+| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon (axes, pickaxes, shovels, hoes, hammers, bows and more) gives you Weakness, Mining Fatigue and Slowness, and takes away your Strength and Resistance. |
 | **Prideful** | You are too proud to wear a helmet. |
 | **Mortal Frailty** | Decay still clings to your mortal half. Poison and Wither deal 2x damage to you. |
 
