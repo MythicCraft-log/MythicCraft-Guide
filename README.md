@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.0.3**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 91 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.0.4**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 91 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -34,7 +34,7 @@ Other things to know:
 - **Accessory slots:** trinkets go in the accessory slots added by Novelty.
 - **Roll & stamina:** you can dodge roll, and sprinting and rolling use stamina.
 - **Reforge:** weapons and armor can be reforged for random bonus stats.
-- **Armed mobs:** zombies, husks, drowned and zombie villagers can spawn wearing a random full armor set from the add-ons and holding a random add-on sword. Skeletons, strays and bogged can carry a random add-on bow and fire its own arrows. Pillagers can carry add-on crossbows and vindicators any add-on melee weapon. Boss drops, More Bosses, SAO Swords, Lost Weapons, Elemental Weapons, Origins items, the 4D Sword and the Artemis bows never show up, and mobs never drop the gear they spawn with.
+- **Armed mobs:** zombies, husks, drowned and zombie villagers always spawn wearing a random full matching armor set from the add-ons and holding a random add-on sword. Skeletons and their variants (strays, bogged, parched, wither skeletons, the Dungeons enchanted skeletons, Recurrent Complex skeletons and Tempered in Flame's Irradiated Skeletons) always spawn with a random full matching armor set and a random add-on bow, and fire that bow's own arrows. Pillagers always carry an add-on crossbow and vindicators an add-on melee weapon (no armor). Boss drops, More Bosses, SAO Swords, Lost Weapons, Elemental Weapons, Origins items, the 4D Sword and the Artemis bows never show up, and mobs never drop the gear they spawn with.
 
 ## 🧩 Add-ons in the pack
 
