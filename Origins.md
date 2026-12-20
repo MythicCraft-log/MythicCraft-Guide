@@ -2,7 +2,7 @@
 
 MythicCraft uses **Origins Plus** with the **Heroic Origins** expansion. Every player picks an **Origin** (race) and a **Class** when they first join. Use an **Orb of Origins** to change either one later.
 
-There are **30 origins** and **15 classes**.
+There are **31 origins** and **15 classes**.
 
 **Tips**
 - Your origin's active powers are items in your inventory. Use them to trigger the power.
@@ -46,6 +46,7 @@ There are **30 origins** and **15 classes**.
 | [Sea-Dragonkin](#sea-dragonkin) | High gameplay impact | 5 | 19 |
 | [Remnant](#remnant) | High gameplay impact | 10 | 14 |
 | [Blessed Vessel](#blessed-vessel) | High gameplay impact | 9 | 19 |
+| [Elemental](#elemental) | High gameplay impact | 8 | 92 |
 
 ### Classes
 
@@ -766,7 +767,7 @@ No special powers: the plain Minecraft experience.
 
 ### Blood Demon
 
-*Deep beneath the Nether's crimson forests lies a lake of boiling blood, fed by every soul the fortresses ever claimed. The cursed souls trapped there do not rest. They twist and hunger, and from time to time one of them claws its way back into a body of flesh. Those reborn this way are the Blood Demons: undying, sun-cursed and always thirsty, bound to the damned souls that still whisper from the lake. Every drop of Blood Essence they drink feeds the curse, and the curse makes them stronger, carrying them from a nameless No-Rank Demon to a feared High-Rank Demon. No armor can hold a body that is always tearing itself apart and healing again.  They wield the blood techniques handed down by the demons who came before them.*
+*Deep beneath the Nether's crimson forests lies a lake of boiling blood, fed by every soul the fortresses ever claimed. The cursed souls trapped there do not rest. They twist and hunger, and from time to time one of them claws its way back into a body of flesh. Those reborn this way are the Blood Demons: undying, sun-cursed and always thirsty, bound to the damned souls that still whisper from the lake. Every drop of Blood Essence they drink feeds the curse, and the curse makes them stronger, carrying them from a nameless No-Rank Demon to a feared High-Rank Demon. No armor can hold a body that is always tearing itself apart and healing again. Legends of the lake speak of a single way to break the sun's hold: to slay one of the Sun-Dragonkin, whose blood carries the sun itself, and drink it. A demon who does so overcomes the sun and walks in daylight forever.  They wield the blood techniques handed down by the demons who came before them.*
 
 **Impact:** High gameplay impact
 
@@ -777,9 +778,9 @@ No special powers: the plain Minecraft experience.
 | **Demon Ranks** | Drinking Blood Essence raises your rank. No-Rank (0-100 blood): 2 rows of hearts, Night Vision, Speed, Haste, Resistance, Regeneration and Strength I. Low-Rank (100-500): 3 rows of hearts, all II. Mid-Rank (500-1000): 4 rows of hearts, all III. High-Rank (1000, max): 5 rows of hearts, Speed, Haste, Regeneration and Strength V, Resistance IV. Each rank opens more skills to unlock: 2 at Low-Rank, 5 more at Mid-Rank and the last 5 at High-Rank. |
 | **Bloodthirsty** | As a Vampire, your diet is limited to drinking blood. You may not satiate your hunger with normal foods, and instead can only drink blood. Blood is restored every time you hit any living being. If your blood reaches zero, you get weakness and will continuously take damage. |
 | **Demon Dash** | Use the Demon Dash item to blink up to 15 blocks forward. |
-| **Sun-Cursed** | Direct sunlight burns you badly. |
+| **Sun-Cursed** | Direct sunlight burns you badly, until you overcome the sun. |
+| **Overcome the Sun** | Kill a player of the Sun-Dragonkin origin and you are freed from the sun forever: daylight never harms you again. |
 | **Nether Inhabitant** | Your natural spawn will be in the Nether. |
-| **Damned Kin** | Undead mobs see you as one of their own and leave you alone. |
 | **Venomous Blood** | Every hit you land poisons for 6 seconds, and poison cannot harm you. |
 | **Cursed Flesh** | You cannot wear any armor. |
 
@@ -1016,7 +1017,7 @@ No special powers: the plain Minecraft experience.
 
 ### Blessed Vessel
 
-*Long ago, before the first block was ever placed, the gods walked the world and left a sliver of their power in the bloodlines of those who served them. Most of those lines faded, but a rare few descendants still wake one day with that ancient strength blazing inside them. They become Blessed Vessels: living vessels for a god's aura. The aura pours out of them as a pale blue light that weighs down every creature nearby, and it lends them the strength, speed and resilience of the heavens. The gods ask for something in return, though. A Vessel can no longer rest, eats only food touched by gold or blessed by Demeter, and trusts no shield, helmet or tool, only the holy blade. They are proud and unbreakable, and they are not entirely mortal anymore.  As the god within them stirs, a Vessel learns its Blessings, Protections and Judgements.*
+*Long ago, before the first block was ever placed, the gods walked the world and left a sliver of their power in the bloodlines of those who served them. Most of those lines faded, but a rare few descendants still wake one day with that ancient strength blazing inside them. They become Blessed Vessels: living vessels for a god's aura. The aura pours out of them as a pale blue light that weighs down every creature nearby, and it lends them the strength, speed and resilience of the heavens. The gods ask for something in return, though. A Vessel can no longer rest, eats only food touched by gold or blessed by the gods, and trusts no shield, helmet or tool, only the holy blade. They are proud and unbreakable, and they are not entirely mortal anymore.  As the god within them stirs, a Vessel learns its Blessings, Protections and Judgements.*
 
 **Impact:** High gameplay impact
 
@@ -1025,10 +1026,10 @@ No special powers: the plain Minecraft experience.
 | **Blessed Body** | Your body carries a god's strength: you always have Strength IV, Resistance IV and Speed IV. |
 | **Aura** | Your divine aura presses down on everything around you. Mobs within 5 blocks get Slowness II. |
 | **Vessel's Radiance** | A light-blue divine glow and drifting motes of light surround you. |
-| **Godly Diet** | You can only eat golden foods and Demeter's Bread (from Mythological Craft). |
+| **Godly Diet** | You can only eat foods with "Gold" or "Golden" in their name, plus Demeter's Bread, Everlasting Beef, Eternal Steak and the Endless Cookie. |
 | **Restless** | The divine within you never rests. You cannot sleep in beds. |
 | **Strong-Willed** | Your will is your shield. You cannot hold shields or totems. |
-| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon (axes, pickaxes, shovels, hoes, hammers, bows and more) gives you Weakness, Mining Fatigue and Slowness, and takes away your Strength and Resistance. |
+| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon (axes, pickaxes, shovels, hoes, hammers, bows and more) gives you Weakness, Mining Fatigue and Slowness, and takes away your Strength, Resistance and Speed until you put it away. |
 | **Prideful** | You are too proud to wear a helmet. |
 | **Mortal Frailty** | Decay still clings to your mortal half. Poison and Wither deal 2x damage to you. |
 
@@ -1067,6 +1068,199 @@ No special powers: the plain Minecraft experience.
 | 5 | Field of Judgement | Item | 100 levels |
 | 6 | Aura Dragon | Item | 120 levels |
 | 7 | Unyielding Force | Item | 140 levels |
+
+[⬆ Back to contents](#contents)
+
+### Elemental
+
+*Spiritually bound to the eternal elements, the Elemental is born from the harmony of nature's core forces. Blessed by ancient spirits, its power shifts seamlessly between fire, air, water and earth, and it ascends to higher states of power as its bond with the spirits deepens.  Fire, Air, Water and Earth: each element is learned in its own tab.*
+
+**Impact:** High gameplay impact
+
+| Power | What it does |
+|---|---|
+| **Spirit's Blessing** | The spirits shield you from harm: negative effects cannot affect you. |
+| **Fire Spirit** | You have permanent Fire Resistance. |
+| **Wind Spirit** | You never take fall damage. |
+| **Water Spirit** | You have permanent Water Breathing and Conduit Power. |
+| **Earth Spirit** | You cannot be knocked back, and you have permanent Regeneration II. |
+| **Eternal Substance** | You have no hunger bar and never need to eat. |
+| **Spirit-Bound** | Bound by the spirits, you cannot hold shields or Totems of Undying. |
+| **Awakening** | Unlock True Sight (50 levels) and the Awakened State (100 levels): 30 seconds of 4x skill damage, then a 60 second rest shown on your four-colour ability bar. |
+
+**Heroic abilities** are split into skill trees. Each tree levels up on its own, and the skills inside a tree unlock in this order with XP levels.
+
+**§fUtility**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Shove | Item | 0 levels |
+| 2 | Air Puff | Item | 20 levels |
+| 3 | Air Pull | Item | 25 levels |
+| 4 | Cyclone Shield | Item | 30 levels |
+| 5 | Tornado | Item | 35 levels |
+| 6 | Air Shockwave | Item | 40 levels |
+
+**§fTraversal**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Air Leap | Item | 0 levels |
+| 2 | Air Scooter | Item | 20 levels |
+| 3 | Air Rush | Item | 25 levels |
+| 4 | Vortex | Item | 30 levels |
+| 5 | Air Launch | Item | 35 levels |
+| 6 | Air Slam | Item | 40 levels |
+
+**§fAttack**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Air Blast | Item | 0 levels |
+| 2 | Air Ball | Item | 20 levels |
+| 3 | Air Clap | Item | 25 levels |
+| 4 | Air Swipe | Item | 30 levels |
+| 5 | Air Slice | Item | 35 levels |
+| 6 | Artillery | Item | 40 levels |
+| 7 | Scorpion Strike | Item | 45 levels |
+| 8 | Air Sniper | Item | 50 levels |
+| 9 | Air Spirit | Item | 55 levels |
+
+**§nTremor**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Earth Rend | Item | 0 levels |
+| 2 | Earthshock | Item | 20 levels |
+| 3 | Earth Leap | Item | 25 levels |
+| 4 | Pressure Vent | Item | 30 levels |
+| 5 | Earthquake | Item | 35 levels |
+
+**§nUtility**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Earth Armor | Item | 0 levels |
+| 2 | Earth Pillar | Item | 20 levels |
+| 3 | Earth Wall | Item | 25 levels |
+| 4 | Earth Top | Item | 30 levels |
+| 5 | Earth Surf | Item | 35 levels |
+| 6 | Earth Headbutt | Item | 40 levels |
+
+**§nMetal**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Metal Hook | Item | 25 levels |
+| 2 | Metal Strike | Item | 50 levels |
+| 3 | Shrapnel | Item | 75 levels |
+| 4 | Iron Lance | Item | 100 levels |
+
+**§nLava**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Lava Stream | Item | 25 levels |
+| 2 | Molten Wall | Item | 50 levels |
+| 3 | Magma Bomb | Item | 75 levels |
+| 4 | Eruption | Item | 100 levels |
+
+**§nAttack**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Spike | Item | 0 levels |
+| 2 | Spike Toss | Item | 20 levels |
+| 3 | Earth Hurl | Item | 25 levels |
+| 4 | Earth Spike Line | Item | 30 levels |
+| 5 | Boulder | Item | 35 levels |
+| 6 | Earth Spikes | Item | 40 levels |
+| 7 | Butter Barrage | Item | 45 levels |
+| 8 | Spikewave | Item | 50 levels |
+
+**§9Utility**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Water Leap | Item | 0 levels |
+| 2 | Geyser | Item | 20 levels |
+| 3 | Water Slam | Item | 25 levels |
+| 4 | Spout | Item | 30 levels |
+| 5 | Surf | Item | 35 levels |
+| 6 | Octopus Form | Item | 40 levels |
+
+**§9Ice**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Icicle Spear | Item | 50 levels |
+| 2 | Icicle Volley | Item | 60 levels |
+| 3 | Ice Big Spike | Item | 70 levels |
+| 4 | Ice Spike Line | Item | 80 levels |
+| 5 | Ice Spikes | Item | 90 levels |
+| 6 | Frost Breath | Item | 100 levels |
+
+**§9Life**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Focus Heal | Item | 50 levels |
+| 2 | Vine Lash | Item | 60 levels |
+| 3 | Vine Grapple | Item | 70 levels |
+| 4 | Healing Cloud | Item | 80 levels |
+| 5 | Blood Control | Item | 100 levels |
+
+**§9Attack**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Waterball | Item | 0 levels |
+| 2 | Torrent | Item | 20 levels |
+| 3 | Twin Streams | Item | 25 levels |
+| 4 | Geyser Burst | Item | 30 levels |
+| 5 | Tidal Wave | Item | 35 levels |
+| 6 | Splash | Item | 40 levels |
+
+**§6Utility**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Fire Charge | Item | 0 levels |
+| 2 | Fire Wheel | Item | 20 levels |
+| 3 | Fire Leap | Item | 25 levels |
+| 4 | Flame Aura | Item | 30 levels |
+| 5 | Fire Jump | Item | 35 levels |
+| 6 | Death Slam | Item | 40 levels |
+| 7 | Fire Boosters | Item | 45 levels |
+
+**§6Lightning**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Lightning Burst | Item | 50 levels |
+| 2 | Electroshock | Item | 60 levels |
+| 3 | Lightning Sweep | Item | 70 levels |
+| 4 | Thunderclap | Item | 80 levels |
+
+**§6Attack**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Fire Shot | Item | 0 levels |
+| 2 | Fire Jet | Item | 20 levels |
+| 3 | Flame Slash | Item | 25 levels |
+| 4 | Crescent Flip | Item | 30 levels |
+| 5 | Dragon Strike | Item | 35 levels |
+| 6 | Dancing Dragon | Item | 40 levels |
+| 7 | Dragon of West | Item | 45 levels |
+| 8 | Combustion Beam | Item | 50 levels |
+
+**§dSpirit**
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | True Sight | Item | 50 levels |
+| 2 | Awakened State | Item | 100 levels |
 
 [⬆ Back to contents](#contents)
 
@@ -1266,6 +1460,6 @@ No special powers: the plain Minecraft experience.
 
 ---
 
-*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. The Dragonkin dragon forms come from **Skyveil Wyverns** by AL3XANDRE, the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon's arts come from **Kimetsunoyaiba** (Breathing Abilities) by Orca Jr, and the Blessed Vessel's abilities come from **A Magic Way** by Kamii. See [Credits](Credits.md) for every creator.*
+*Origins Plus is by r4isen1920, Ram, Yardy and AgentO MCPE. The Dragonkin dragon forms come from **Skyveil Wyverns** by AL3XANDRE, the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon's arts come from **Kimetsunoyaiba** (Breathing Abilities) by Orca Jr, the Blessed Vessel's abilities come from **A Magic Way** by Kamii, and the Elemental's bending skills come from the **Avatar Addon** by GlitchyTurtle. See [Credits](Credits.md) for every creator.*
 
 [🏠 Back to the guide](README.md)

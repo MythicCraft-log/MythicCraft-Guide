@@ -14,46 +14,46 @@ Every mining and utility tool on the server (**294**), sorted by add-on: pickaxe
 
 | Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
 |---|---|---|---|---|---|---|---|---|
-| **Void Pickaxe** | Pickaxe | Diamond | Instant | 900 | 5 | 30 | Crafting Table | blocks drop no items |
-| **Ascendant Pickaxe** | Pickaxe | Diamond | 550 | 10000 | 10 | 30 | Voided Soul Forge | — |
-| **Enduranium Pickaxe** | Pickaxe | Diamond | 140 | 1500 | 7 | 30 | Voided Soul Forge | Crushing III |
-| **Cosmonium Pickaxe** | Pickaxe | Diamond | 100 | 800 | 8 | 30 | Crafting Table | Crushing I |
-| **Dragonite Pickaxe** | Pickaxe | Diamond | 100 | 2000 | 8 | 30 | Voided Soul Forge | Crushing I |
-| **Blushie Pickaxe** | Pickaxe | Diamond | 50 | 900 | 5 | 30 | Crafting Table | Crushing V |
-| **Sapphire Pickaxe** | Pickaxe | Diamond | 40 | 900 | 5 | 30 | Crafting Table | Crushing I |
-| **Molybdenum Pickaxe** | Pickaxe | Diamond | 36 | 900 | 5 | 30 | Crafting Table | Crushing II |
-| **Jade Pickaxe** | Pickaxe | Diamond | 32 | 7000 | 5 | 5 | Voided Soul Forge | Crushing I |
-| **Arkose Pickaxe** | Pickaxe | Diamond | 12 | 150 | 5 | 10 | Crafting Table | Crushing I |
-| **Void Axe** | Axe | Diamond | Instant | 900 | 6 | 30 | Crafting Table | Disables shields on hit; blocks drop no items |
-| **Ascendant Axe** | Axe | Diamond | 550 | 10000 | 11 | 30 | Voided Soul Forge | Disables shields on hit |
-| **Enduranium Axe** | Axe | Diamond | 140 | 1500 | 8 | 30 | Voided Soul Forge | Disables shields on hit; Crushing III |
-| **Dragonite Axe** | Axe | Diamond | 100 | 2000 | 9 | 30 | Voided Soul Forge | Disables shields on hit; Crushing I |
-| **Blushie Axe** | Axe | Diamond | 50 | 900 | 6 | 30 | Crafting Table | Disables shields on hit; Crushing V |
-| **Cosmonium Axe** | Axe | Diamond | 50 | 800 | 9 | 30 | Crafting Table | Disables shields on hit |
-| **Sapphire Axe** | Axe | Diamond | 40 | 900 | 6 | 30 | Crafting Table | Disables shields on hit; Crushing I |
-| **Molybdenum Axe** | Axe | Diamond | 36 | 900 | 6 | 30 | Crafting Table | Disables shields on hit; Crushing II |
-| **Jade Axe** | Axe | Diamond | 32 | 7000 | 6 | 5 | Voided Soul Forge | Disables shields on hit; Crushing I |
-| **Arkose Axe** | Axe | Diamond | 12 | 150 | 6 | 10 | Crafting Table | Disables shields on hit; Crushing I |
-| **Void Shovel** | Shovel | Diamond | Instant | 900 | 4 | 30 | Crafting Table | blocks drop no items |
-| **Ascendant Shovel** | Shovel | Diamond | 550 | 10000 | 9 | 30 | Voided Soul Forge | — |
-| **Enduranium Shovel** | Shovel | Diamond | 140 | 1500 | 6 | 30 | Voided Soul Forge | Crushing III |
-| **Dragonite Shovel** | Shovel | Diamond | 100 | 2000 | 7 | 30 | Voided Soul Forge | Crushing I |
-| **Blushie Shovel** | Shovel | Diamond | 50 | 900 | 4 | 30 | Crafting Table | Crushing V |
-| **Cosmonium Shovel** | Shovel | Diamond | 50 | 800 | 7 | 30 | Crafting Table | — |
-| **Sapphire Shovel** | Shovel | Diamond | 40 | 900 | 4 | 30 | Crafting Table | Crushing I |
-| **Molybdenum Shovel** | Shovel | Diamond | 36 | 900 | 4 | 30 | Crafting Table | Crushing II |
-| **Jade Shovel** | Shovel | Diamond | 32 | 7000 | 4 | 5 | Voided Soul Forge | Crushing I |
-| **Arkose Shovel** | Shovel | Diamond | 12 | 150 | 4 | 10 | Crafting Table | Crushing I |
-| **Void Hoe** | Hoe | Iron | Instant | 900 | 5 | 30 | Crafting Table | blocks drop no items |
-| **Ascendant Hoe** | Hoe | Iron | 550 | 1000 | 10 | 30 | Voided Soul Forge | — |
-| **Enduranium Hoe** | Hoe | Iron | 140 | 1500 | 7 | 30 | Voided Soul Forge | Crushing III |
-| **Dragonite Hoe** | Hoe | Iron | 100 | 2000 | 8 | 30 | Voided Soul Forge | Crushing I |
-| **Blushie Hoe** | Hoe | Iron | 50 | 900 | 5 | 30 | Crafting Table | Crushing V |
-| **Cosmonium Hoe** | Hoe | Iron | 50 | 800 | 8 | 30 | Crafting Table | Crushing I |
-| **Sapphire Hoe** | Hoe | Iron | 40 | 900 | 5 | 30 | Crafting Table | Crushing I |
-| **Molybdenum Hoe** | Hoe | Iron | 36 | 900 | 5 | 30 | Crafting Table | Crushing II |
-| **Jade Hoe** | Hoe | Diamond | 32 | 7000 | 5 | 5 | Voided Soul Forge | Crushing I |
-| **Arkose Hoe** | Hoe | Diamond | 12 | 150 | 5 | 10 | Crafting Table | Crushing I |
+| **Void Pickaxe** | Pickaxe | Diamond | Instant | 900 | 15 | 30 | Crafting Table | blocks drop no items |
+| **Ascendant Pickaxe** | Pickaxe | Diamond | 550 | 10000 | 30 | 30 | Voided Soul Forge | — |
+| **Enduranium Pickaxe** | Pickaxe | Diamond | 140 | 1500 | 21 | 30 | Voided Soul Forge | Crushing III |
+| **Cosmonium Pickaxe** | Pickaxe | Diamond | 100 | 800 | 24 | 30 | Crafting Table | Crushing I |
+| **Dragonite Pickaxe** | Pickaxe | Diamond | 100 | 2000 | 24 | 30 | Voided Soul Forge | Crushing I |
+| **Blushie Pickaxe** | Pickaxe | Diamond | 50 | 900 | 15 | 30 | Crafting Table | Crushing V |
+| **Sapphire Pickaxe** | Pickaxe | Diamond | 40 | 900 | 15 | 30 | Crafting Table | Crushing I |
+| **Molybdenum Pickaxe** | Pickaxe | Diamond | 36 | 900 | 15 | 30 | Crafting Table | Crushing II |
+| **Jade Pickaxe** | Pickaxe | Diamond | 32 | 7000 | 15 | 5 | Voided Soul Forge | Crushing I |
+| **Arkose Pickaxe** | Pickaxe | Diamond | 12 | 150 | 15 | 10 | Crafting Table | Crushing I |
+| **Void Axe** | Axe | Diamond | Instant | 900 | 18 | 30 | Crafting Table | Disables shields on hit; blocks drop no items |
+| **Ascendant Axe** | Axe | Diamond | 550 | 10000 | 33 | 30 | Voided Soul Forge | Disables shields on hit |
+| **Enduranium Axe** | Axe | Diamond | 140 | 1500 | 24 | 30 | Voided Soul Forge | Disables shields on hit; Crushing III |
+| **Dragonite Axe** | Axe | Diamond | 100 | 2000 | 27 | 30 | Voided Soul Forge | Disables shields on hit; Crushing I |
+| **Blushie Axe** | Axe | Diamond | 50 | 900 | 18 | 30 | Crafting Table | Disables shields on hit; Crushing V |
+| **Cosmonium Axe** | Axe | Diamond | 50 | 800 | 27 | 30 | Crafting Table | Disables shields on hit |
+| **Sapphire Axe** | Axe | Diamond | 40 | 900 | 18 | 30 | Crafting Table | Disables shields on hit; Crushing I |
+| **Molybdenum Axe** | Axe | Diamond | 36 | 900 | 18 | 30 | Crafting Table | Disables shields on hit; Crushing II |
+| **Jade Axe** | Axe | Diamond | 32 | 7000 | 18 | 5 | Voided Soul Forge | Disables shields on hit; Crushing I |
+| **Arkose Axe** | Axe | Diamond | 12 | 150 | 18 | 10 | Crafting Table | Disables shields on hit; Crushing I |
+| **Void Shovel** | Shovel | Diamond | Instant | 900 | 12 | 30 | Crafting Table | blocks drop no items |
+| **Ascendant Shovel** | Shovel | Diamond | 550 | 10000 | 27 | 30 | Voided Soul Forge | — |
+| **Enduranium Shovel** | Shovel | Diamond | 140 | 1500 | 18 | 30 | Voided Soul Forge | Crushing III |
+| **Dragonite Shovel** | Shovel | Diamond | 100 | 2000 | 21 | 30 | Voided Soul Forge | Crushing I |
+| **Blushie Shovel** | Shovel | Diamond | 50 | 900 | 12 | 30 | Crafting Table | Crushing V |
+| **Cosmonium Shovel** | Shovel | Diamond | 50 | 800 | 21 | 30 | Crafting Table | — |
+| **Sapphire Shovel** | Shovel | Diamond | 40 | 900 | 12 | 30 | Crafting Table | Crushing I |
+| **Molybdenum Shovel** | Shovel | Diamond | 36 | 900 | 12 | 30 | Crafting Table | Crushing II |
+| **Jade Shovel** | Shovel | Diamond | 32 | 7000 | 12 | 5 | Voided Soul Forge | Crushing I |
+| **Arkose Shovel** | Shovel | Diamond | 12 | 150 | 12 | 10 | Crafting Table | Crushing I |
+| **Void Hoe** | Hoe | Iron | Instant | 900 | 15 | 30 | Crafting Table | blocks drop no items |
+| **Ascendant Hoe** | Hoe | Iron | 550 | 1000 | 30 | 30 | Voided Soul Forge | — |
+| **Enduranium Hoe** | Hoe | Iron | 140 | 1500 | 21 | 30 | Voided Soul Forge | Crushing III |
+| **Dragonite Hoe** | Hoe | Iron | 100 | 2000 | 24 | 30 | Voided Soul Forge | Crushing I |
+| **Blushie Hoe** | Hoe | Iron | 50 | 900 | 15 | 30 | Crafting Table | Crushing V |
+| **Cosmonium Hoe** | Hoe | Iron | 50 | 800 | 24 | 30 | Crafting Table | Crushing I |
+| **Sapphire Hoe** | Hoe | Iron | 40 | 900 | 15 | 30 | Crafting Table | Crushing I |
+| **Molybdenum Hoe** | Hoe | Iron | 36 | 900 | 15 | 30 | Crafting Table | Crushing II |
+| **Jade Hoe** | Hoe | Diamond | 32 | 7000 | 15 | 5 | Voided Soul Forge | Crushing I |
+| **Arkose Hoe** | Hoe | Diamond | 12 | 150 | 15 | 10 | Crafting Table | Crushing I |
 
 ## Better on Bedrock
 

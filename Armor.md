@@ -8,43 +8,43 @@ Every armor piece on the server (**874**), sorted by add-on and set. Armor point
 
 | Piece | Slot | Armor | Durability | Abilities / set bonus |
 |---|---|---|---|---|
-| **Ascendant Helmet** | Helmet | 7 | 3000 | Grants immunity to Mace Smashes; Absorbs damage (durability soaks hits) |
-| **Ascendant Chestplate** | Chestplate | 12 | 4000 | Grants immunity to Entity Explosions; Absorbs damage (durability soaks hits) |
-| **Ascendant Leggings** | Leggings | 10 | 3600 | Grants immunity to Block Explosions; Absorbs damage (durability soaks hits) |
-| **Ascendant Boots** | Boots | 7 | 3200 | Grants immunity to Void Damage; and Void Fire; Absorbs damage (durability soaks hits) |
-| **Cosmonium Helmet** | Helmet | 4 | 500 | — |
-| **Cosmonium Chestplate** | Chestplate | 10 | 800 | — |
-| **Cosmonium Leggings** | Leggings | 8 | 700 | — |
-| **Cosmonium Boots** | Boots | 3 | 600 | — |
-| **Dark Evupul Glider** | Chestplate | 2 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
-| **Dragonite Helmet** | Helmet | 4 | 1100 | — |
-| **Dragonite Chestplate** | Chestplate | 10 | 1700 | — |
-| **Dragonite Leggings** | Leggings | 8 | 1600 | — |
-| **Dragonite Boots** | Boots | 4 | 1200 | — |
-| **End Leather Helmet** | Helmet | 2 | 380 | — |
-| **End Leather Chestplate** | Chestplate | 6 | 700 | — |
-| **End Leather Leggings** | Leggings | 5 | 600 | — |
-| **End Leather Boots** | Boots | 2 | 200 | — |
-| **Enduranium Helmet** | Helmet | 4 | 750 | — |
-| **Enduranium Chestplate** | Chestplate | 9 | 1200 | — |
-| **Enduranium Leggings** | Leggings | 7 | 1100 | — |
-| **Enduranium Boots** | Boots | 4 | 800 | — |
-| **Evupul Glider** | Chestplate | 2 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
+| **Ascendant Helmet** | Helmet | 21 | 3000 | Grants immunity to Mace Smashes; Absorbs damage (durability soaks hits) |
+| **Ascendant Chestplate** | Chestplate | 36 | 4000 | Grants immunity to Entity Explosions; Absorbs damage (durability soaks hits) |
+| **Ascendant Leggings** | Leggings | 30 | 3600 | Grants immunity to Block Explosions; Absorbs damage (durability soaks hits) |
+| **Ascendant Boots** | Boots | 21 | 3200 | Grants immunity to Void Damage; and Void Fire; Absorbs damage (durability soaks hits) |
+| **Cosmonium Helmet** | Helmet | 12 | 500 | — |
+| **Cosmonium Chestplate** | Chestplate | 30 | 800 | — |
+| **Cosmonium Leggings** | Leggings | 24 | 700 | — |
+| **Cosmonium Boots** | Boots | 9 | 600 | — |
+| **Dark Evupul Glider** | Chestplate | 6 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
+| **Dragonite Helmet** | Helmet | 12 | 1100 | — |
+| **Dragonite Chestplate** | Chestplate | 30 | 1700 | — |
+| **Dragonite Leggings** | Leggings | 24 | 1600 | — |
+| **Dragonite Boots** | Boots | 12 | 1200 | — |
+| **End Leather Helmet** | Helmet | 6 | 380 | — |
+| **End Leather Chestplate** | Chestplate | 18 | 700 | — |
+| **End Leather Leggings** | Leggings | 15 | 600 | — |
+| **End Leather Boots** | Boots | 6 | 200 | — |
+| **Enduranium Helmet** | Helmet | 12 | 750 | — |
+| **Enduranium Chestplate** | Chestplate | 27 | 1200 | — |
+| **Enduranium Leggings** | Leggings | 21 | 1100 | — |
+| **Enduranium Boots** | Boots | 12 | 800 | — |
+| **Evupul Glider** | Chestplate | 6 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
 | **Glimmer Cloak** | Helmet | 0 | 380 | Makes you glow; nearby End Stone becomes Transparent |
-| **Golden Evupul Glider** | Chestplate | 2 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
+| **Golden Evupul Glider** | Chestplate | 6 | — | Gives you infinite Slowfalling; look up to fly upwards; While worn: Levitation 26 |
 | **Ender Invisibility Cloak** | Helmet | 0 | 380 | Makes the player Invisible; While worn: Invisibility I |
-| **Jade Chestplate** | Chestplate | 7 | 2160 | — |
-| **Jade Leggings** | Leggings | 5 | 2000 | — |
-| **Jade Boots** | Boots | 2 | 1800 | — |
-| **Jade Helmet** | Helmet | 2 | 1440 | — |
-| **Molybdenum Helmet** | Helmet | 2 | 380 | — |
-| **Molybdenum Chestplate** | Chestplate | 7 | 900 | — |
-| **Molybdenum Leggings** | Leggings | 6 | 800 | — |
-| **Molybdenum Boots** | Boots | 3 | 400 | — |
-| **Sapphire Helmet** | Helmet | 2 | 380 | — |
-| **Sapphire Chestplate** | Chestplate | 7 | 900 | — |
-| **Sapphire Leggings** | Leggings | 6 | 800 | — |
-| **Sapphire Boots** | Boots | 3 | 400 | — |
+| **Jade Chestplate** | Chestplate | 21 | 2160 | — |
+| **Jade Leggings** | Leggings | 15 | 2000 | — |
+| **Jade Boots** | Boots | 6 | 1800 | — |
+| **Jade Helmet** | Helmet | 6 | 1440 | — |
+| **Molybdenum Helmet** | Helmet | 6 | 380 | — |
+| **Molybdenum Chestplate** | Chestplate | 21 | 900 | — |
+| **Molybdenum Leggings** | Leggings | 18 | 800 | — |
+| **Molybdenum Boots** | Boots | 9 | 400 | — |
+| **Sapphire Helmet** | Helmet | 6 | 380 | — |
+| **Sapphire Chestplate** | Chestplate | 21 | 900 | — |
+| **Sapphire Leggings** | Leggings | 18 | 800 | — |
+| **Sapphire Boots** | Boots | 9 | 400 | — |
 
 ## Age of Dragons
 

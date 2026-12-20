@@ -5,6 +5,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Add-on | Created by | About |
 |---|---|---|
 | A Magic Way | Kamii | Spell magic, used for the Blessed Vessel abilities (inside Origins Plus) |
+| Avatar Addon | GlitchyTurtle | Avatar-style air, earth, water and fire bending, used for the Elemental origin's skills (inside Origins Plus) |
 | Abyssal Ascent (Ender Edition) | Sir Rel | Rebuilds the End with new biomes, mobs, ores, gear and a harder Ender Dragon |
 | Advance Enchanting | ZorroCraft | Extra enchanting features and enchantments |
 | Adventures Structures | Mrs Trader | New adventure structures to explore |
@@ -62,7 +63,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Ninja | Skully | Ninja weapons, armor and tools |
 | Novelty (accessory slots) | Kamii | Adds accessory slots used by Artifacts, Euforia's Items and Magic Rings |
 | Ore & Tree Vein Miner | RisabGamerz | Crouch and break to mine whole ore veins and trees |
-| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr; Blessed Vessel abilities from A Magic Way by Kamii | Pick an origin with its own powers, weaknesses and hero abilities |
+| Origins Plus | r4isen1920, Ram, Yardy, AgentO MCPE (Origins PE + Heroic Legacy); Dragonkin dragon forms from Skyveil Wyverns by AL3XANDRE; breathing techniques and demon arts from Kimetsunoyaiba by Orca Jr; Blessed Vessel abilities from A Magic Way by Kamii; Elemental bending skills from the Avatar Addon by GlitchyTurtle | Pick an origin with its own powers, weaknesses and hero abilities |
 | PandaMine's Better Low Fire | PandaMine5 | Smaller fire overlay and no lava fog |
 | Paxels & AIOTs | Dorios Studios | All-in-one tools |
 | Piggyback | Daniye | Ride on other players' backs |

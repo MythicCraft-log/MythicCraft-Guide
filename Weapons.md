@@ -13,41 +13,41 @@ Every weapon on the server: **701 melee** and **133 ranged**, sorted by add-on.
 
 | Weapon | Type | Damage | Speed | Crit | Abilities |
 |---|---|---|---|---|---|
-| **Ascendant Sword** | Sword | 12 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Dragonite Sword** | Sword | 10 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Cosmonium Sword** | Sword | 10 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Enduranium Sword** | Sword | 9 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Sapphire Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Molybdenum Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Jade Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Blushie Sword** | Sword | 7 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Arkose Sword** | Sword | 6 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Ascendant Axe** | Axe | 11 | 0.9 | 2.05× | Mining Speed: 550; Disables shields on hit |
-| **Dragonite Axe** | Axe | 9 | 0.9 | 1.95× | Crushing I; Mining Speed: 50; Disables shields on hit |
-| **Cosmonium Axe** | Axe | 9 | 0.9 | 1.95× | Mining Speed: 50; Disables shields on hit |
-| **Enduranium Axe** | Axe | 8 | 0.9 | 1.9× | Crushing III; Mining Speed: 35; Disables shields on hit |
-| **Void Axe** | Axe | 6 | 0.9 | 1.8× | Mining Speed: ∞; blocks drop no items; Disables shields on hit |
-| **Molybdenum Axe** | Axe | 6 | 0.9 | 1.8× | Crushing II; Mining Speed: 12; Disables shields on hit |
-| **Jade Axe** | Axe | 6 | 0.9 | 1.8× | Crushing I; Mining Speed: 16; Disables shields on hit |
-| **Blushie Axe** | Axe | 6 | 0.9 | 1.8× | Crushing V; Mining Speed: 10; Disables shields on hit |
-| **Arkose Axe** | Axe | 6 | 0.9 | 1.8× | Crushing I; Mining Speed: 6; Disables shields on hit |
-| **Sapphire Axe** | Axe | 6 | 0.9 | 1.8× | Crushing I; Mining Speed: 20; Disables shields on hit |
-| **Ascendant Spear** | Spear | 9 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.25s) |
-| **Cloud Crystal Javelin** | Spear | 7 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
-| **Void Crystal Javelin** | Spear | 7 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
-| **Ender Pearl Javelin** | Spear | 7 | 1.25 | 2× | 9 Throwing damage; teleports hit targets upwards; Sweeping edge attack (Java-style) |
-| **Ender Crystal Javelin** | Spear | 7 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
-| **Dragonite Spear** | Spear | 7 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Cosmonium Spear** | Spear | 7 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Enduranium Spear** | Spear | 6 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Jade Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Shulker Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Molybdenum Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Sapphire Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Blushie Spear** | Spear | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
-| **Arkose Spear** | Spear | 3 | 1.25 | 2× | Sweeping edge attack (Java-style) |
-| **Wanderer's Staff** | Staff | 10 | 1.6 | 1.5× | Has a right-click ability (cooldown 4s) |
-| **Cosmic Light Staff** | Staff | 4 | 1.6 | 1.5× | — |
+| **Ascendant Sword** | Sword | 36 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Dragonite Sword** | Sword | 30 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Cosmonium Sword** | Sword | 30 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Enduranium Sword** | Sword | 27 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Sapphire Sword** | Sword | 21 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Molybdenum Sword** | Sword | 21 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Jade Sword** | Sword | 21 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Blushie Sword** | Sword | 21 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Arkose Sword** | Sword | 18 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Ascendant Axe** | Axe | 33 | 0.9 | 3.15× | Mining Speed: 550; Disables shields on hit |
+| **Dragonite Axe** | Axe | 27 | 0.9 | 2.85× | Crushing I; Mining Speed: 50; Disables shields on hit |
+| **Cosmonium Axe** | Axe | 27 | 0.9 | 2.85× | Mining Speed: 50; Disables shields on hit |
+| **Enduranium Axe** | Axe | 24 | 0.9 | 2.7× | Crushing III; Mining Speed: 35; Disables shields on hit |
+| **Void Axe** | Axe | 18 | 0.9 | 2.4× | Mining Speed: ∞; blocks drop no items; Disables shields on hit |
+| **Molybdenum Axe** | Axe | 18 | 0.9 | 2.4× | Crushing II; Mining Speed: 12; Disables shields on hit |
+| **Jade Axe** | Axe | 18 | 0.9 | 2.4× | Crushing I; Mining Speed: 16; Disables shields on hit |
+| **Blushie Axe** | Axe | 18 | 0.9 | 2.4× | Crushing V; Mining Speed: 10; Disables shields on hit |
+| **Arkose Axe** | Axe | 18 | 0.9 | 2.4× | Crushing I; Mining Speed: 6; Disables shields on hit |
+| **Sapphire Axe** | Axe | 18 | 0.9 | 2.4× | Crushing I; Mining Speed: 20; Disables shields on hit |
+| **Ascendant Spear** | Spear | 27 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.25s) |
+| **Cloud Crystal Javelin** | Spear | 21 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
+| **Void Crystal Javelin** | Spear | 21 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
+| **Ender Pearl Javelin** | Spear | 21 | 1.25 | 2× | 9 Throwing damage; teleports hit targets upwards; Sweeping edge attack (Java-style) |
+| **Ender Crystal Javelin** | Spear | 21 | 1.25 | 2× | 9 Throwing damage; Sweeping edge attack (Java-style) |
+| **Dragonite Spear** | Spear | 21 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Cosmonium Spear** | Spear | 21 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Enduranium Spear** | Spear | 18 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Jade Spear** | Spear | 12 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Shulker Spear** | Spear | 12 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Molybdenum Spear** | Spear | 12 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Sapphire Spear** | Spear | 12 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Blushie Spear** | Spear | 12 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1s) |
+| **Arkose Spear** | Spear | 9 | 1.25 | 2× | Sweeping edge attack (Java-style) |
+| **Wanderer's Staff** | Staff | 30 | 1.6 | 1.5× | Has a right-click ability (cooldown 4s) |
+| **Cosmic Light Staff** | Staff | 12 | 1.6 | 1.5× | — |
 
 **Ranged**
 
