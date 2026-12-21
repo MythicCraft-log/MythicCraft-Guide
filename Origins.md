@@ -1047,13 +1047,11 @@ No special powers: the plain Minecraft experience.
 | # | Ability | Type | Cost |
 |---|---|---|---|
 | 1 | Guiding Light | Item | 20 levels |
-| 2 | Soul Detection | Item | 40 levels |
-| 3 | Cleanse | Item | 60 levels |
-| 4 | Random Blessing | Item | 80 levels |
-| 5 | Healing Aura | Item | 100 levels |
-| 6 | Aura Walk | Item | 120 levels |
-| 7 | Flash Steps | Item | 140 levels |
-| 8 | Ascension | Item | 160 levels |
+| 2 | Cleanse | Item | 40 levels |
+| 3 | Random Blessing | Item | 60 levels |
+| 4 | Healing Aura | Item | 80 levels |
+| 5 | Flash Steps | Item | 100 levels |
+| 6 | Ascension | Item | 120 levels |
 
 **Protections**
 
