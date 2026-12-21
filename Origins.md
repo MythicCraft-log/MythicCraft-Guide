@@ -1067,12 +1067,11 @@ No special powers: the plain Minecraft experience.
 | # | Ability | Type | Cost |
 |---|---|---|---|
 | 1 | Burst of Aura | Item | 20 levels |
-| 2 | Aura Swords | Item | 40 levels |
-| 3 | Aura Beam | Item | 60 levels |
-| 4 | Aura Rain | Item | 80 levels |
-| 5 | Field of Judgement | Item | 100 levels |
-| 6 | Aura Dragon | Item | 120 levels |
-| 7 | Unyielding Force | Item | 140 levels |
+| 2 | Aura Beam | Item | 40 levels |
+| 3 | Aura Rain | Item | 60 levels |
+| 4 | Field of Judgement | Item | 80 levels |
+| 5 | Aura Dragon | Item | 100 levels |
+| 6 | Unyielding Force | Item | 120 levels |
 
 [⬆ Back to contents](#contents)
 

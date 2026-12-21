@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.7.5**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.7.6**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -116,7 +116,6 @@ Other things to know:
 | Ruins Addon | HungKaioZ (port), AtomicStryker (original) | Port of the Ruins mod: ruins spawn across the world |
 | Ruins Reforged | HungKaioZ | Reworked ruins |
 | SAO Swords | Not listed in the pack | 8 Sword Art Online swords with sword skills (sneak to switch) |
-| Simple Damage Indicator | Euforia | Shows damage numbers when you hit |
 | Skyveil Wyverns | AL3XANDRE | Sun, Moon, Sky and Sea wyverns, used for the Dragonkin origins' dragon forms (inside Origins Plus) |
 | Structure Mayhem | Sir Rel | Many new structures |
 | Sweep 'N Slash | Seawhite, theaddonn | Java Edition 1.9+ combat: attack cooldowns, sweeping and crits |

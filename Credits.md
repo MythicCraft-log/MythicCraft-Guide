@@ -80,7 +80,6 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Ruins Addon | HungKaioZ (port), AtomicStryker (original) | Port of the Ruins mod: ruins spawn across the world |
 | Ruins Reforged | HungKaioZ | Reworked ruins |
 | SAO Swords | Not listed in the pack | 8 Sword Art Online swords with sword skills (sneak to switch) |
-| Simple Damage Indicator | Euforia | Shows damage numbers when you hit |
 | Skyveil Wyverns | AL3XANDRE | Sun, Moon, Sky and Sea wyverns, used for the Dragonkin origins' dragon forms (inside Origins Plus) |
 | Structure Mayhem | Sir Rel | Many new structures |
 | Sweep 'N Slash | Seawhite, theaddonn | Java Edition 1.9+ combat: attack cooldowns, sweeping and crits |
