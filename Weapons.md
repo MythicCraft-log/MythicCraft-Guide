@@ -1,13 +1,13 @@
 # ⚔️ Weapons
 
-Every weapon on the server: **702 melee** and **133 ranged**, sorted by add-on.
+Every weapon on the server: **745 melee** and **133 ranged**, sorted by add-on.
 
 **How to read the numbers**
 - **Damage** is per full-power hit (Sweep 'N Slash, Java-style combat). 2 damage = 1 heart.
 - **Speed** is attack speed like Java: swings per second at full power. Swinging before the cooldown fills does less damage.
 - **Crit** is the multiplier for a jump crit (falling hit). Default 1.5×. Axes are 1.5 + 0.05 × damage. "No cooldown" weapons always hit at full power.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Cataclysmical](#cataclysmical) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -126,6 +126,54 @@ Every weapon on the server: **702 melee** and **133 ranged**, sorted by add-on.
 | Weapon | Type | Damage | Speed | Crit | Abilities |
 |---|---|---|---|---|---|
 | **Earthdive Spear** | Spear | 9 | — | 1.5× | Has a right-click ability (cooldown 1s) |
+
+## Cataclysmical
+
+| Weapon | Type | Damage | Speed | Crit | Abilities |
+|---|---|---|---|---|---|
+| **Meowclysm** | Sword | 1000 | — | 1.5× | Greatest weapon of all time; On Swing: Makes cat noises!; On Kill Mob: Turns the mob into a cat; Developer Item |
+| **Eternity's Edge** | Sword | 25 | — | 1.5× | Has a right-click ability (cooldown 5s) |
+| **Crescent Carver** | Sword | 18 | — | 1.5× | Has a right-click ability (cooldown 5s) |
+| **Moonlight** | Sword | 15 | — | 1.5× | On Interact: Summon a Phantom Blade; Sneak + Interact to summon Sunlight; Has a right-click ability (cooldown 5s) |
+| **Blazing Excalibur** | Sword | 12 | — | 1.5× | On Interact: Set your heart ablaze, Deal +14 Damage; while being scorched; Has a right-click ability (cooldown 25s) |
+| **Phoenix Blade** | Sword | 12 | — | 1.5× | On Swing: Summons a Phantom Blade; On Interact: Summons 3 Phantom Blades; Champion Item; Has a right-click ability (cooldown 10s) |
+| **Underlight** | Sword | 12 | — | 1.5× | — |
+| **Sunlight** | Sword | 12 | — | 1.5× | On Interact: Summons a Sun Orb. Breaking the orb will deal; Area Damage to all mobs; Sneak + Interact to summon Moonlight; Has a right-click ability (cooldown 5s) |
+| **Star Fracture** | Sword | 10 | — | 1.5× | A blade forged from fallen stars; Star Rage: Gain +1 Star Rage every 4 seconds when held; -1 Star Rage when hurt; +2 Star Rage when killing a mob; On Interact With Full Meter: Activates a Stage Rage, attacks; deal +8 damage for 10 seconds; Has a right-click ability (cooldown 40s) |
+| **Twilight Edge** | Sword | 10 | — | 1.5× | On Hurt Mob: Summons 3 Twilight Edge Phantoms; Has a right-click ability (cooldown 5s) |
+| **Verdant Blade** | Sword | 9 | — | 1.5× | On Hurt Mob: Deals extra Damage, slowness and weakness; Champion Item; Has a right-click ability (cooldown 10s) |
+| **Anchor** | Sword | 7 | — | 1.5× | +10 Area Damage; 2.5s Attack Cooldown; Shroomy's Pride and Joy; On Hurt Mob: Pulls mobs to the player; Community Item |
+| **Star Fallen** | Sword | 7 | — | 1.5× | On Interact: Star Dash for 1 seconds, creates a explosion; when dashing into blocks with a Elytra; Has a right-click ability (cooldown 15s) |
+| **Verdant Sword** | Sword | 7 | — | 1.5× | — |
+| **Platinum Sword** | Sword | 5 | — | 1.5× | +4 Attack Damage to Elemental Mobs |
+| **Star Sword** | Sword | 3 | — | 1.5× | On Hurt Mob: Rains Starfall |
+| **Sun Striker** | Greatsword | 15 | — | 1.5× | On Hurt Mob: Deal a solar burst dealing +15 Damage; Has a right-click ability (cooldown 5s) |
+| **Exodius Greatsword** | Greatsword | 15 | — | 1.5× | On Swing: Summons 3 Elemental projectiles; Has a right-click ability (cooldown 2s) |
+| **Verdant Claymore** | Greatsword | 12 | — | 1.5× | Holds the soul of the Verdant Sentinel; On Hurt Mob: Summons a max of 2 Verdant Sentinel fist; Flawless Item; Has a right-click ability (cooldown 3s) |
+| **Ecliptic Greatsword** | Greatsword | 10 | — | 1.5× | On Kill Mob: Life Steals 4 hearts; On Interact: Life steal half health from yourself; to deal +8 Damage for 10 seconds; Has a right-click ability (cooldown 5s) |
+| **Netherite Greatsword** | Greatsword | 9 | — | 1.5× | +2 Bonus Damage |
+| **Diamond Greatsword** | Greatsword | 8 | — | 1.5× | +2 Bonus Damage |
+| **Stellar Greatsword** | Greatsword | 7 | — | 1.5× | +4 Astral Bonus Damage |
+| **Iron Greatsword** | Greatsword | 7 | — | 1.5× | +2 Bonus Damage |
+| **Copper Greatsword** | Greatsword | 6 | — | 1.5× | +2 Bonus Damage |
+| **Stone Greatsword** | Greatsword | 6 | — | 1.5× | +2 Bonus Damage |
+| **Platinum Greatsword** | Greatsword | 6 | — | 1.5× | +2 Bonus Damage; +4 Attack Damage to Elemental Mobs |
+| **Golden Greatsword** | Greatsword | 5 | — | 1.5× | +2 Bonus Damage |
+| **Wooden Greatsword** | Greatsword | 5 | — | 1.5× | +2 Bonus Damage |
+| **Phantasma Greatsword** | Greatsword | 3 | — | 1.5× | On Hurt Mob: Scales Damage for each stage of Terror |
+| **Plasm Dagger** | Dagger | 5 | — | 1.5× | — |
+| **Everbloom** | Axe | 10 | — | 1.5× | On Hurt Mob: Summons Feral Fangs on mobs; On Hit Block: Summons Feral Fangs from the ground; when sneaking; Has a right-click ability (cooldown 1s) |
+| **Floret Hatchet** | Axe | 8 | — | 1.5× | On Hurt Mob: Stun mobs and deal poison aoe Damage; Has a right-click ability (cooldown 5s) |
+| **Verdant Hatchet** | Axe | 5 | — | 1.5× | — |
+| **Cosmic Crusher** | Mace | 18 | — | 1.5× | On Hurt Mob: Attacking when on cooldown gives Weakness; Has a right-click ability (cooldown 2s) |
+| **Morning Star** | Mace | 8 | — | 1.5× | On Hurt Mob: Deal a solar burst dealing +10 Damage; Has a right-click ability (cooldown 5s) |
+| **Exodius Spear** | Spear | 8 | — | 1.5× | On Swing: Summons Elemental projectiles; On Interact: Pulls the player backwards; Has a right-click ability (cooldown 1.2s) |
+| **Inverted Twilight Spear** | Spear | 5 | — | 1.5× | On Swing: Pulls the player backwards; On Interact: Pulls the player forwards; Has a right-click ability (cooldown 1s) |
+| **Platinum Halberd** | Polearm | 8 | — | 1.5× | +4 Attack Damage to Elemental Mobs |
+| **Sunflare Glaive** | Polearm | 6 | — | 1.5× | On Interact: Summons Solar Pillars from the ground; Has a right-click ability (cooldown 1.3s) |
+| **Divine Scythe of Heaven** | Scythe | 14 | — | 1.5× | Scythe from the Heavens; On Interact: Summons a Sun Totem burning every; mob in a 8x8 area; Flawless Item; Has a right-click ability (cooldown 10s) |
+| **Moonsickle** | Sickle | 12 | — | 1.5× | On Hurt Mob: Pull Mobs to the player; Has a right-click ability (cooldown 1s) |
+| **The Calamity** | Other melee | 400 | — | 1.5× | — |
 
 ## Crossbow Frenzy
 

@@ -1,8 +1,8 @@
 # 🐺 Mobs
 
-**677** total. Every new creature on the server, sorted by add-on. Health and attack are in damage points (2 = 1 heart). **Type:** *Hostile* attacks you on sight, *Neutral* only fights back when provoked, *Passive* never attacks, *Summoned ally* is a pet that an item or ability summons for you. **Tamable** says what to feed it (or ride it) to tame it; *Baby only* means you have to find a baby, because adults can't be tamed. "Spawns in" lists the biome tags where it spawns naturally; "—" means it comes from structures, spawners, eggs or other mobs.
+**688** total. Every new creature on the server, sorted by add-on. Health and attack are in damage points (2 = 1 heart). **Type:** *Hostile* attacks you on sight, *Neutral* only fights back when provoked, *Passive* never attacks, *Summoned ally* is a pet that an item or ability summons for you. **Tamable** says what to feed it (or ride it) to tame it; *Baby only* means you have to find a baby, because adults can't be tamed. "Spawns in" lists the biome tags where it spawns naturally; "—" means it comes from structures, spawners, eggs or other mobs.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Luminous Beast](#luminous-beast) · [Magic Broomsticks](#magic-broomsticks) · [Magic Carpet](#magic-carpet) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Recurrent Complex](#recurrent-complex) · [Ruins Reforged](#ruins-reforged) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [Valkyries++](#valkyries) · [World Animals](#world-animals)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Cataclysmical](#cataclysmical) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Broomsticks](#magic-broomsticks) · [Magic Carpet](#magic-carpet) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Recurrent Complex](#recurrent-complex) · [Ruins Reforged](#ruins-reforged) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [Valkyries++](#valkyries) · [World Animals](#world-animals)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -160,6 +160,21 @@
 | Mob | Health | Attack | Type | Tamable | Spawns in | Drops |
 |---|---|---|---|---|---|---|
 | **Night Lich Phantom** | 14 (7 ♥) | 6 | Hostile | No | — | Phantom Membrane |
+
+## Cataclysmical
+
+| Mob | Health | Attack | Type | Tamable | Spawns in | Drops |
+|---|---|---|---|---|---|---|
+| **Astro Jelly** | 300 (150 ♥) | — | Hostile | No | — | — |
+| **Cosmic Spirit** | 5 (2.5 ♥) | — | Passive | No | — | — |
+| **Plasma** | 20 (10 ♥) | 6 | Hostile | No | soulsand valley | — |
+| **Plasma Hive** | 25 (12.5 ♥) | — | Hostile | No | soulsand valley | Ectoplasm, Terrorite, Terror Eye, Cosmic Fragment |
+| **Skeleton Paladin** | 80 (40 ♥) | 2 | Hostile | No | — | Bone, Platinum Chunk |
+| **Solarium** | 115 (57.5 ♥) | 18 | Hostile | No | — | Solar Element, Netherite Scrap, Solar Core, Flare Stone, Sunflare Glaive |
+| **Starling** | 10 (5 ♥) | — | Passive | No | monster, overworld | — |
+| **Stone Golem** | 75 (37.5 ♥) | 10 | Hostile | No | monster, overworld | Stone, Coal Ore, Iron Ore, Diamond Ore |
+| **Sunknight Paladin** | 50 (25 ♥) | 25 | Hostile | No | — | — |
+| **Verdant Skeleton** | 35 (17.5 ♥) | 3 | Hostile | No | — | Verdant Key, Bone |
 
 ## Crossbow Frenzy
 
@@ -456,6 +471,12 @@
 | Mob | Health | Attack | Type | Tamable | Spawns in | Drops |
 |---|---|---|---|---|---|---|
 | **Offshoot** | 15 (7.5 ♥) | — | Hostile | No | monster | Bone, Light Bullets, Heavy Bullets |
+
+## Lost Fragments
+
+| Mob | Health | Attack | Type | Tamable | Spawns in | Drops |
+|---|---|---|---|---|---|---|
+| **Wandering Soul** | 50 (25 ♥) | 10 | Hostile | No | — | Fragments of God’s Soul |
 
 ## Luminous Beast
 

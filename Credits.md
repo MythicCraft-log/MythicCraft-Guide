@@ -17,6 +17,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Better on Bedrock | Poggy | Tons of new content and reworks of vanilla features |
 | Biomes Beyond | CoreBlock Studios (published by Waypoint Studios) | New biomes, blocks and mobs |
 | BOMD (Bosses of Mass Destruction) | Rossetti (Bedrock port); Barribob (original mod & assets) | Four huge bosses (the Night Lich, Nether Gauntlet, Void Blossom and Obsidilith) with their own boss bars, arenas and loot |
+| Cataclysmical | Minera Studios | New bosses, mobs, structures, weapons, armor and 30+ trinkets (worn in the Novelty accessory slots) |
 | Catch 'Em All (Classic) | CesarDev/ByCesarKun | Catch mobs in nets and release them later |
 | Clear Item Name | Bruhh69 | Cleaner item name pop-ups |
 | ClearLag System | Made for MythicCraft | Clears items on the ground every 5 minutes to reduce lag |
@@ -43,7 +44,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
 | Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
-| Lost Fragments | Skully | Legendary weapons rebuilt from fragments found in the frost |
+| Lost Fragments | Skully | Legendary weapons rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls |
 | Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
 | Luminous Beast | Euforia, RipleysMods | 24 legendary beasts to hunt for loot |
 | Magic Broomsticks | Four Worlds Studios | Rideable flying broomsticks |

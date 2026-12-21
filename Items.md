@@ -1,12 +1,12 @@
 # 🎒 Items
 
-Every other item on the server (**1752**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
+Every other item on the server (**1783**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
 
 **Columns:** **Craft at** says where it is made ("—" means it is found, dropped by mobs, traded or comes from an ability). **Used in** counts the recipes that need it.
 
 Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor](Armor.md), [Trinkets](Trinkets.md) or [Utility Blocks](Utility-Blocks.md).
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [Valkyries++](#valkyries) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Cataclysmical](#cataclysmical) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [Valkyries++](#valkyries) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -439,6 +439,41 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Brimstone Nectar** | Usable items | — | Crafting Table | — |
 | **Charged Ender Pearl** | Usable items | — | Crafting Table | — |
 | **Soul Star** | Other | — | — | — |
+
+## Cataclysmical
+
+| Item | Kind | What it is / does | Craft at | Used in |
+|---|---|---|---|---|
+| **Ancient Halberd** | Materials | — | — | 1 |
+| **Astral Alloy** | Materials | — | Crafting Table | 8 |
+| **Astral Chunk** | Materials | — | — | 2 |
+| **Blossom Jewel** | Materials | — | Crafting Table | 5 |
+| **Cosmic Fragment** | Materials | — | Crafting Table | 1 |
+| **Exodius Cluster** | Materials | — | — | 7 |
+| **Floret Element** | Materials | — | Crafting Table | 15 |
+| **Lunar Element** | Materials | — | — | 8 |
+| **Platinum Alloy** | Materials | — | Crafting Table | 9 |
+| **Platinum Chunk** | Materials | — | — | 2 |
+| **Solar Element** | Materials | — | Crafting Table | 16 |
+| **Sorrow Ash** | Materials | — | — | 3 |
+| **Starfall** | Materials | — | — | 10 |
+| **Stellar Dust** | Materials | — | — | 3 |
+| **Twilight Crystal** | Materials | — | — | 11 |
+| **Verdant Plating** | Materials | — | — | 1 |
+| **Verdant Shard** | Materials | — | — | 6 |
+| **Verdant Steel Ingot** | Materials | — | Crafting Table | 10 |
+| **Phoenix Core** | Gems & upgrades | — | Crafting Table | 1 |
+| **Cosmic Clock** | Usable items | On Interact: Starts a StarFall event at night | Crafting Table | — |
+| **Recall Mirror** | Usable items | On Interact: Teleport to your set Spawn location; Requires +1 levels | Crafting Table | — |
+| **StarBound Mirror** | Usable items | On Interact: Sneak to bind the mirror to a location; Interact to Teleport to that location.; Requires +3 levels | Crafting Table | — |
+| **Twinbound Mirror** | Usable items | On Interact: Sneak to bind the mirror to a location, Interact to; teleport to that location, when teleported; the bind changes to your old location; Requires +5 levels | Crafting Table | — |
+| **Master Verdant Key** | Keys | — | — | — |
+| **Platinum Key** | Keys | — | Crafting Table | — |
+| **Verdant Key** | Keys | — | Crafting Table | — |
+| **Charm** | Other | — | Crafting Table | — |
+| **Potion of Calming** | Other | Weakness II (0:10); Resistance II (0:10); 1 Terror | Crafting Table | — |
+| **Potion of Stellar** | Other | Regeneration II (2:00); Health Boost I (3:00) | Crafting Table | — |
+| **Terror in a Bottle** | Other | Wither III (0:10); +1 Terror | Crafting Table | — |
 
 ## Catch 'Em All
 
@@ -1358,6 +1393,7 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Frozen Fragment of Mjornil** | Usable items | — | — | — |
 | **Artemis Arrow** | Ammo & throwables | — | Crafting Table | — |
 | **Pinaka Arrow** | Ammo & throwables | — | Crafting Table | — |
+| **Guiding Soul** | Other | — | Crafting Table | — |
 
 ## Luminous Beast
 

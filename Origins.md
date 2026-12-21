@@ -45,8 +45,8 @@ There are **31 origins** and **15 classes**.
 | [Sky-Dragonkin](#sky-dragonkin) | High gameplay impact | 5 | 19 |
 | [Sea-Dragonkin](#sea-dragonkin) | High gameplay impact | 5 | 19 |
 | [Remnant](#remnant) | High gameplay impact | 10 | 14 |
-| [Blessed Vessel](#blessed-vessel) | High gameplay impact | 9 | 19 |
-| [Elemental](#elemental) | High gameplay impact | 8 | 92 |
+| [Blessed Vessel](#blessed-vessel) | High gameplay impact | 10 | 20 |
+| [Elemental](#elemental) | High gameplay impact | 9 | 92 |
 
 ### Classes
 
@@ -1023,15 +1023,22 @@ No special powers: the plain Minecraft experience.
 
 | Power | What it does |
 |---|---|
-| **Blessed Body** | Your body carries a god's strength: you always have Strength IV, Resistance IV and Speed IV. |
+| **Blessed Body** | Your body carries a god's strength: you always have Strength IV, Resistance IV and Speed IV. Holding one of the 20 Lost Weapons raises it to Strength X. |
 | **Aura** | Your divine aura presses down on everything around you. Mobs within 5 blocks get Slowness II. |
+| **Divine Sight** | Use the Divine Sight item to open your god's eyes: you get Night Vision and every creature within 48 blocks, even invisible ones, is marked with light-blue flames only you can see. Use it again to close them. |
 | **Vessel's Radiance** | A light-blue divine glow and drifting motes of light surround you. |
 | **Godly Diet** | You can only eat foods with "Gold" or "Golden" in their name, plus Demeter's Bread, Everlasting Beef, Eternal Steak and the Endless Cookie. |
 | **Restless** | The divine within you never rests. You cannot sleep in beds. |
 | **Strong-Willed** | Your will is your shield. You cannot hold shields or totems. |
-| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon (axes, pickaxes, shovels, hoes, hammers, bows and more) gives you Weakness, Mining Fatigue and Slowness, and takes away your Strength, Resistance and Speed until you put it away. |
+| **Sword's Blessing** | Only swords, AIOTs and paxels are blessed in your hands. Holding any other tool or weapon (axes, pickaxes, shovels, hoes, hammers, bows and more) gives you Weakness, Mining Fatigue and Slowness, and takes away your Strength, Resistance and Speed until you put it away. The Lost Weapons (including the Artemis and Pinaka bows) are always blessed. |
 | **Prideful** | You are too proud to wear a helmet. |
 | **Mortal Frailty** | Decay still clings to your mortal half. Poison and Wither deal 2x damage to you. |
+
+**Origin powers** (unlocked from the start)
+
+| # | Ability | Type | Cost |
+|---|---|---|---|
+| 1 | Divine Sight | Item | Free (starts unlocked) |
 
 **Heroic abilities** are split into skill trees. Each tree levels up on its own, and the skills inside a tree unlock in this order with XP levels.
 
@@ -1084,6 +1091,7 @@ No special powers: the plain Minecraft experience.
 | **Wind Spirit** | You never take fall damage. |
 | **Water Spirit** | You have permanent Water Breathing and Conduit Power. |
 | **Earth Spirit** | You cannot be knocked back, and you have permanent Regeneration II. |
+| **Elemental Arms** | The elements answer their own weapons. While you hold one of the Elemental Weapons, you have Strength V. |
 | **Eternal Substance** | You have no hunger bar and never need to eat. |
 | **Spirit-Bound** | Bound by the spirits, you cannot hold shields or Totems of Undying. |
 | **Awakening** | Unlock True Sight (50 levels) and the Awakened State (100 levels): 30 seconds of 4x skill damage, then a 60 second rest shown on your four-colour ability bar. |

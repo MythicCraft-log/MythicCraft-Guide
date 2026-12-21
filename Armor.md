@@ -1,8 +1,8 @@
 # 🛡️ Armor
 
-Every armor piece on the server (**874**), sorted by add-on and set. Armor points: each armor icon = 2 points, a full bar = 20. Bedrock has no armor toughness.
+Every armor piece on the server (**892**), sorted by add-on and set. Armor points: each armor icon = 2 points, a full bar = 20. Bedrock has no armor toughness.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Cataclysmical](#cataclysmical) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -197,6 +197,29 @@ Every armor piece on the server (**874**), sorted by add-on and set. Armor point
 | **Tungsten Chestplate** | Chestplate | 8 | 1787 | — |
 | **Tungsten Leggings** | Leggings | 6 | 1783 | — |
 | **Tungsten Boots** | Boots | 3 | 1805 | — |
+
+## Cataclysmical
+
+| Piece | Slot | Armor | Durability | Abilities / set bonus |
+|---|---|---|---|---|
+| **Exodius Helmet** | Helmet | 10 | 814 | +3 Armor Toughness; +1 Knockback Resistance; Full Set Bonus: Summons a burst of Elements; when below 10 Health |
+| **Exodius Chestplate** | Chestplate | 15 | 1184 | +3 Armor Toughness; +1 Knockback Resistance; Full Set Bonus: Summons a burst of Elements; when below 10 Health |
+| **Exodius Leggings** | Leggings | 12 | 1110 | +3 Armor Toughness; +1 Knockback Resistance; Full Set Bonus: Summons a burst of Elements; when below 10 Health |
+| **Exodius Boots** | Boots | 8 | 962 | +3 Armor Toughness; +1 Knockback Resistance; Full Set Bonus: Summons a burst of Elements; when below 10 Health |
+| **Testable Wings** | Chestplate | 12 | 1120 | Testing only |
+| **Infernum Helmet** | Helmet | 6 | 680 | +5 Armor Toughness; +1 Knockback Resistance; +1 Solar Ignition; Full Set Bonus: Grants Strength, Fire Resistance and burns; nearby mobs when below 10 hearts |
+| **Infernum Chestplate** | Chestplate | 12 | 1120 | +5 Armor Toughness; +1 Knockback Resistance; +1 Solar Ignition; Full Set Bonus: Grants Strength, Fire Resistance and burns; nearby mobs when below 10 hearts |
+| **Infernum Leggings** | Leggings | 9 | 1080 | +5 Armor Toughness; +1 Knockback Resistance; +1 Solar Ignition; Full Set Bonus: Grants Strength, Fire Resistance and burns; nearby mobs when below 10 hearts |
+| **Infernum Boots** | Boots | 5 | 840 | +5 Armor Toughness; +1 Knockback Resistance; +1 Solar Ignition; Full Set Bonus: Grants Strength, Fire Resistance and burns; nearby mobs when below 10 hearts |
+| **Stellar Helmet** | Helmet | 3 | 363 | +1 Armor Toughness; Full Set Bonus: Grants 2 extra Hearts |
+| **Stellar Chestplate** | Chestplate | 9 | 528 | +1 Armor Toughness; Full Set Bonus: Grants 2 extra Hearts |
+| **Stellar Leggings** | Leggings | 6 | 495 | +1 Armor Toughness; Full Set Bonus: Grants 2 extra Hearts |
+| **Stellar Boots** | Boots | 3 | 429 | +1 Armor Toughness; Full Set Bonus: Grants 2 extra Hearts |
+| **Terrabloom Helmet** | Helmet | 4 | 360 | +3 Armor Toughness; +1 Knockback Resistance; +1 Debuff Immunity; Full Set Bonus: Built-in Thorns that stun mobs; Grants Regen to nearby Players |
+| **Terrabloom Chestplate** | Chestplate | 10 | 510 | +3 Armor Toughness; +1 Knockback Resistance; +1 Debuff Immunity; Full Set Bonus: Built-in Thorns that stun mobs; Grants Regen to nearby Players |
+| **Terrabloom Leggings** | Leggings | 7 | 510 | +3 Armor Toughness; +1 Knockback Resistance; +1 Debuff Immunity; Full Set Bonus: Built-in Thorns that stun mobs; Grants Regen to nearby Players |
+| **Terrabloom Boots** | Boots | 4 | 440 | +3 Armor Toughness; +1 Knockback Resistance; +1 Debuff Immunity; Full Set Bonus: Built-in Thorns that stun mobs; Grants Regen to nearby Players |
+| **Verdant Helmet** | Helmet | 4 | 607 | Set Bonus: Removes all poisonous effects |
 
 ## Crysnight
 

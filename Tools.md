@@ -1,6 +1,6 @@
 # ⛏️ Tools
 
-Every mining and utility tool on the server (**294**), sorted by add-on: pickaxes, axes, shovels, hoes, paxels and multi-tools, shears, fishing rods and more.
+Every mining and utility tool on the server (**298**), sorted by add-on: pickaxes, axes, shovels, hoes, paxels and multi-tools, shears, fishing rods and more.
 
 **How to read the table**
 - **Tier** is the mining tier the tool counts as, which decides what ores it can harvest. "—" means the add-on does not set one; most of those tools can still mine anything their speed suggests.
@@ -8,7 +8,7 @@ Every mining and utility tool on the server (**294**), sorted by add-on: pickaxe
 - **Damage** is the hit damage (2 = 1 heart). **Ench.** is enchantability: higher gets better enchantments. Axes are also listed on the [Weapons](Weapons.md) page.
 - **Craft at** shows where the tool is made; "—" means it is found, dropped, traded or upgraded another way.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Origins Plus](#origins-plus) · [Paxels & AIOTs](#paxels--aiots) · [Project Twilight](#project-twilight) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Cataclysmical](#cataclysmical) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Origins Plus](#origins-plus) · [Paxels & AIOTs](#paxels--aiots) · [Project Twilight](#project-twilight) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -80,6 +80,15 @@ Every mining and utility tool on the server (**294**), sorted by add-on: pickaxe
 | **Tungsten Shovel** | Shovel | Diamond | 7 | 1758 | 4 | 9 | Crafting Table | — |
 | **Enderium Hoe** | Hoe | Netherite | 10 | 2125 | 7 | 10 | Crafting Table | — |
 | **Tungsten Hoe** | Hoe | Diamond | 7 | 1758 | 5 | 9 | Crafting Table | — |
+
+## Cataclysmical
+
+| Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Sunflare Pickaxe** | Pickaxe | — | 12 | 4010 | 8 | 14 | — | Champion Item |
+| **Verdant Hatchet** | Axe | — | 300 | 251 | 5 | 12 | Crafting Table | — |
+| **Everbloom** | Axe | — | 100 | 4500 | 10 | — | Crafting Table | Has a right-click ability (cooldown 1s); On Hurt Mob: Summons Feral Fangs on mobs; On Hit Block: Summons Feral Fangs from the ground; when sneaking |
+| **Floret Hatchet** | Axe | — | 14 | 450 | 8 | — | — | Has a right-click ability (cooldown 5s); On Hurt Mob: Stun mobs and deal poison aoe Damage |
 
 ## Deathnerite Plus
 

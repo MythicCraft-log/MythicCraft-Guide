@@ -1,12 +1,12 @@
 # 💎 Ores
 
-Every ore the add-ons put in the world (**81** ore types, counting stone and deepslate versions as one), sorted by add-on: where to find each one, what tool you need, what it drops and what it smelts into.
+Every ore the add-ons put in the world (**88** ore types, counting stone and deepslate versions as one), sorted by add-on: where to find each one, what tool you need, what it drops and what it smelts into.
 
 **Columns:** **Found in** is the dimension (and biomes, if it only appears in some). **Y levels** is the height range it generates at. **Tool** is the minimum pickaxe (when the add-on sets one). **Smelts into** is what a furnace turns the drop or the ore into.
 
 The 60 *Frozen Fragment* ores from Lost Fragments are on the [Lost Weapons](Lost-Weapons.md) page.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [More Ores](#more-ores) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Cataclysmical](#cataclysmical) · [Fabulous Furniture](#fabulous-furniture) · [Forsaken Odyssey](#forsaken-odyssey) · [More Ores](#more-ores) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -67,6 +67,18 @@ The 60 *Frozen Fragment* ores from Lost Fragments are on the [Lost Weapons](Lost
 |---|---|---|---|---|---|
 | **Sulfur Ore**<br><sub>Deepslate Sulfur Ore · Sulfur Ore</sub> | Overworld<br><sub>oakroot woods</sub> | -64 to 1 | Iron | Sulfur | — |
 | **Tungsten Ore**<br><sub>Deepslate Tungsten Ore · End Stone Tungsten Ore · Tungsten Ore</sub> | Overworld, The End<br><sub>oakroot woods</sub> | -64 to 384 | Diamond | Raw Tungsten | Tungsten Ingot |
+
+## Cataclysmical
+
+| Ore | Found in | Y levels | Tool | Drops | Smelts into |
+|---|---|---|---|---|---|
+| **Astral Ore** | Not generated naturally* | — | Gold | Astral Chunk | — |
+| **Exodius Ore** | Not generated naturally* | — | Any pickaxe | Exodius Cluster | — |
+| **Floret Ore** | Not generated naturally* | — | Gold | Floret Element | — |
+| **Lunar Ore** | Not generated naturally* | — | Any pickaxe | Lunar Element | — |
+| **Platinum Ore**<br><sub>Deepslate Platinum Ore · Platinum Ore</sub> | Overworld | -50 to 64 | Gold | Platinum Chunk | — |
+| **Solar Ore** | Not generated naturally* | — | Netherite | Solar Element | — |
+| **Twilight Cluster** | Not generated naturally* | — | Diamond | Twilight Crystal | — |
 
 ## Fabulous Furniture
 

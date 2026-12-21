@@ -1,8 +1,8 @@
 # 💍 Trinkets, accessories & artefacts
 
-**192** wearable trinkets and usable artefacts. Accessories go in the accessory slots added by **Novelty** (open them from your inventory). Artefacts from Minecraft Dungeons are used like items and have a cooldown.
+**225** wearable trinkets and usable artefacts. Accessories go in the accessory slots added by **Novelty** (open them from your inventory). Artefacts from Minecraft Dungeons are used like items and have a cooldown.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Crysnight](#crysnight) · [Euforia's Items](#euforias-items) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Tempered in Flame](#tempered-in-flame)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Artifacts](#artifacts) · [Better on Bedrock](#better-on-bedrock) · [Cataclysmical](#cataclysmical) · [Crysnight](#crysnight) · [Euforia's Items](#euforias-items) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Tempered in Flame](#tempered-in-flame)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -67,6 +67,44 @@
 | Trinket | Slot | What it does |
 |---|---|---|
 | **Void Totem** | Off-hand | Saves you from dying in the end void; Saves you from dying in the end void |
+
+## Cataclysmical
+
+| Trinket | Slot | What it does |
+|---|---|---|
+| **Celestial Aegis** | Back slot | Trinket Slot: Back; Cooldown: 35; +2.5 Aegis Protection; +3 Aegis Reflection |
+| **Verdant Aegis** | Back slot | Trinket Slot: Back; Cooldown: 35; +1 Aegis Protection; +1.5 Aegis Reflection |
+| **Astro Jelly in a Bottle** | Charm slot | Trinket Slot: Charm; Grants a double jump |
+| **Calibrated Stellar Core** | Charm slot | Trinket Slot: Charm; Cooldown: 5; Gain Regeneration II when below 10 Hearts; but gain weakness when above 10 hearts |
+| **Floret Charm** | Charm slot | Trinket Slot: Charm; Cooldown: 15; Poisons mobs for 8s in a 8x8 area; when killing mobs |
+| **Lunar Charm** | Charm slot | — |
+| **Solar Charm** | Charm slot | Trinket Slot: Charm; Cooldown: 25; Creates a solar explosion when killing mobs |
+| **Stellar Charm** | Charm slot | Trinket Slot: Charm; Cooldown: 5; Gain Regeneration for 5s when killing mobs |
+| **Sun Engine** | Charm slot | Trinket Slot: Charm; Burns any mob near the player; when below 5 hearts |
+| **Terror Eye** | Charm slot | Trinket Slot: Charm; Reduces Terror Chance by -0.8 |
+| **Twilight Charm** | Charm slot | — |
+| **Floret Necklace** | Necklace slot | Trinket Slot: Necklace; Grants Immunity to Poison and Fatal Poison |
+| **Lunar Necklace** | Necklace slot | — |
+| **Phantasma Necklace** | Necklace slot | Trinket Slot: Necklace; +1.5 Terror Chance Multiplier |
+| **Solar Necklace** | Necklace slot | Trinket Slot: Necklace; Grants Fire Resistance in the Nether |
+| **Starfall Necklace** | Necklace slot | Trinket Slot: Necklace; Cooldown: 25s; Summons stars from the sky when; below half health |
+| **Stellar Necklace** | Necklace slot | Trinket Slot: Necklace; Cooldown: 15s; Grants Regneration II for 5s; when below half health |
+| **Sun Necklace** | Necklace slot | Trinket Slot: Ring; Grants Health Boost During the day; or grants Health Boost II and Resistance; in the Nether |
+| **Terror Necklace** | Necklace slot | Trinket Slot: Necklace; Displays your Terror Stage at all times; (might break with some items) |
+| **Twilight Necklace** | Necklace slot | Trinket Slot: Necklace; +1 Cosmic Spirit trade; (Can stack with more players) |
+| **Verdant Necklace** | Necklace slot | Trinket Slot: Necklace; Grants Resistance II and Slowness II |
+| **Ancient Ring** | Trinket slot | Trinket Slot: Ring; Used to craft powerful Trinkets |
+| **Calamity Ring** | Trinket slot | — |
+| **Empty Ring** | Trinket slot | Trinket Slot: Ring; Used to craft Trinkets |
+| **Floret Ring** | Trinket slot | Trinket Slot: Ring; Cooldown: 10s; Attacks poison mobs |
+| **Lunar Ring** | Trinket slot | — |
+| **Phantasma Ring** | Trinket slot | Trinket Slot: Ring; deal +1 Terror Bonus Damage |
+| **Solar Ring** | Trinket slot | Trinket Slot: Ring; Cooldown: 5s; Attacks set mobs on fire |
+| **Stellar Ring** | Trinket slot | Trinket Slot: Ring; Cooldown: 10s; Chance to deal +5 Astral Bonus Damage |
+| **Sun Ring** | Trinket slot | Trinket Slot: Ring; Cooldown: 15s; Attacks have a chance to; create a sun explosion dealing +20 damage |
+| **Terror Ring** | Trinket slot | Trinket Slot: Ring; Extra xp for each stage of Terror |
+| **Twilight Ring** | Trinket slot | Trinket Slot: Ring; Cooldown: 10s; Attacks have a chance to summon a; Phantom Blade |
+| **Verdant Ring** | Trinket slot | Trinket Slot: Ring; +2 Projectile Damage Reduction |
 
 ## Crysnight
 

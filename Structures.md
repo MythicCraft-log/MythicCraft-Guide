@@ -1,8 +1,8 @@
 # 🏰 Structures
 
-**998** kinds of structures from 31 add-ons (variants grouped). "Where" lists the biome tags they generate in; "Any" means no biome limit was found.
+**1012** kinds of structures from 32 add-ons (variants grouped). "Where" lists the biome tags they generate in; "Any" means no biome limit was found.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Adventures Structures](#adventures-structures) · [Archaic](#archaic) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Dungeon Expanse](#dungeon-expanse) · [Dungeons Enhanced](#dungeons-enhanced) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Legacy Stone: Structures](#legacy-stone-structures) · [Luminous Beast](#luminous-beast) · [Medieval Buildings](#medieval-buildings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Overworld Dungeons](#more-overworld-dungeons) · [Mythological Craft](#mythological-craft) · [Nether Villages](#nether-villages) · [Realistic Lucky Block](#realistic-lucky-block) · [Recurrent Complex](#recurrent-complex) · [Ruins Addon](#ruins-addon) · [Ruins Reforged](#ruins-reforged) · [Structure Mayhem](#structure-mayhem) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [Trek Structures](#trek-structures) · [Valkyries++](#valkyries) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Adventures Structures](#adventures-structures) · [Archaic](#archaic) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Cataclysmical](#cataclysmical) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Dungeon Expanse](#dungeon-expanse) · [Dungeons Enhanced](#dungeons-enhanced) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Legacy Stone: Structures](#legacy-stone-structures) · [Luminous Beast](#luminous-beast) · [Medieval Buildings](#medieval-buildings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Overworld Dungeons](#more-overworld-dungeons) · [Mythological Craft](#mythological-craft) · [Nether Villages](#nether-villages) · [Realistic Lucky Block](#realistic-lucky-block) · [Recurrent Complex](#recurrent-complex) · [Ruins Addon](#ruins-addon) · [Ruins Reforged](#ruins-reforged) · [Structure Mayhem](#structure-mayhem) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [Trek Structures](#trek-structures) · [Valkyries++](#valkyries) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -127,6 +127,25 @@
 |---|---|---|
 | Night Lich Tower | 1 | cold, frozen |
 | Void Blossom Cavern | 1 | overworld |
+
+## Cataclysmical
+
+| Structure | Variants | Where |
+|---|---|---|
+| Abyssal Asteroid | 1 | the end |
+| Ancient Chamber | 1 | overworld |
+| Asteroid Field | 1 | overworld |
+| Asteroid Village | 1 | overworld |
+| Flare Star | 1 | nether |
+| Large Castle | 1 | forest, overworld, plains |
+| Ruin House | 1 | forest, overworld, plains |
+| Ruin Outpost | 1 | overworld |
+| Sanctum | 1 | nether |
+| Sun Ritual Arena | 1 | nether |
+| Terror Crypt | 1 | soulsand valley |
+| Towers | 1 | forest, overworld, plains |
+| Vault Outpost | 1 | overworld |
+| Verdant Dungeon | 1 | overworld |
 
 ## Crysnight
 

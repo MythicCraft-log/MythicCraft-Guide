@@ -1,25 +1,25 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.6.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 94 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.7.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
 
 ## 📚 Pages
 
 | Page | What's inside |
 |---|---|
-| [⚔️ Weapons](Weapons.md) | 702 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
-| [🛡️ Armor](Armor.md) | 874 armor pieces: armor points, durability, abilities and set bonuses |
-| [⛏️ Tools](Tools.md) | 294 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
-| [💍 Trinkets](Trinkets.md) | 192 accessories, charms, rings and Dungeons artefacts |
-| [🎒 Items](Items.md) | 1752 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
+| [⚔️ Weapons](Weapons.md) | 745 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
+| [🛡️ Armor](Armor.md) | 892 armor pieces: armor points, durability, abilities and set bonuses |
+| [⛏️ Tools](Tools.md) | 298 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
+| [💍 Trinkets](Trinkets.md) | 225 accessories, charms, rings and Dungeons artefacts |
+| [🎒 Items](Items.md) | 1783 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
 | [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
 | [🧬 Origins](Origins.md) | 31 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
-| [🐺 Mobs](Mobs.md) | 677 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
-| [👑 Bosses](Bosses.md) | 161 bosses and mini-bosses |
-| [🏰 Structures](Structures.md) | 998 kinds of structures and where they generate |
-| [💎 Ores](Ores.md) | 81 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
+| [🐺 Mobs](Mobs.md) | 688 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
+| [👑 Bosses](Bosses.md) | 188 bosses and mini-bosses |
+| [🏰 Structures](Structures.md) | 1012 kinds of structures and where they generate |
+| [💎 Ores](Ores.md) | 88 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8998 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 94 add-ons |
+| [🙏 Credits](Credits.md) | The creators of all 95 add-ons |
 
 ## ⚔️ How combat works
 
@@ -53,6 +53,7 @@ Other things to know:
 | Better on Bedrock | Poggy | Tons of new content and reworks of vanilla features |
 | Biomes Beyond | CoreBlock Studios (published by Waypoint Studios) | New biomes, blocks and mobs |
 | BOMD (Bosses of Mass Destruction) | Rossetti (Bedrock port); Barribob (original mod & assets) | Four huge bosses (the Night Lich, Nether Gauntlet, Void Blossom and Obsidilith) with their own boss bars, arenas and loot |
+| Cataclysmical | Minera Studios | New bosses, mobs, structures, weapons, armor and 30+ trinkets (worn in the Novelty accessory slots) |
 | Catch 'Em All (Classic) | CesarDev/ByCesarKun | Catch mobs in nets and release them later |
 | Clear Item Name | Bruhh69 | Cleaner item name pop-ups |
 | ClearLag System | Made for MythicCraft | Clears items on the ground every 5 minutes to reduce lag |
@@ -79,7 +80,7 @@ Other things to know:
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
 | Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
-| Lost Fragments | Skully | Legendary weapons rebuilt from fragments found in the frost |
+| Lost Fragments | Skully | Legendary weapons rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls |
 | Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
 | Luminous Beast | Euforia, RipleysMods | 24 legendary beasts to hunt for loot |
 | Magic Broomsticks | Four Worlds Studios | Rideable flying broomsticks |

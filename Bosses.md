@@ -1,8 +1,8 @@
 # 👑 Bosses
 
-**161** total. The big fights. Health and attack are in damage points (2 = 1 heart). Most bosses guard structures or are summoned; check each add-on's items (summoning items, guide books) to find them.
+**188** total. The big fights. Health and attack are in damage points (2 = 1 heart). Most bosses guard structures or are summoned; check each add-on's items (summoning items, guide books) to find them.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Ruins Reforged](#ruins-reforged) · [Tempered in Flame](#tempered-in-flame) · [Valkyries++](#valkyries) · [World Animals](#world-animals)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Cataclysmical](#cataclysmical) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Disciples of the Void](#disciples-of-the-void) · [FantasyCraft](#fantasycraft) · [Forsaken Odyssey](#forsaken-odyssey) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [Project Twilight](#project-twilight) · [Ruins Reforged](#ruins-reforged) · [Tempered in Flame](#tempered-in-flame) · [Valkyries++](#valkyries) · [World Animals](#world-animals)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -51,6 +51,18 @@
 | **Night Lich** | 1455 (727.5 ♥) | — | Structures / summoned | — |
 | **Nether Gauntlet** | 1213 (606.5 ♥) | — | Structures / summoned | — |
 | **Obsidilith** | 300 (150 ♥) | 16 | Structures / summoned | — |
+
+## Cataclysmical
+
+| Boss | Health | Attack | Natural spawn | Drops |
+|---|---|---|---|---|
+| **Sun Tribunal** | 920 (460 ♥) | — | Structures / summoned | — |
+| **Gneiss Golem** | 700 (350 ♥) | 99999 | Structures / summoned | Verdant Shard |
+| **Verdant Sentinel** | 450 (225 ♥) | — | Structures / summoned | — |
+| **Eternal Seal** | 250 (125 ♥) | 18 | Structures / summoned | — |
+| **Soul Terror** | 240 (120 ♥) | — | Structures / summoned | Terrorite, Ectoplasm, Phantasma Matter, Terror Eye |
+| **Solar Tesla** | 200 (100 ♥) | 18 | Structures / summoned | Solar Element, Flare Stone, Solar Core, Solar Tesla Coil |
+| **Feralbloom** | 160 (80 ♥) | 10 | Structures / summoned | Floret Element, Blooming Heart, Verdant Key, Feralplast |
 
 ## Crysnight
 
@@ -105,6 +117,31 @@
 | **Brute Zombie** | 380 (190 ♥) | 13 | Structures / summoned | Stone Brute Zombie Trophy, Rotten Brute Flesh |
 | **Rat Curserer** | 320 (160 ♥) | 10 | Structures / summoned | Stone Rat Curserer Trophy, Curserer Staff, Cursed Eye, Book of Curses, Leather |
 | **Shulkore** | 300 (150 ♥) | — | Structures / summoned | Stone Shulkore Trophy, Shulker Shell |
+
+## Lost Fragments
+
+| Boss | Health | Attack | Natural spawn | Drops |
+|---|---|---|---|---|
+| **Lost Hero holder of Clepsidra** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Jupiter** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Glaive** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Scindo** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Naegling** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Dainsleif** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Horn** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Neptune** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Artemis** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Mars** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Macuahuitl** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Khopesh** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Kusanagi** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Mjornil** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Leavateinn** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of La Pucelle** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Green Dragon Crescent Blade** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Pinaka** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Honjo Masamune** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Fu Ying Bang** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
 
 ## Luminous Beast
 
