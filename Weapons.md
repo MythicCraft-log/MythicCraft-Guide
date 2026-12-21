@@ -1,13 +1,13 @@
 # ⚔️ Weapons
 
-Every weapon on the server: **701 melee** and **133 ranged**, sorted by add-on.
+Every weapon on the server: **702 melee** and **133 ranged**, sorted by add-on.
 
 **How to read the numbers**
 - **Damage** is per full-power hit (Sweep 'N Slash, Java-style combat). 2 damage = 1 heart.
 - **Speed** is attack speed like Java: swings per second at full power. Swinging before the cooldown fills does less damage.
 - **Crit** is the multiplier for a jump crit (falling hit). Default 1.5×. Axes are 1.5 + 0.05 × damage. "No cooldown" weapons always hit at full power.
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Archaic](#archaic) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Forsaken Odyssey](#forsaken-odyssey) · [Improvised Guns](#improvised-guns) · [Lost Fragments](#lost-fragments) · [Lost Weapons](#lost-weapons) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [More Bosses](#more-bosses) · [More Maces](#more-maces) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Origins Plus](#origins-plus) · [Project Twilight](#project-twilight) · [SAO Swords](#sao-swords) · [Swords of Adventure](#swords-of-adventure) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Weapons](#true-weapons) · [Warden Plus](#warden-plus) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury) · [Æon Structures](#æon-structures)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -120,6 +120,12 @@ Every weapon on the server: **701 melee** and **133 ranged**, sorted by add-on.
 | **Khopesh** | Sword | 6 | 1.25 | 2× | Sweeping edge attack (Java-style) |
 | **Enderium Axe** | Axe | 8 | 0.9 | 1.9× | Disables shields on hit |
 | **Tungsten Axe** | Axe | 6 | 0.9 | 1.8× | Disables shields on hit |
+
+## BOMD (Bosses of Mass Destruction)
+
+| Weapon | Type | Damage | Speed | Crit | Abilities |
+|---|---|---|---|---|---|
+| **Earthdive Spear** | Spear | 9 | — | 1.5× | Has a right-click ability (cooldown 1s) |
 
 ## Crossbow Frenzy
 
@@ -804,7 +810,7 @@ Every weapon on the server: **701 melee** and **133 ranged**, sorted by add-on.
 | **Tantalum Spear** | Spear | 3 | 1.25 | 2× | Sweeping edge attack (Java-style) |
 | **Blackstone Spear** | Spear | 3 | 1.25 | 2× | Sweeping edge attack (Java-style) |
 | **Irradiated Mecha Claw** | Gauntlet | 4 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 3s) |
-| **Dawnbreaker** | Other melee | 5 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.2s) |
+| **Dawnbreaker** | Other melee | 20 | 1.25 | 2× | Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.2s) |
 
 ## The Ultimate's Remaster
 

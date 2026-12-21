@@ -16,6 +16,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Better Biomes | Mrs Trader | Improves and adds biome features |
 | Better on Bedrock | Poggy | Tons of new content and reworks of vanilla features |
 | Biomes Beyond | CoreBlock Studios (published by Waypoint Studios) | New biomes, blocks and mobs |
+| BOMD (Bosses of Mass Destruction) | Rossetti (Bedrock port); Barribob (original mod & assets) | Four huge bosses (the Night Lich, Nether Gauntlet, Void Blossom and Obsidilith) with their own boss bars, arenas and loot |
 | Catch 'Em All (Classic) | CesarDev/ByCesarKun | Catch mobs in nets and release them later |
 | Clear Item Name | Bruhh69 | Cleaner item name pop-ups |
 | ClearLag System | Made for MythicCraft | Clears items on the ground every 5 minutes to reduce lag |
@@ -93,6 +94,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | UI Queue | Kamii | Lets add-on menus queue instead of overlapping |
 | Ultimate Shields | TrueCowboy | Many new shields |
 | Universal Enchantments | humanlyinfinite | A Diamond Anvil that combines conflicting enchantments |
+| Valkyries++ | ItsDarkwolf6 | The Worthy Skies dimension with four Valkyrie bosses that can be tamed as companions after you beat them |
 | Warden Plus | Truecowboy | Warden-themed gear and upgrades |
 | World Animals | ArathNido | Real-world animals |
 | XR's Soulsborne Knights Armoury | SalletXR | Soulsborne-inspired armor sets with unique models and properties |

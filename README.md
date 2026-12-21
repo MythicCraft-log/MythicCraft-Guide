@@ -1,25 +1,25 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.5.5**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 92 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.6.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 94 add-ons, in one place.
 
 ## 📚 Pages
 
 | Page | What's inside |
 |---|---|
-| [⚔️ Weapons](Weapons.md) | 701 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
+| [⚔️ Weapons](Weapons.md) | 702 melee and 133 ranged weapons: damage, attack speed, crit multiplier and abilities |
 | [🛡️ Armor](Armor.md) | 874 armor pieces: armor points, durability, abilities and set bonuses |
 | [⛏️ Tools](Tools.md) | 294 pickaxes, axes, shovels, hoes, paxels and other tools: tier, mining speed, durability and specials |
 | [💍 Trinkets](Trinkets.md) | 192 accessories, charms, rings and Dungeons artefacts |
-| [🎒 Items](Items.md) | 1729 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
+| [🎒 Items](Items.md) | 1752 other items: materials, food, potions, ammo, scrolls, keys, summons and more |
 | [🗡️ Lost Weapons](Lost-Weapons.md) | The 20 shattered god weapons: finding their Frozen Fragment ores, thawing the fragments and rebuilding each weapon |
 | [🧬 Origins](Origins.md) | 31 origins and 15 classes: every power, weakness, perk and Heroic ability with its XP cost |
-| [🐺 Mobs](Mobs.md) | 675 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
-| [👑 Bosses](Bosses.md) | 153 bosses and mini-bosses |
-| [🏰 Structures](Structures.md) | 995 kinds of structures and where they generate |
+| [🐺 Mobs](Mobs.md) | 677 creatures: health, attack, hostile/neutral/passive, how to tame them, where they spawn and what they drop |
+| [👑 Bosses](Bosses.md) | 161 bosses and mini-bosses |
+| [🏰 Structures](Structures.md) | 998 kinds of structures and where they generate |
 | [💎 Ores](Ores.md) | 81 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8998 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 92 add-ons |
+| [🙏 Credits](Credits.md) | The creators of all 94 add-ons |
 
 ## ⚔️ How combat works
 
@@ -52,6 +52,7 @@ Other things to know:
 | Better Biomes | Mrs Trader | Improves and adds biome features |
 | Better on Bedrock | Poggy | Tons of new content and reworks of vanilla features |
 | Biomes Beyond | CoreBlock Studios (published by Waypoint Studios) | New biomes, blocks and mobs |
+| BOMD (Bosses of Mass Destruction) | Rossetti (Bedrock port); Barribob (original mod & assets) | Four huge bosses (the Night Lich, Nether Gauntlet, Void Blossom and Obsidilith) with their own boss bars, arenas and loot |
 | Catch 'Em All (Classic) | CesarDev/ByCesarKun | Catch mobs in nets and release them later |
 | Clear Item Name | Bruhh69 | Cleaner item name pop-ups |
 | ClearLag System | Made for MythicCraft | Clears items on the ground every 5 minutes to reduce lag |
@@ -129,6 +130,7 @@ Other things to know:
 | UI Queue | Kamii | Lets add-on menus queue instead of overlapping |
 | Ultimate Shields | TrueCowboy | Many new shields |
 | Universal Enchantments | humanlyinfinite | A Diamond Anvil that combines conflicting enchantments |
+| Valkyries++ | ItsDarkwolf6 | The Worthy Skies dimension with four Valkyrie bosses that can be tamed as companions after you beat them |
 | Warden Plus | Truecowboy | Warden-themed gear and upgrades |
 | World Animals | ArathNido | Real-world animals |
 | XR's Soulsborne Knights Armoury | SalletXR | Soulsborne-inspired armor sets with unique models and properties |

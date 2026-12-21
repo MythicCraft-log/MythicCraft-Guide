@@ -1,12 +1,12 @@
 # 🎒 Items
 
-Every other item on the server (**1729**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
+Every other item on the server (**1752**) that is not a block, weapon, tool, armor piece or trinket: crafting materials, food, potions, ammo, scrolls, keys, upgrades and more, sorted by add-on.
 
 **Columns:** **Craft at** says where it is made ("—" means it is found, dropped by mobs, traded or comes from an ability). **Used in** counts the recipes that need it.
 
 Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor](Armor.md), [Trinkets](Trinkets.md) or [Utility Blocks](Utility-Blocks.md).
 
-**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
+**Jump to an add-on:** [Abyssal Ascent (Ender Edition)](#abyssal-ascent-ender-edition) · [Age of Dragons](#age-of-dragons) · [Apple Expansion](#apple-expansion) · [Archaic](#archaic) · [AReforge BP](#areforge-bp) · [Artifacts](#artifacts) · [Better Biomes](#better-biomes) · [Better on Bedrock](#better-on-bedrock) · [Biomes Beyond](#biomes-beyond) · [BOMD (Bosses of Mass Destruction)](#bomd-bosses-of-mass-destruction) · [Catch 'Em All](#catch-em-all) · [Crossbow Frenzy](#crossbow-frenzy) · [Crysnight](#crysnight) · [Dan's Guard Villagers](#dans-guard-villagers) · [Dark Age Bizarre](#dark-age-bizarre) · [Deathnerite Plus](#deathnerite-plus) · [Disciples of the Void](#disciples-of-the-void) · [Dogs Plus](#dogs-plus) · [Elemental Weapons](#elemental-weapons) · [Euforia's Items](#euforias-items) · [Fabulous Furniture](#fabulous-furniture) · [Fantasy Villagers](#fantasy-villagers) · [Food Expanded](#food-expanded) · [Forsaken Odyssey](#forsaken-odyssey) · [Goblin Traders: Definitive Edition](#goblin-traders-definitive-edition) · [Improvised Guns](#improvised-guns) · [Kamii's Script Configuration](#kamiis-script-configuration) · [Lost Fragments](#lost-fragments) · [Luminous Beast](#luminous-beast) · [Magic Rings](#magic-rings) · [Minecraft Dungeons (Dungeons 2)](#minecraft-dungeons-dungeons-2) · [Minecraft Essentials](#minecraft-essentials) · [More Bosses](#more-bosses) · [More Enchantments](#more-enchantments) · [More Ores](#more-ores) · [Mutant Creatures (BMC)](#mutant-creatures-bmc) · [Mythological Craft](#mythological-craft) · [New Bows](#new-bows) · [Ninja](#ninja) · [Novelty](#novelty) · [Primeval Craft](#primeval-craft) · [Project Twilight](#project-twilight) · [Roll n Stamina](#roll-n-stamina) · [Swords of Adventure](#swords-of-adventure) · [System Dynamic Lights](#system-dynamic-lights) · [System Wyverns](#system-wyverns) · [Tempered in Flame](#tempered-in-flame) · [The Ultimate's Remaster](#the-ultimates-remaster) · [True Experience Book](#true-experience-book) · [True Weapons](#true-weapons) · [Ultimate Shields](#ultimate-shields) · [Valkyries++](#valkyries) · [World Animals](#world-animals) · [XR's Soulsborne Knights Armoury](#xrs-soulsborne-knights-armoury)
 
 ## Abyssal Ascent (Ender Edition)
 
@@ -426,6 +426,19 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Deer Antler** | Other | — | — | — |
 | **Deer Hide** | Other | — | — | — |
 | **Grizzly Pelt** | Other | — | — | — |
+
+## BOMD (Bosses of Mass Destruction)
+
+| Item | Kind | What it is / does | Craft at | Used in |
+|---|---|---|---|---|
+| **Ancient Anima** | Materials | — | — | 3 |
+| **Blazing Eye** | Materials | — | — | 2 |
+| **Obsidian Heart** | Materials | — | — | 5 |
+| **Void Thorn** | Materials | — | — | 2 |
+| **Crystal Fruit** | Food & drink | Restores 4 hunger (always edible) | — | — |
+| **Brimstone Nectar** | Usable items | — | Crafting Table | — |
+| **Charged Ender Pearl** | Usable items | — | Crafting Table | — |
+| **Soul Star** | Other | — | — | — |
 
 ## Catch 'Em All
 
@@ -1937,6 +1950,26 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Turtle Shield** | Shields | — | — | — |
 | **Viking Shield** | Shields | — | Crafting Table | — |
 | **Wooden Shield** | Shields | — | Crafting Table | — |
+
+## Valkyries++
+
+| Item | Kind | What it is / does | Craft at | Used in |
+|---|---|---|---|---|
+| **Challenge Horn: Combat** | Usable items | Can be used.; Allows you to challenge Hildr, Valkyrie of Battle.; Read in inventory for instructions. | — | — |
+| **Challenge Horn: Peace** | Usable items | Can be used.; Allows you to challenge Eir, Valkyrie of Mercy.; Read in inventory for instructions. | — | — |
+| **Challenge Horn: Storms** | Usable items | Can be used.; Allows you to challenge Kara, Valkyrie of The Wild.; Read in inventory for instructions. | — | — |
+| **Challenge Horn: Victory** | Usable items | Can be used.; Allows you to challenge Signa, Valkyrie of Death.; Read in inventory for instructions. | — | — |
+| **Hollow Challenge Horn: Combat** | Usable items | Fragile!; Kill Valkyries in the Worthy Skies dimension; with the horn in your inventory to charge it. | Crafting Table | — |
+| **Hollow Challenge Horn: Death** | Usable items | Fragile!; Kill Hildr, Eir, and Kara to charge this horn.; Read description in your inventory for remaining valkyries.; Defeat the following Valkyries to charge this horn: Hildr, Valkyrie of Battle.; Eir, Valkyrie of Mer… | Crafting Table | — |
+| **Hollow Challenge Horn: Peace** | Usable items | Fragile!; Kill Valkyries in the Worthy Skies dimension; with the horn in your inventory to charge it. | Crafting Table | — |
+| **Hollow Challenge Horn: Storms** | Usable items | Fragile!; Kill Valkyries in the Worthy Skies dimension; with the horn in your inventory to charge it. | Crafting Table | — |
+| **Horn of Combat** | Usable items | Can be placed; Calls Hildr, Valkyrie of Battle to your aid. | — | — |
+| **Horn of Peace** | Usable items | Can be placed; Calls Eir, Valkyrie of Mercy to your aid. | — | — |
+| **Horn of Storms** | Usable items | Can be placed; Calls Kara, Valkyrie of The Wild to your aid. | — | — |
+| **Horn of Victory** | Usable items | Can be placed; Calls Signa, Valkyrie of Death to your aid. | — | — |
+| **Potion of The Worthy** | Usable items | Consume three times to enter; the Worthy Skies dimension.; darkw_valkplus:hildr_killed; durability; darkw_valkplus:eir_killed; darkw_valkplus:boss_eir; darkw_valkplus:bosshorn_signa_pre | — | — |
+| **Guide of The Worthy** | Scrolls, books & runes | Use to go Forward a page, Crouch Use to go Back a page. | Crafting Table | — |
+| **Valkyrie Manipulator** | Other | Debug | — | — |
 
 ## World Animals
 
