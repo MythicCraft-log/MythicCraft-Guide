@@ -124,26 +124,26 @@ The Lost Heroes appear in the Frozen Souls dimension: every Wandering Soul you k
 
 | Boss | Health | Attack | Natural spawn | Drops |
 |---|---|---|---|---|
-| **Lost Hero holder of Clepsidra** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Jupiter** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Glaive** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Scindo** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Naegling** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Dainsleif** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Horn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Neptune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Artemis** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Mars** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Macuahuitl** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Khopesh** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Kusanagi** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Mjornil** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Laevateinn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of La Pucelle** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Green Dragon Crescent Blade** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Pinaka** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Honjo Masamune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
-| **Lost Hero holder of Ru Ying Bang** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/clepsidra.png" width="24" height="48"> **Lost Hero holder of Clepsidra** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/jupiter.png" width="24" height="48"> **Lost Hero holder of Jupiter** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/glaive.png" width="24" height="48"> **Lost Hero holder of Glaive** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/scindo.png" width="24" height="48"> **Lost Hero holder of Scindo** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/naegling.png" width="24" height="48"> **Lost Hero holder of Naegling** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/dainsleif.png" width="24" height="48"> **Lost Hero holder of Dainsleif** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/horn.png" width="24" height="48"> **Lost Hero holder of Horn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/neptune.png" width="24" height="48"> **Lost Hero holder of Neptune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/artemis.png" width="24" height="48"> **Lost Hero holder of Artemis** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/mars.png" width="24" height="48"> **Lost Hero holder of Mars** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/macuahuitl.png" width="24" height="48"> **Lost Hero holder of Macuahuitl** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/khopesh.png" width="24" height="48"> **Lost Hero holder of Khopesh** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/kusanagi.png" width="24" height="48"> **Lost Hero holder of Kusanagi** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/mjornil.png" width="24" height="48"> **Lost Hero holder of Mjornil** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/leavateinn.png" width="24" height="48"> **Lost Hero holder of Laevateinn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/la_pucelle.png" width="24" height="48"> **Lost Hero holder of La Pucelle** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/green_dragon_crescent_blade.png" width="24" height="48"> **Lost Hero holder of Green Dragon Crescent Blade** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/pinaka.png" width="24" height="48"> **Lost Hero holder of Pinaka** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/honjo_masamune.png" width="24" height="48"> **Lost Hero holder of Honjo Masamune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| <img src="images/heroes/fu_ying_bang.png" width="24" height="48"> **Lost Hero holder of Ru Ying Bang** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
 
 ## Luminous Beast
 
