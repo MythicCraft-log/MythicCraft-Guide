@@ -909,8 +909,8 @@ Every armor piece on the server (**892**), sorted by add-on and set. Armor point
 | Piece | Slot | Armor | Durability | Abilities / set bonus |
 |---|---|---|---|---|
 | **The Ultimate Helmet** | Helmet | 6 | 1500 | — |
-| **The Ultimate Chestplate** | Chestplate | 12 | 1500 | — |
-| **The Ultimate Leggings** | Leggings | 10 | 1500 | — |
+| **The Ultimate Chestplate** | Chestplate | 16 | 1500 | — |
+| **The Ultimate Leggings** | Leggings | 12 | 1500 | — |
 | **The Ultimate Boots** | Boots | 6 | 1500 | — |
 
 ## Warden Plus

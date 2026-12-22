@@ -350,10 +350,10 @@ Every mining and utility tool on the server (**298**), sorted by add-on: pickaxe
 
 | Tool | Type | Tier | Speed | Durability | Damage | Ench. | Craft at | Special |
 |---|---|---|---|---|---|---|---|---|
-| **The Ultimate Pickaxe** | Pickaxe | — | 10 | 3000 | 13 | 100 | Crafting Table | — |
-| **The Ultimate Axe** | Axe | — | 10 | 3000 | 25 | 100 | Crafting Table | Strips logs; Disables shields on hit |
-| **The Ultimate Shovel** | Shovel | — | 10 | 3000 | 13 | 100 | Crafting Table | Makes dirt paths |
-| **The Ultimate Hoe** | Hoe | — | 10 | 3000 | 8 | 100 | Crafting Table | Tills farmland |
+| **The Ultimate Pickaxe** | Pickaxe | — | 10 | 3000 | 7 | 100 | Crafting Table | — |
+| **The Ultimate Axe** | Axe | — | 10 | 3000 | 13 | 100 | Crafting Table | Strips logs; Disables shields on hit |
+| **The Ultimate Shovel** | Shovel | — | 10 | 3000 | 7 | 100 | Crafting Table | Makes dirt paths |
+| **The Ultimate Hoe** | Hoe | — | 10 | 3000 | 4 | 100 | Crafting Table | Tills farmland |
 
 ## True Weapons
 
