@@ -1353,7 +1353,7 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Fragment of Clepsidra** | Materials | — | Crafting Table | 1 |
 | **Fragment of Dainsleif** | Materials | — | Crafting Table | 1 |
 | **Fragment of Glaive** | Materials | — | Crafting Table | 1 |
-| **Fragment of Green Dragon Cresent Blade** | Materials | — | Crafting Table | 1 |
+| **Fragment of Green Dragon Crescent Blade** | Materials | — | Crafting Table | 1 |
 | **Fragment of Honjo Masamune** | Materials | — | Crafting Table | 1 |
 | **Fragment of Horn** | Materials | — | Crafting Table | 1 |
 | **Fragment of Jupiter** | Materials | — | Crafting Table | 1 |
@@ -1374,7 +1374,7 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | **Frozen Fragment of Clepsidra** | Materials | — | — | 1 |
 | **Frozen Fragment of Dainsleif** | Materials | — | — | 1 |
 | **Frozen Fragment of Glaive** | Materials | — | — | 1 |
-| **Frozen Fragment of Green Dragon Cresent Blade** | Materials | — | — | 1 |
+| **Frozen Fragment of Green Dragon Crescent Blade** | Materials | — | — | 1 |
 | **Frozen Fragment of Honjo Masamune** | Materials | — | — | 1 |
 | **Frozen Fragment of Horn** | Materials | — | — | 1 |
 | **Frozen Fragment of Jupiter** | Materials | — | — | 1 |

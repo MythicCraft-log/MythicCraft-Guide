@@ -118,30 +118,32 @@
 | **Rat Curserer** | 320 (160 ♥) | 10 | Structures / summoned | Stone Rat Curserer Trophy, Curserer Staff, Cursed Eye, Book of Curses, Leather |
 | **Shulkore** | 300 (150 ♥) | — | Structures / summoned | Stone Shulkore Trophy, Shulker Shell |
 
-## Lost Fragments
+## Lost Weapons: Frozen Souls
+
+The Lost Heroes appear in the Frozen Souls dimension: every Wandering Soul you kill has a **10% chance** to raise a random Lost Hero where it fell. Each hero holds its Lost Weapon, has its own look, and has permanent Strength, Speed, Resistance and Regeneration.
 
 | Boss | Health | Attack | Natural spawn | Drops |
 |---|---|---|---|---|
-| **Lost Hero holder of Clepsidra** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Jupiter** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Glaive** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Scindo** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Naegling** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Dainsleif** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Horn** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Neptune** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Artemis** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Mars** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Macuahuitl** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Khopesh** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Kusanagi** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Mjornil** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Leavateinn** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of La Pucelle** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Green Dragon Crescent Blade** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Pinaka** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Honjo Masamune** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
-| **Lost Hero holder of Fu Ying Bang** | 500 (250 ♥) | — | Structures / summoned | Soul Sand, Bone |
+| **Lost Hero holder of Clepsidra** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Jupiter** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Glaive** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Scindo** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Naegling** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Dainsleif** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Horn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Neptune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Artemis** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Mars** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Macuahuitl** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Khopesh** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Kusanagi** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Mjornil** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Laevateinn** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of La Pucelle** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Green Dragon Crescent Blade** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Pinaka** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Honjo Masamune** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
+| **Lost Hero holder of Ru Ying Bang** | 500 (250 ♥) | — | Frozen Souls: 10% when a Wandering Soul dies | Soul Sand, Bone |
 
 ## Luminous Beast
 

@@ -388,11 +388,11 @@ Every weapon on the server: **745 melee** and **133 ranged**, sorted by add-on.
 | **Horn** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Scindo** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Naegling** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Fu Ying Bang** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Ru Ying Bang** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Macuahuitl** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Clepsidra** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Jupiter** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
-| **Leavateinn** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
+| **Laevateinn** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Kusanagi** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Mars** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |
 | **Neptune** | Sword | 25 | 1.6 | 1.5× | Sweeping edge attack (Java-style) |

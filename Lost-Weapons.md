@@ -14,6 +14,12 @@ There are **20 weapons** to rebuild, each made of **3 fragments**: 60 Frozen Fra
 
 **4. Rebuild the weapon.** Combine the weapon's 3 fragments with a God's Soul (some weapons use Fragments of God's Soul instead) on a crafting table. The exact recipe for each weapon is below.
 
+## Frozen Souls dimension
+
+- **Wandering Souls** spawn all over the dimension, day or night, around every player (except Spectators).
+- **Lost Heroes:** each Wandering Soul you kill has a **10% chance** to raise a random Lost Hero (one of the 20) where it fell.
+- **Only Wandering Souls and Lost Heroes** can spawn there. Other mobs are removed, except pets, named mobs, leashed mobs and mounts that players bring in.
+
 ## The weapons
 
 | Weapon | Fragments needed | Damage | Ability | Recipe |
@@ -21,16 +27,16 @@ There are **20 weapons** to rebuild, each made of **3 fragments**: 60 Frozen Fra
 | **Artemis** | 3× Fragment of Artemis (parts 1, 2 and 3) | Artemis Arrow: 25–35 | Fires its own special arrows (see below). | 3× Fragment of Artemis, 3× Chain, 1× God’s Soul |
 | **Clepsidra** (Void Sword) | 3× Fragment of Clepsidra (parts 1, 2 and 3) | 25 | Right-click to unleash its Void power: an area attack that hits everything around you for a few seconds. | 3× Fragment of Clepsidra, 1× God’s Soul |
 | **Dainsleif** (Lightning Sword) | 3× Fragment of Dainsleif (parts 1, 2 and 3) | 25 | Strikes lightning on what it hits. Right-click: a lightning storm around you. | 4× Fragments of God’s Soul, 3× Fragment of Dainsleif |
-| **Fu Ying Bang** (Earth Sword) | 3× Fragment of Ru Ying Bang (parts 1, 2 and 3) | 25 | Right-click to unleash its Earth power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Ru Ying Bang |
+| **Ru Ying Bang** (Earth Sword) | 3× Fragment of Ru Ying Bang (parts 1, 2 and 3) | 25 | Right-click to unleash its Earth power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Ru Ying Bang |
 | **Glaive** (Nature Sword) | 3× Fragment of Glaive (parts 1, 2 and 3) | 25 | Right-click to unleash its Nature power: an area attack that hits everything around you for a few seconds. | 3× Fragment of Glaive, 1× God’s Soul |
-| **Green Dragon Crescent Blade** (Fire Sword) | 3× Fragment of Green Dragon Cresent Blade (parts 1, 2 and 3) | 25 | Sets what it hits on fire. Right-click: a ring of fire that burns everything around you. | 4× Fragments of God’s Soul, 3× Fragment of Green Dragon Cresent Blade |
+| **Green Dragon Crescent Blade** (Fire Sword) | 3× Fragment of Green Dragon Crescent Blade (parts 1, 2 and 3) | 25 | Sets what it hits on fire. Right-click: a ring of fire that burns everything around you. | 4× Fragments of God’s Soul, 3× Fragment of Green Dragon Crescent Blade |
 | **Honjo Masamune** (Blood Sword) | 3× Fragment of Honjo Masamune (parts 1, 2 and 3) | 25 | Hits charge it up; right-click to release the stored blood power as a burst. | 4× Fragments of God’s Soul, 3× Fragment of Honjo Masamune |
 | **Horn** (Sonic Sword) | 3× Fragment of Horn (parts 1, 2 and 3) | 25 | Right-click: fires sonic blasts that hit everything in their path. | 3× Fragment of Horn, 1× God’s Soul |
 | **Jupiter** (Time Sword) | 3× Fragment of Jupiter (parts 1, 2 and 3) | 25 | Right-click to unleash its Time power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Jupiter |
 | **Khopesh** (Lunar Sword) | 3× Fragment of Khopesh (parts 1, 2 and 3) | 25 | Right-click: calls down lunar crescents, orbs and stars on nearby enemies. | 3× Fragment of Khopesh, 1× God’s Soul |
 | **Kusanagi** (Sandstorm Sword) | 3× Fragment of Kusanagi (parts 1, 2 and 3) | 25 | Right-click to unleash its Sandstorm power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Kusanagi |
 | **La Pucelle** (Wind Sword) | 3× Fragment of La Pucelle (parts 1, 2 and 3) | 25 | Right-click to unleash its Wind power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of La Pucelle |
-| **Leavateinn** (Ice Sword) | 3× Fragment of Laevateinn (parts 1, 2 and 3) | 25 | Right-click: Ice Prison Storm, which traps nearby mobs in ice for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Laevateinn |
+| **Laevateinn** (Ice Sword) | 3× Fragment of Laevateinn (parts 1, 2 and 3) | 25 | Right-click: Ice Prison Storm, which traps nearby mobs in ice for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Laevateinn |
 | **Macuahuitl** (Metal Sword) | 3× Fragment of Macuahuitl (parts 1, 2 and 3) | 25 | Right-click to unleash its Metal power: an area attack that hits everything around you for a few seconds. | 4× Fragments of God’s Soul, 3× Fragment of Macuahuitl |
 | **Mars** (Magma Sword) | 3× Fragment of Mars (parts 1, 2 and 3) | 25 | Right-click: magma fissures and fragments erupt around you. | 4× Fragments of God’s Soul, 3× Fragment of Mars |
 | **Mjornil** (Frost Sword) | 3× Fragment of Mjornil (parts 1, 2 and 3) | 25 | Right-click to unleash its Frost power: an area attack that hits everything around you for a few seconds. | 3× Fragment of Mjornil, 1× God’s Soul |
@@ -55,16 +61,16 @@ Every ore below generates the same way: Overworld, all biomes, Y -64 to 64, any 
 | **Artemis** | 3 ores: Frozen Fragment of Artemis Ore, parts 1, 2 and 3 |
 | **Clepsidra** | 3 ores: Frozen Fragment of Clepsidra Ore, parts 1, 2 and 3 |
 | **Dainsleif** | 3 ores: Frozen Fragment of Dainsleif Ore, parts 1, 2 and 3 |
-| **Fu Ying Bang** | 3 ores: Frozen Fragment of Ru Ying Bang Ore, parts 1, 2 and 3 |
+| **Ru Ying Bang** | 3 ores: Frozen Fragment of Ru Ying Bang Ore, parts 1, 2 and 3 |
 | **Glaive** | 3 ores: Frozen Fragment of Glaive Ore, parts 1, 2 and 3 |
-| **Green Dragon Crescent Blade** | 3 ores: Frozen Fragment of Green Dragon Cresent Blade Ore, parts 1, 2 and 3 |
+| **Green Dragon Crescent Blade** | 3 ores: Frozen Fragment of Green Dragon Crescent Blade Ore, parts 1, 2 and 3 |
 | **Honjo Masamune** | 3 ores: Frozen Fragment of Honjo Masamune Ore, parts 1, 2 and 3 |
 | **Horn** | 3 ores: Frozen Fragment of Horn Ore, parts 1, 2 and 3 |
 | **Jupiter** | 3 ores: Frozen Fragment of Jupiter Ore, parts 1, 2 and 3 |
 | **Khopesh** | 3 ores: Frozen Fragment of Khopesh Ore, parts 1, 2 and 3 |
 | **Kusanagi** | 3 ores: Frozen Fragment of Kusanagi Ore, parts 1, 2 and 3 |
 | **La Pucelle** | 3 ores: Frozen Fragment of La Pucelle Ore, parts 1, 2 and 3 |
-| **Leavateinn** | 3 ores: Frozen Fragment of Laevateinn Ore, parts 1, 2 and 3 |
+| **Laevateinn** | 3 ores: Frozen Fragment of Laevateinn Ore, parts 1, 2 and 3 |
 | **Macuahuitl** | 3 ores: Frozen Fragment of Macuahuitl Ore, parts 1, 2 and 3 |
 | **Mars** | 3 ores: Frozen Fragment of Mars Ore, parts 1, 2 and 3 |
 | **Mjornil** | 3 ores: Frozen Fragment of Mjornil Ore, parts 1, 2 and 3 |

@@ -44,8 +44,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
 | Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
-| Lost Fragments | Skully | Legendary weapons rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls |
-| Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
+| Lost Weapons: Frozen Souls | Skully | The 20 legendary weapons, rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls (Lost Weapons and Lost Fragments combined into one add-on) |
 | Luminous Beast | Euforia, RipleysMods | 24 legendary beasts to hunt for loot |
 | Magic Broomsticks | Four Worlds Studios | Rideable flying broomsticks |
 | Magic Carpet | Four Worlds Studios | Rideable flying carpets |

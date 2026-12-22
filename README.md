@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.7.8**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **11.8.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -80,8 +80,7 @@ Other things to know:
 | Kamii's Script Configuration | Kamii | Settings menu for Kamii's add-ons |
 | Kimetsunoyaiba (Breathing Abilities) | Orca Jr | Demon Slayer breathing styles and demon arts, used for the Dragonkin Breathing Techniques, Remnant's Death Breathing and the Blood Demon origin (inside Origins Plus) |
 | Legacy Stone: Structures | HARDKiLL45 | New stone structures |
-| Lost Fragments | Skully | Legendary weapons rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls |
-| Lost Weapons | Not listed in the pack | Elemental swords, including the Void Sword |
+| Lost Weapons: Frozen Souls | Skully | The 20 legendary weapons, rebuilt from frozen fragments, plus the Frozen Souls dimension with its Lost Hero bosses and Wandering Souls (Lost Weapons and Lost Fragments combined into one add-on) |
 | Luminous Beast | Euforia, RipleysMods | 24 legendary beasts to hunt for loot |
 | Magic Broomsticks | Four Worlds Studios | Rideable flying broomsticks |
 | Magic Carpet | Four Worlds Studios | Rideable flying carpets |
