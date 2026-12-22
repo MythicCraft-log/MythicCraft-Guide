@@ -866,7 +866,7 @@ Every weapon on the server: **745 melee** and **133 ranged**, sorted by add-on.
 |---|---|---|---|---|---|
 | **The Ultimate Sword** | Sword | 20 | 1.6 | 1.5× | @The-Ultimate's; Sweeping edge attack (Java-style) |
 | **The Ultimate Axe** | Axe | 13 | 1 | 2.75× | @The-Ultimate's; Disables shields on hit |
-| **The Ultimate Spear** | Spear | 8 | 1.25 | 2× | @The-Ultimate's; Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.05s) |
+| **The Ultimate Spear** | Spear | 10 | 1.25 | 2× | @The-Ultimate's; Sweeping edge attack (Java-style); Has a right-click ability (cooldown 1.05s) |
 
 **Ranged**
 
