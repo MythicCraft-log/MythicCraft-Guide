@@ -212,6 +212,8 @@ The Lost Heroes appear in the Frozen Souls dimension: every Wandering Soul you k
 
 ## More Bosses
 
+The **Boss Guide** book can be placed as a block. Right-click it (or use the book in the air) to read about every boss, how to summon it and what it drops.
+
 | Boss | Health | Attack | Natural spawn | Drops |
 |---|---|---|---|---|
 | **Twisted Warden** | 32000 (16000 ♥) | 4 | Structures / summoned | — |
