@@ -6,7 +6,7 @@ There are **20 weapons** to rebuild, each made of **3 fragments**: 60 Frozen Fra
 
 ## How it works
 
-**1. Find the Frozen Fragment ores.** They generate in the **Overworld** in every biome, between **Y -64 to 64**. Each chunk gets only one try per fragment, so they are rare: cave and strip-mine deep. Mine them with **any pickaxe** (other tools drop nothing). Each ore drops its *Frozen Fragment*.
+**1. Find the Frozen Fragment ores.** They generate in the **Overworld** in every biome, between **Y -64 to 64**. Each chunk gets only one try per fragment, so they are rare: cave and strip-mine deep. Mine them with **any pickaxe, paxel or AIOT** from any add-on (other tools drop nothing). Each ore drops its *Frozen Fragment*.
 
 **2. Thaw the fragment.** Crafting table: the Frozen Fragment in the middle, surrounded by **4 Magma Blocks** (corners) and **4 Blaze Powder** (sides). You get the usable *Fragment*.
 
@@ -63,7 +63,7 @@ There are **20 weapons** to rebuild, each made of **3 fragments**: 60 Frozen Fra
 
 ## All fragment ores
 
-Every ore below generates the same way: Overworld, all biomes, Y -64 to 64, any pickaxe.
+Every ore below generates the same way: Overworld, all biomes, Y -64 to 64, any pickaxe, paxel or AIOT.
 
 | Weapon | Ores to find (one per fragment) |
 |---|---|

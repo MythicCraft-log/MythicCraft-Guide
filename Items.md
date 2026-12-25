@@ -1393,7 +1393,7 @@ Looking for something else? See [Weapons](Weapons.md), [Tools](Tools.md), [Armor
 | <img src="images/icons/lw_frozen_fragment_of_mjornil3.png" width="24" height="24"> **Frozen Fragment of Mjornil** | Usable items | — | — | — |
 | <img src="images/icons/lw_artemis_arrow.png" width="24" height="24"> **Artemis Arrow** | Ammo & throwables | — | Crafting Table | — |
 | <img src="images/icons/lw_pinaka_arrow.png" width="24" height="24"> **Pinaka Arrow** | Ammo & throwables | — | Crafting Table | — |
-| <img src="images/icons/lw_guiding_soul.png" width="24" height="24"> **Guiding Soul** | Other | — | Crafting Table | — |
+| <img src="images/icons/lw_guiding_soul.png" width="24" height="24"> **Guiding Soul** | Other | One use: lights a Frozen Souls portal and is used up | Crafting Table | — |
 
 ## Luminous Beast
 
