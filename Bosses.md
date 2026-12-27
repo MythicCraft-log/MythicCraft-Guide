@@ -120,7 +120,7 @@
 
 ## Lost Weapons: Frozen Souls
 
-The Lost Heroes appear in the Frozen Souls dimension: every Wandering Soul you kill has a **10% chance** to raise a random Lost Hero where it fell. Each hero holds its Lost Weapon, has its own look, and has permanent Strength, Speed, Resistance and Regeneration.
+The Lost Heroes appear in the Frozen Souls dimension: every Wandering Soul you kill has a **10% chance** to raise a random Lost Hero where it fell. Each hero holds its Lost Weapon, has its own look, and has permanent Strength III, Speed V, Resistance III and Regeneration II. Lost Heroes deal **double damage** with every attack: melee, arrows and their weapon abilities.
 
 | Boss | Health | Attack | Natural spawn | Drops |
 |---|---|---|---|---|
