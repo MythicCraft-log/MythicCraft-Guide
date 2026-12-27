@@ -58,6 +58,7 @@ MythicCraft runs on the work of these add-on creators. All credit for their add-
 | More Ores | Athan213 | New ores with tools and armor |
 | More Overworld Dungeons | ARTMS | Castles, towers and fortresses across the Overworld |
 | Mutant Creatures (BMC) | JujuStyle7 | Mutant versions of mobs, based on the Java Mutant Creatures mod |
+| Mythic Parry | Made for MythicCraft | Parry attacks by tapping sneak with a weapon just before a hit |
 | Mythological Craft | iago (@Addon_iago) | Mythology creatures, gods' weapons and armor |
 | Nether Villages | CrazyRap | Villages in the Nether |
 | New Bows | SystemTv (@SystemTv_) | New bows with matching special arrows |

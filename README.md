@@ -1,6 +1,6 @@
 # 🌌 MythicCraft Guide
 
-The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **12.0.0**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 95 add-ons, in one place.
+The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Mythic Add-ons** pack (version **12.0.1**): every weapon, tool, armor piece, trinket, item, ore, utility block, origin, mob, boss, structure and crafting recipe from all 96 add-ons, in one place.
 
 ## 📚 Pages
 
@@ -19,7 +19,7 @@ The complete guide to the **MythicCraft** Minecraft Bedrock server and its **Myt
 | [💎 Ores](Ores.md) | 88 ores: where they generate (dimension, biome, Y levels), tool needed, drops and smelting |
 | [🔧 Utility Blocks](Utility-Blocks.md) | Crafting stations, custom anvils, enchanting and upgrade tables, waystones, warp pads, crates and more |
 | [🛠️ Crafting recipes](Recipes.md) | 8998 recipes, one page per add-on |
-| [🙏 Credits](Credits.md) | The creators of all 95 add-ons |
+| [🙏 Credits](Credits.md) | The creators of all 96 add-ons |
 
 ## ⚔️ How combat works
 
@@ -28,6 +28,7 @@ MythicCraft uses **Sweep 'N Slash**, which brings Java Edition combat to Bedrock
 - **Sweeping:** swords and many other weapons hit enemies around your target.
 - **Critical hits:** hit while falling (jump, then attack) for bonus damage. Most weapons crit for 1.5×; some special weapons crit for 2×, and the heaviest axes and maces for up to 2.75×.
 - **Axes disable shields** and crit harder the stronger they are.
+- **Parrying (Mythic Parry):** hold a weapon and tap sneak just before a melee hit or arrow lands to block it and push the attacker back. Tapping within 0.2s is a **perfect parry**: it also stuns the attacker (not bosses), reflects arrows, and your next hit within 2 seconds deals 1.5× damage. A missed parry has a 1 second cooldown.
 
 Other things to know:
 - **Origins:** pick an origin when you first join ([full list](Origins.md)). Each has its own powers and weaknesses (Origins Plus).
@@ -94,6 +95,7 @@ Other things to know:
 | More Ores | Athan213 | New ores with tools and armor |
 | More Overworld Dungeons | ARTMS | Castles, towers and fortresses across the Overworld |
 | Mutant Creatures (BMC) | JujuStyle7 | Mutant versions of mobs, based on the Java Mutant Creatures mod |
+| Mythic Parry | Made for MythicCraft | Parry attacks by tapping sneak with a weapon just before a hit |
 | Mythological Craft | iago (@Addon_iago) | Mythology creatures, gods' weapons and armor |
 | Nether Villages | CrazyRap | Villages in the Nether |
 | New Bows | SystemTv (@SystemTv_) | New bows with matching special arrows |
